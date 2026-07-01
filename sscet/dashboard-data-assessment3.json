@@ -1,0 +1,6195 @@
+{
+  "meta": {
+    "college": "Sri Shanmugha College of Engineering and Technology (SSCET)",
+    "college_short": "SSCET",
+    "title": "Assessment 3",
+    "assessment": "CSE Cluster \u2014 Assessment 3",
+    "assessment_key": "assessment3",
+    "date": "29 June 2026",
+    "grade_max": 75,
+    "topics": [
+      {
+        "key": "pseudo",
+        "col": "Pseudocode /15.00",
+        "name": "Pseudocode",
+        "short": "PSD",
+        "max": 15
+      },
+      {
+        "key": "sql",
+        "col": "SQL /10.00",
+        "name": "SQL",
+        "short": "SQL",
+        "max": 10
+      },
+      {
+        "key": "verbal",
+        "col": "Verbak Ability /20.00",
+        "name": "Verbal Ability",
+        "short": "VERB",
+        "max": 20
+      },
+      {
+        "key": "coding",
+        "col": "Coding /30.00",
+        "name": "Coding",
+        "short": "COD",
+        "max": 30
+      }
+    ],
+    "topics_line": "Pseudocode (15) \u00b7 SQL (10) \u00b7 Verbal Ability (20) \u00b7 Coding (30)",
+    "source_file": "SSCET - 2028 - Assessment Course-Assessment 3 - CSE CLUSTER-marks-per-section.csv",
+    "elite_batch_excluded": 50,
+    "elite_batch_count": 45
+  },
+  "summary": {
+    "total": 151,
+    "finished": 150,
+    "not_attempted": 1,
+    "completion_rate": 99.3,
+    "grade_mean": 30.22,
+    "grade_median": 26.0,
+    "grade_std": 15.54,
+    "grade_max": 66.0,
+    "grade_min": 0.0,
+    "topic_means": {
+      "pseudo": 7.98,
+      "sql": 3.99,
+      "verbal": 11.19,
+      "coding": 7.07
+    },
+    "topic_pcts": {
+      "pseudo": 53.2,
+      "sql": 39.9,
+      "verbal": 56.0,
+      "coding": 23.6
+    },
+    "duration_mean": 66.9,
+    "duration_median": 74.5,
+    "corr_grade_dur": -0.076,
+    "q25": 19.0,
+    "q75": 37.875,
+    "pass_60": 30,
+    "pass_80": 11
+  },
+  "bands": {
+    "Critical": 120,
+    "Good": 11,
+    "Average": 10,
+    "Below Average": 9
+  },
+  "band_order": [
+    "Excellent",
+    "Good",
+    "Average",
+    "Below Average",
+    "Critical"
+  ],
+  "band_colors": {
+    "Excellent": "#22c55e",
+    "Good": "#3b82f6",
+    "Average": "#94a3b8",
+    "Below Average": "#f59e0b",
+    "Critical": "#ef4444"
+  },
+  "thresholds": [
+    {
+      "threshold": 37.5,
+      "pct": 50,
+      "count": 39,
+      "rate": 26.0
+    },
+    {
+      "threshold": 45.0,
+      "pct": 60,
+      "count": 30,
+      "rate": 20.0
+    },
+    {
+      "threshold": 52.5,
+      "pct": 70,
+      "count": 21,
+      "rate": 14.0
+    },
+    {
+      "threshold": 60.0,
+      "pct": 80,
+      "count": 11,
+      "rate": 7.3
+    },
+    {
+      "threshold": 67.5,
+      "pct": 90,
+      "count": 0,
+      "rate": 0.0
+    }
+  ],
+  "status": [
+    {
+      "label": "Completed",
+      "value": 150
+    },
+    {
+      "label": "Not Attempted",
+      "value": 1
+    }
+  ],
+  "grade_hist": {
+    "66.0": 1,
+    "65.0": 1,
+    "64.5": 1,
+    "64.0": 1,
+    "63.0": 2,
+    "62.5": 1,
+    "62.0": 3,
+    "61.0": 1,
+    "58.5": 1,
+    "58.0": 3,
+    "57.0": 1,
+    "56.5": 1,
+    "55.0": 1,
+    "53.5": 1,
+    "53.0": 1,
+    "52.5": 1,
+    "51.5": 1,
+    "51.0": 2,
+    "50.5": 1,
+    "49.0": 1,
+    "48.0": 1,
+    "47.5": 2,
+    "45.5": 1,
+    "41.5": 2,
+    "40.0": 2,
+    "38.0": 4,
+    "37.5": 1,
+    "37.0": 2,
+    "35.5": 2,
+    "35.0": 2,
+    "34.5": 1,
+    "34.0": 2,
+    "33.0": 3,
+    "32.5": 1,
+    "32.0": 3,
+    "31.5": 1,
+    "31.0": 2,
+    "30.5": 3,
+    "30.0": 2,
+    "29.5": 1,
+    "29.0": 1,
+    "28.5": 1,
+    "28.0": 2,
+    "27.5": 2,
+    "27.0": 2,
+    "26.5": 1,
+    "26.0": 3,
+    "25.5": 1,
+    "25.0": 4,
+    "24.5": 4,
+    "24.0": 1,
+    "23.5": 1,
+    "23.0": 6,
+    "22.5": 1,
+    "22.0": 1,
+    "21.5": 2,
+    "21.0": 1,
+    "20.5": 4,
+    "20.0": 5,
+    "19.5": 2,
+    "19.0": 5,
+    "18.5": 3,
+    "18.0": 3,
+    "17.5": 3,
+    "17.0": 2,
+    "16.5": 1,
+    "16.0": 3,
+    "15.5": 1,
+    "15.0": 5,
+    "14.5": 2,
+    "14.0": 3,
+    "13.0": 2,
+    "12.5": 1,
+    "10.5": 1,
+    "9.0": 2,
+    "8.0": 1,
+    "7.5": 1,
+    "0.0": 2
+  },
+  "topic_dists": {
+    "pseudo": {
+      "0": 2,
+      "1": 2,
+      "2": 3,
+      "3": 7,
+      "4": 14,
+      "5": 15,
+      "6": 17,
+      "7": 10,
+      "8": 12,
+      "9": 13,
+      "10": 11,
+      "11": 14,
+      "12": 10,
+      "13": 12,
+      "14": 8,
+      "15": 0
+    },
+    "sql": {
+      "0": 3,
+      "1": 6,
+      "2": 15,
+      "3": 14,
+      "4": 19,
+      "5": 18,
+      "6": 6,
+      "7": 8,
+      "8": 5,
+      "9": 0,
+      "10": 0
+    },
+    "verbal": {
+      "0": 2,
+      "1": 0,
+      "2": 1,
+      "3": 0,
+      "4": 5,
+      "5": 7,
+      "6": 4,
+      "7": 9,
+      "8": 18,
+      "9": 12,
+      "10": 8,
+      "11": 15,
+      "12": 11,
+      "13": 10,
+      "14": 11,
+      "15": 10,
+      "16": 10,
+      "17": 5,
+      "18": 5,
+      "19": 4,
+      "20": 3
+    },
+    "coding": {
+      "0": 99,
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 1,
+      "10": 0,
+      "11": 0,
+      "12": 2,
+      "13": 0,
+      "14": 0,
+      "15": 15,
+      "16": 0,
+      "17": 0,
+      "18": 1,
+      "19": 0,
+      "20": 0,
+      "21": 1,
+      "22": 0,
+      "23": 0,
+      "24": 2,
+      "25": 0,
+      "26": 0,
+      "27": 5,
+      "28": 0,
+      "29": 0,
+      "30": 12
+    }
+  },
+  "topic_winners": {
+    "pseudo": 21,
+    "sql": 1,
+    "verbal": 84,
+    "coding": 44
+  },
+  "dur_performance": [
+    {
+      "dur_bucket": "20-40 min",
+      "avg_grade": 33.0,
+      "count": 11
+    },
+    {
+      "dur_bucket": "40-60 min",
+      "avg_grade": 35.83,
+      "count": 21
+    },
+    {
+      "dur_bucket": "60-80 min",
+      "avg_grade": 30.51,
+      "count": 49
+    },
+    {
+      "dur_bucket": "80+ min",
+      "avg_grade": 28.11,
+      "count": 59
+    },
+    {
+      "dur_bucket": "<20 min",
+      "avg_grade": 26.45,
+      "count": 10
+    }
+  ],
+  "hour_performance": [
+    {
+      "hour": 10,
+      "count": 81,
+      "avg": 31.26
+    },
+    {
+      "hour": 11,
+      "count": 52,
+      "avg": 28.99
+    },
+    {
+      "hour": 12,
+      "count": 15,
+      "avg": 28.33
+    },
+    {
+      "hour": 16,
+      "count": 2,
+      "avg": 34.5
+    }
+  ],
+  "programs": [
+    {
+      "program": "CSE",
+      "label": "CSE",
+      "enrolled": 35,
+      "finished": 35,
+      "not_attempted": 0,
+      "attempt_rate": 100.0,
+      "avg_grade": 41.16,
+      "median_dur": 79.0,
+      "avg_pseudo": 9.91,
+      "avg_sql": 4.34,
+      "avg_verbal": 11.94,
+      "avg_coding": 14.96
+    },
+    {
+      "program": "AI-DS",
+      "label": "AI-DS",
+      "enrolled": 76,
+      "finished": 76,
+      "not_attempted": 0,
+      "attempt_rate": 100.0,
+      "avg_grade": 29.34,
+      "median_dur": 64.0,
+      "avg_pseudo": 7.86,
+      "avg_sql": 4.13,
+      "avg_verbal": 12.03,
+      "avg_coding": 5.33
+    },
+    {
+      "program": "IT",
+      "label": "IT",
+      "enrolled": 33,
+      "finished": 33,
+      "not_attempted": 0,
+      "attempt_rate": 100.0,
+      "avg_grade": 21.48,
+      "median_dur": 83.0,
+      "avg_pseudo": 6.52,
+      "avg_sql": 3.36,
+      "avg_verbal": 8.88,
+      "avg_coding": 2.73
+    },
+    {
+      "program": "CYBERSECURITY",
+      "label": "CYBERSECURITY",
+      "enrolled": 3,
+      "finished": 3,
+      "not_attempted": 0,
+      "attempt_rate": 100.0,
+      "avg_grade": 38.67,
+      "median_dur": 71.0,
+      "avg_pseudo": 9.0,
+      "avg_sql": 4.33,
+      "avg_verbal": 11.33,
+      "avg_coding": 14.0
+    },
+    {
+      "program": "?",
+      "label": "?",
+      "enrolled": 4,
+      "finished": 3,
+      "not_attempted": 1,
+      "attempt_rate": 75.0,
+      "avg_grade": 12.67,
+      "median_dur": 90.0,
+      "avg_pseudo": 3.67,
+      "avg_sql": 2.67,
+      "avg_verbal": 6.33,
+      "avg_coding": 0.0
+    }
+  ],
+  "all_students": [
+    {
+      "id": "E24IT039",
+      "name": "Sanjay V",
+      "email": "E24IT039@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 66.0,
+      "scores": {
+        "pseudo": 12.0,
+        "sql": 8.0,
+        "verbal": 16.0,
+        "coding": 30.0
+      },
+      "duration": "1 hour 20 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS085",
+      "name": "Jeevanandham S",
+      "email": "E24CS085@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 65.0,
+      "scores": {
+        "pseudo": 13.0,
+        "sql": 7.0,
+        "verbal": 15.0,
+        "coding": 30.0
+      },
+      "duration": "1 hour 13 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI008",
+      "name": "Gunanithi R",
+      "email": "E24AI008@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 64.5,
+      "scores": {
+        "pseudo": 11.0,
+        "sql": 6.5,
+        "verbal": 17.0,
+        "coding": 30.0
+      },
+      "duration": "53 mins 13 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CY057",
+      "name": "KABILAN C",
+      "email": "E24CY057@shanmugha.edu.in",
+      "program": "CYBERSECURITY",
+      "grade": 64.0,
+      "scores": {
+        "pseudo": 13.0,
+        "sql": 7.0,
+        "verbal": 17.0,
+        "coding": 27.0
+      },
+      "duration": "40 mins 29 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI069",
+      "name": "Kavin L",
+      "email": "E24AI069@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 63.0,
+      "scores": {
+        "pseudo": 11.0,
+        "sql": 6.0,
+        "verbal": 16.0,
+        "coding": 30.0
+      },
+      "duration": "1 hour 5 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS030",
+      "name": "ASHIK AHAMED",
+      "email": "e24cs030@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 63.0,
+      "scores": {
+        "pseudo": 13.0,
+        "sql": 3.0,
+        "verbal": 17.0,
+        "coding": 30.0
+      },
+      "duration": "36 mins 47 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS057",
+      "name": "Senthamil R",
+      "email": "E24CS057@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 62.5,
+      "scores": {
+        "pseudo": 13.0,
+        "sql": 7.5,
+        "verbal": 18.0,
+        "coding": 24.0
+      },
+      "duration": "1 hour 28 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS016",
+      "name": "Kiruthika D",
+      "email": "E24CS016@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 62.0,
+      "scores": {
+        "pseudo": 13.0,
+        "sql": 5.0,
+        "verbal": 14.0,
+        "coding": 30.0
+      },
+      "duration": "1 hour 14 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS074",
+      "name": "Bhavya S",
+      "email": "E24CS074@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 62.0,
+      "scores": {
+        "pseudo": 13.0,
+        "sql": 7.0,
+        "verbal": 15.0,
+        "coding": 27.0
+      },
+      "duration": "1 hour 22 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI011",
+      "name": "Ajay S",
+      "email": "E24AI011@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 62.0,
+      "scores": {
+        "pseudo": 8.0,
+        "sql": 8.0,
+        "verbal": 19.0,
+        "coding": 27.0
+      },
+      "duration": "57 mins 33 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS076",
+      "name": "Hariharan S",
+      "email": "E24CS076@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 61.0,
+      "scores": {
+        "pseudo": 14.0,
+        "sql": 4.0,
+        "verbal": 13.0,
+        "coding": 30.0
+      },
+      "duration": "1 hour 22 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS024",
+      "name": "Kiran S",
+      "email": "E24CS024@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 58.5,
+      "scores": {
+        "pseudo": 14.0,
+        "sql": 4.5,
+        "verbal": 10.0,
+        "coding": 30.0
+      },
+      "duration": "1 hour 23 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI013",
+      "name": "Vishal K.R",
+      "email": "E24AI013@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 58.0,
+      "scores": {
+        "pseudo": 12.0,
+        "sql": 6.5,
+        "verbal": 14.0,
+        "coding": 25.5
+      },
+      "duration": "1 hour 1 min",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI077",
+      "name": "Abhi Jayakumar",
+      "email": "E24AI077@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 58.0,
+      "scores": {
+        "pseudo": 9.0,
+        "sql": 5.0,
+        "verbal": 14.0,
+        "coding": 30.0
+      },
+      "duration": "1 hour 8 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS037",
+      "name": "S Logesh",
+      "email": "e24cs037@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 58.0,
+      "scores": {
+        "pseudo": 14.0,
+        "sql": 7.0,
+        "verbal": 19.0,
+        "coding": 18.0
+      },
+      "duration": "1 hour 25 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS084",
+      "name": "R PRAVINRAJ",
+      "email": "e24cs084@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 57.0,
+      "scores": {
+        "pseudo": 11.0,
+        "sql": 6.5,
+        "verbal": 11.0,
+        "coding": 28.5
+      },
+      "duration": "25 mins 32 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS039",
+      "name": "Kanishka R",
+      "email": "E24CS039@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 56.5,
+      "scores": {
+        "pseudo": 10.0,
+        "sql": 4.0,
+        "verbal": 14.0,
+        "coding": 28.5
+      },
+      "duration": "1 hour 11 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI058",
+      "name": "Abhinand B R",
+      "email": "E24AI058@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 55.0,
+      "scores": {
+        "pseudo": 12.0,
+        "sql": 3.0,
+        "verbal": 16.0,
+        "coding": 24.0
+      },
+      "duration": "1 hour",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS003",
+      "name": "Dharani M",
+      "email": "E24CS003@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 53.5,
+      "scores": {
+        "pseudo": 12.0,
+        "sql": 6.5,
+        "verbal": 5.0,
+        "coding": 30.0
+      },
+      "duration": "1 hour 29 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS008",
+      "name": "S. Vishal",
+      "email": "e24cs008@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 53.0,
+      "scores": {
+        "pseudo": 12.0,
+        "sql": 2.0,
+        "verbal": 12.0,
+        "coding": 27.0
+      },
+      "duration": "22 mins 39 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS078",
+      "name": "Desikan S",
+      "email": "E24CS078@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 52.5,
+      "scores": {
+        "pseudo": 13.0,
+        "sql": 1.5,
+        "verbal": 11.0,
+        "coding": 27.0
+      },
+      "duration": "1 hour 24 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI026",
+      "name": "Mohan Kumar J",
+      "email": "E24AI026@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 51.5,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 4.0,
+        "verbal": 13.0,
+        "coding": 28.5
+      },
+      "duration": "49 mins 45 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI063",
+      "name": "Abinath R",
+      "email": "E24AI063@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 51.0,
+      "scores": {
+        "pseudo": 13.0,
+        "sql": 7.0,
+        "verbal": 16.0,
+        "coding": 15.0
+      },
+      "duration": "52 mins 34 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS062",
+      "name": "T Tamilmurugan",
+      "email": "e24cs062@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 51.0,
+      "scores": {
+        "pseudo": 11.0,
+        "sql": 6.5,
+        "verbal": 11.0,
+        "coding": 22.5
+      },
+      "duration": "1 hour 24 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI089",
+      "name": "Godson M J",
+      "email": "E24AI089@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 50.5,
+      "scores": {
+        "pseudo": 11.0,
+        "sql": 0.5,
+        "verbal": 18.0,
+        "coding": 21.0
+      },
+      "duration": "1 hour 4 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI068",
+      "name": "Thiru Murugan K",
+      "email": "e24ai068@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 49.0,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 5.0,
+        "verbal": 8.0,
+        "coding": 30.0
+      },
+      "duration": "17 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS055",
+      "name": "Saminathan OM",
+      "email": "E24CS055@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 48.0,
+      "scores": {
+        "pseudo": 10.0,
+        "sql": 5.0,
+        "verbal": 18.0,
+        "coding": 15.0
+      },
+      "duration": "1 hour 15 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS044",
+      "name": "S.Harish",
+      "email": "e24cs044@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 47.5,
+      "scores": {
+        "pseudo": 9.0,
+        "sql": 1.5,
+        "verbal": 7.0,
+        "coding": 30.0
+      },
+      "duration": "11 mins 16 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS020",
+      "name": "Deepankar M R",
+      "email": "E24CS020@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 47.5,
+      "scores": {
+        "pseudo": 11.0,
+        "sql": 2.0,
+        "verbal": 12.0,
+        "coding": 22.5
+      },
+      "duration": "1 hour 15 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI061",
+      "name": "V",
+      "email": "e24ai061@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 45.5,
+      "scores": {
+        "pseudo": 8.0,
+        "sql": 4.5,
+        "verbal": 18.0,
+        "coding": 15.0
+      },
+      "duration": "19 mins 3 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI067",
+      "name": "Harshini S",
+      "email": "E24AI067@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 41.5,
+      "scores": {
+        "pseudo": 14.0,
+        "sql": 7.5,
+        "verbal": 20.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 27 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI054",
+      "name": "Tamilmaran D",
+      "email": "E24AI054@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 41.5,
+      "scores": {
+        "pseudo": 7.0,
+        "sql": 5.5,
+        "verbal": 14.0,
+        "coding": 15.0
+      },
+      "duration": "58 mins 12 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI009",
+      "name": "Sewaag K",
+      "email": "e24ai009@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 40.0,
+      "scores": {
+        "pseudo": 12.0,
+        "sql": 8.0,
+        "verbal": 20.0,
+        "coding": 0.0
+      },
+      "duration": "49 mins 36 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI116",
+      "name": "Logesh Sankar M",
+      "email": "E24AI116@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 40.0,
+      "scores": {
+        "pseudo": 9.0,
+        "sql": 5.0,
+        "verbal": 11.0,
+        "coding": 15.0
+      },
+      "duration": "49 mins 24 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS079",
+      "name": "Mahalakshmi S",
+      "email": "E24CS079@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 38.0,
+      "scores": {
+        "pseudo": 10.0,
+        "sql": 4.5,
+        "verbal": 16.0,
+        "coding": 7.5
+      },
+      "duration": "1 hour 26 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI003",
+      "name": "Gowtham M",
+      "email": "E24AI003@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 38.0,
+      "scores": {
+        "pseudo": 13.0,
+        "sql": 5.0,
+        "verbal": 20.0,
+        "coding": 0.0
+      },
+      "duration": "47 mins 41 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT016",
+      "name": "Vimal V",
+      "email": "E24IT016@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 38.0,
+      "scores": {
+        "pseudo": 9.0,
+        "sql": 6.0,
+        "verbal": 8.0,
+        "coding": 15.0
+      },
+      "duration": "1 hour 20 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "732724104304",
+      "name": "Sudhakar A",
+      "email": "E25CSLE02@shanmugha.edu.in",
+      "program": "?",
+      "grade": 38.0,
+      "scores": {
+        "pseudo": 11.0,
+        "sql": 8.0,
+        "verbal": 19.0,
+        "coding": 0.0
+      },
+      "duration": "23 mins 46 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS041",
+      "name": "Dharshini S",
+      "email": "E24CS041@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 37.5,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 4.0,
+        "verbal": 11.0,
+        "coding": 16.5
+      },
+      "duration": "1 hour 19 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT032",
+      "name": "Venkatesh M",
+      "email": "E24IT032@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 37.0,
+      "scores": {
+        "pseudo": 7.0,
+        "sql": 5.0,
+        "verbal": 10.0,
+        "coding": 15.0
+      },
+      "duration": "1 hour 20 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS056",
+      "name": "Saran V",
+      "email": "E24CS056@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 37.0,
+      "scores": {
+        "pseudo": 11.0,
+        "sql": 4.0,
+        "verbal": 13.0,
+        "coding": 9.0
+      },
+      "duration": "1 hour 9 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS047",
+      "name": "Sangeetha K",
+      "email": "E24CS047@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 35.5,
+      "scores": {
+        "pseudo": 13.0,
+        "sql": 7.5,
+        "verbal": 15.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 27 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI123",
+      "name": "Ahash L",
+      "email": "E24AI123@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 35.5,
+      "scores": {
+        "pseudo": 10.0,
+        "sql": 4.5,
+        "verbal": 18.0,
+        "coding": 3.0
+      },
+      "duration": "1 hour 27 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT063",
+      "name": "Sri Naveena G",
+      "email": "E24IT063@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 35.0,
+      "scores": {
+        "pseudo": 14.0,
+        "sql": 7.0,
+        "verbal": 14.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 29 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI060",
+      "name": "Akash T",
+      "email": "E24AI060@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 35.0,
+      "scores": {
+        "pseudo": 8.0,
+        "sql": 2.5,
+        "verbal": 11.0,
+        "coding": 13.5
+      },
+      "duration": "1 hour 8 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI127",
+      "name": "Boopathi R",
+      "email": "E24AI127@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 34.5,
+      "scores": {
+        "pseudo": 11.0,
+        "sql": 4.5,
+        "verbal": 19.0,
+        "coding": 0.0
+      },
+      "duration": "55 mins 26 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT008",
+      "name": "Kavya Sri P",
+      "email": "E24IT008@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 34.0,
+      "scores": {
+        "pseudo": 14.0,
+        "sql": 7.0,
+        "verbal": 13.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 30 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS014",
+      "name": "Lavanya J",
+      "email": "E24CS014@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 34.0,
+      "scores": {
+        "pseudo": 5.0,
+        "sql": 5.5,
+        "verbal": 10.0,
+        "coding": 13.5
+      },
+      "duration": "1 hour 19 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT027",
+      "name": "Devipriya C",
+      "email": "E24IT027@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 33.0,
+      "scores": {
+        "pseudo": 8.0,
+        "sql": 2.0,
+        "verbal": 8.0,
+        "coding": 15.0
+      },
+      "duration": "1 hour 28 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI072",
+      "name": "Nithish T",
+      "email": "E24AI072@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 33.0,
+      "scores": {
+        "pseudo": 12.0,
+        "sql": 8.0,
+        "verbal": 13.0,
+        "coding": 0.0
+      },
+      "duration": "45 mins 52 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI023",
+      "name": "Thamaraiselvi N",
+      "email": "E24AI023@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 33.0,
+      "scores": {
+        "pseudo": 13.0,
+        "sql": 6.0,
+        "verbal": 14.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 4 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI032",
+      "name": "Kathirvel V",
+      "email": "E24AI032@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 32.5,
+      "scores": {
+        "pseudo": 11.0,
+        "sql": 5.5,
+        "verbal": 16.0,
+        "coding": 0.0
+      },
+      "duration": "50 mins 9 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS052",
+      "name": "Sridhar V",
+      "email": "E24CS052@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 32.0,
+      "scores": {
+        "pseudo": 12.0,
+        "sql": 5.0,
+        "verbal": 15.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 30 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS082",
+      "name": "Dhivya V",
+      "email": "E24CS082@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 32.0,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 4.0,
+        "verbal": 7.0,
+        "coding": 15.0
+      },
+      "duration": "1 hour 27 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI001",
+      "name": "Ajai kanth S",
+      "email": "E24AI001@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 32.0,
+      "scores": {
+        "pseudo": 5.0,
+        "sql": 3.0,
+        "verbal": 9.0,
+        "coding": 15.0
+      },
+      "duration": "1 hour 18 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI117",
+      "name": "Guttula Jagadheesh Kumar",
+      "email": "E24AI117@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 31.5,
+      "scores": {
+        "pseudo": 8.0,
+        "sql": 2.5,
+        "verbal": 9.0,
+        "coding": 12.0
+      },
+      "duration": "1 hour 23 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI055",
+      "name": "Suthi D.L",
+      "email": "E24AI055@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 31.0,
+      "scores": {
+        "pseudo": 4.0,
+        "sql": 3.0,
+        "verbal": 9.0,
+        "coding": 15.0
+      },
+      "duration": "1 hour 8 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI037",
+      "name": "Hariharan G",
+      "email": "E24AI037@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 31.0,
+      "scores": {
+        "pseudo": 14.0,
+        "sql": 2.0,
+        "verbal": 15.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 1 min",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI028",
+      "name": "Barun C",
+      "email": "E24AI028@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 30.5,
+      "scores": {
+        "pseudo": 11.0,
+        "sql": 3.5,
+        "verbal": 16.0,
+        "coding": 0.0
+      },
+      "duration": "54 mins 33 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI083",
+      "name": "Gurucharan V",
+      "email": "E24AI083@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 30.5,
+      "scores": {
+        "pseudo": 12.0,
+        "sql": 5.5,
+        "verbal": 13.0,
+        "coding": 0.0
+      },
+      "duration": "53 mins 48 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT064",
+      "name": "Kowshika L",
+      "email": "E24IT064@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 30.5,
+      "scores": {
+        "pseudo": 7.0,
+        "sql": 1.5,
+        "verbal": 7.0,
+        "coding": 15.0
+      },
+      "duration": "1 hour 16 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI080",
+      "name": "Kowsalya K",
+      "email": "E24AI080@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 30.0,
+      "scores": {
+        "pseudo": 10.0,
+        "sql": 4.0,
+        "verbal": 16.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 19 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI022",
+      "name": "Velan K",
+      "email": "E24AI022@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 30.0,
+      "scores": {
+        "pseudo": 12.0,
+        "sql": 6.0,
+        "verbal": 12.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 6 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS007",
+      "name": "Raguprasath S",
+      "email": "e24cs007@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 29.5,
+      "scores": {
+        "pseudo": 11.0,
+        "sql": 7.5,
+        "verbal": 11.0,
+        "coding": 0.0
+      },
+      "duration": "27 mins 25 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CY023",
+      "name": "JANAPRIYA",
+      "email": "E24CY023@shanmugha.edu.in",
+      "program": "CYBERSECURITY",
+      "grade": 29.0,
+      "scores": {
+        "pseudo": 4.0,
+        "sql": 4.0,
+        "verbal": 6.0,
+        "coding": 15.0
+      },
+      "duration": "1 hour 11 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI091",
+      "name": "Muhammed Razi",
+      "email": "e24ai091@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 28.5,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 5.5,
+        "verbal": 17.0,
+        "coding": 0.0
+      },
+      "duration": "35 mins 48 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI050",
+      "name": "Shalini K",
+      "email": "E24AI050@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 28.0,
+      "scores": {
+        "pseudo": 10.0,
+        "sql": 4.0,
+        "verbal": 14.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 19 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI136",
+      "name": "Dharshini R",
+      "email": "E24AI136@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 28.0,
+      "scores": {
+        "pseudo": 8.0,
+        "sql": 5.0,
+        "verbal": 15.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 18 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI029",
+      "name": "Amirtagadesan M",
+      "email": "E24AI029@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 27.5,
+      "scores": {
+        "pseudo": 10.0,
+        "sql": 5.5,
+        "verbal": 12.0,
+        "coding": 0.0
+      },
+      "duration": "55 mins 57 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI124",
+      "name": "Gummadi Mouli Nagavardhan",
+      "email": "E24AI124@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 27.5,
+      "scores": {
+        "pseudo": 10.0,
+        "sql": 2.0,
+        "verbal": 5.0,
+        "coding": 10.5
+      },
+      "duration": "1 hour 24 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI057",
+      "name": "Muhammed Fahid N K",
+      "email": "E24AI057@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 27.0,
+      "scores": {
+        "pseudo": 5.0,
+        "sql": 5.0,
+        "verbal": 17.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 9 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS048",
+      "name": "Mohammed Rishal C K",
+      "email": "E24CS048@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 27.0,
+      "scores": {
+        "pseudo": 13.0,
+        "sql": 3.0,
+        "verbal": 11.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 19 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI059",
+      "name": "Niranjan M",
+      "email": "e24ai059@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 26.5,
+      "scores": {
+        "pseudo": 7.0,
+        "sql": 6.5,
+        "verbal": 13.0,
+        "coding": 0.0
+      },
+      "duration": "32 mins 19 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI108",
+      "name": "Yamini S",
+      "email": "E24AI108@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 26.0,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 6.0,
+        "verbal": 14.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 20 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI139",
+      "name": "Deepasri S",
+      "email": "E24AI139@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 26.0,
+      "scores": {
+        "pseudo": 5.0,
+        "sql": 5.0,
+        "verbal": 16.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 19 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI035",
+      "name": "Visweswaran P",
+      "email": "E24AI035@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 26.0,
+      "scores": {
+        "pseudo": 3.0,
+        "sql": 4.0,
+        "verbal": 4.0,
+        "coding": 15.0
+      },
+      "duration": "1 hour 30 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI126",
+      "name": "Prabhavathi S",
+      "email": "E24AI126@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 25.5,
+      "scores": {
+        "pseudo": 9.0,
+        "sql": 4.5,
+        "verbal": 12.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 20 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI128",
+      "name": "Nisha begam M",
+      "email": "E24AI128@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 25.0,
+      "scores": {
+        "pseudo": 9.0,
+        "sql": 4.0,
+        "verbal": 12.0,
+        "coding": 0.0
+      },
+      "duration": "50 mins 8 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI137",
+      "name": "Gowri S",
+      "email": "E24AI137@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 25.0,
+      "scores": {
+        "pseudo": 2.0,
+        "sql": 2.0,
+        "verbal": 6.0,
+        "coding": 15.0
+      },
+      "duration": "1 hour 7 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI120",
+      "name": "Narisetti Maruthi Sukumar",
+      "email": "E24AI120@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 25.0,
+      "scores": {
+        "pseudo": 11.0,
+        "sql": 1.0,
+        "verbal": 13.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 13 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS035",
+      "name": "Prathipa D",
+      "email": "E24CS035@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 25.0,
+      "scores": {
+        "pseudo": 7.0,
+        "sql": 3.0,
+        "verbal": 15.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 25 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS025",
+      "name": "Nitharshana T",
+      "email": "E24CS025@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 24.5,
+      "scores": {
+        "pseudo": 7.0,
+        "sql": 3.5,
+        "verbal": 14.0,
+        "coding": 0.0
+      },
+      "duration": "31 mins 3 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS059",
+      "name": "Muhammad Nihal",
+      "email": "E24CS059@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 24.5,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 3.5,
+        "verbal": 15.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 5 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI045",
+      "name": "Dharshini M",
+      "email": "e24ai045@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 24.5,
+      "scores": {
+        "pseudo": 14.0,
+        "sql": 2.5,
+        "verbal": 8.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 28 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT068",
+      "name": "Arunraj S",
+      "email": "E24IT068@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 24.5,
+      "scores": {
+        "pseudo": 8.0,
+        "sql": 6.5,
+        "verbal": 10.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 30 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI070",
+      "name": "Dhaniyasri A",
+      "email": "E24AI070@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 24.0,
+      "scores": {
+        "pseudo": 11.0,
+        "sql": 5.0,
+        "verbal": 8.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 25 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI047",
+      "name": "Bharath P",
+      "email": "E24AI047@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 23.5,
+      "scores": {
+        "pseudo": 10.0,
+        "sql": 5.5,
+        "verbal": 8.0,
+        "coding": 0.0
+      },
+      "duration": "18 mins 53 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CY014",
+      "name": "JEEVIKA V",
+      "email": "E24CY014@shanmugha.edu.in",
+      "program": "CYBERSECURITY",
+      "grade": 23.0,
+      "scores": {
+        "pseudo": 10.0,
+        "sql": 2.0,
+        "verbal": 11.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 25 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI079",
+      "name": "Vaikunda muthu K",
+      "email": "E24AI079@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 23.0,
+      "scores": {
+        "pseudo": 8.0,
+        "sql": 7.0,
+        "verbal": 8.0,
+        "coding": 0.0
+      },
+      "duration": "51 mins 8 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI086",
+      "name": "Vadhudullah S",
+      "email": "E24AI086@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 23.0,
+      "scores": {
+        "pseudo": 8.0,
+        "sql": 5.0,
+        "verbal": 10.0,
+        "coding": 0.0
+      },
+      "duration": "57 mins 44 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS075",
+      "name": "Siva raj S",
+      "email": "E24CS075@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 23.0,
+      "scores": {
+        "pseudo": 5.0,
+        "sql": 1.0,
+        "verbal": 5.0,
+        "coding": 12.0
+      },
+      "duration": "1 hour 22 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT003",
+      "name": "Priyadharshini D",
+      "email": "E24IT003@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 23.0,
+      "scores": {
+        "pseudo": 7.0,
+        "sql": 5.0,
+        "verbal": 11.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 27 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI133",
+      "name": "Subha shree N",
+      "email": "E24AI133@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 23.0,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 6.0,
+        "verbal": 11.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 17 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI016",
+      "name": "Nisha Harini S",
+      "email": "E24AI016@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 22.5,
+      "scores": {
+        "pseudo": 4.0,
+        "sql": 2.5,
+        "verbal": 16.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 11 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT005",
+      "name": "Monika S",
+      "email": "E24IT005@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 22.0,
+      "scores": {
+        "pseudo": 7.0,
+        "sql": 3.0,
+        "verbal": 12.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 30 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI107",
+      "name": "Muhammed Dilshad A",
+      "email": "E24AI107@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 21.5,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 2.5,
+        "verbal": 13.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 1 min",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI132",
+      "name": "Joshika S",
+      "email": "E24AI132@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 21.5,
+      "scores": {
+        "pseudo": 9.0,
+        "sql": 5.5,
+        "verbal": 7.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 24 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI093",
+      "name": "Ayishath Najma P",
+      "email": "E24AI093@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 21.0,
+      "scores": {
+        "pseudo": 4.0,
+        "sql": 2.0,
+        "verbal": 15.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 25 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI106",
+      "name": "Akshaya P P",
+      "email": "E24AI106@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 20.5,
+      "scores": {
+        "pseudo": 3.0,
+        "sql": 2.5,
+        "verbal": 15.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 24 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT049",
+      "name": "Punithraj P",
+      "email": "E24IT049@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 20.5,
+      "scores": {
+        "pseudo": 3.0,
+        "sql": 3.5,
+        "verbal": 14.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 23 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI082",
+      "name": "Tebin Joseph Roja",
+      "email": "e24ai082@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 20.5,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 3.5,
+        "verbal": 11.0,
+        "coding": 0.0
+      },
+      "duration": "18 mins 51 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI102",
+      "name": "Madala Ayyappa",
+      "email": "E24AI102@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 20.5,
+      "scores": {
+        "pseudo": 10.0,
+        "sql": 2.5,
+        "verbal": 8.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 17 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT021",
+      "name": "Ranjith D",
+      "email": "e24it021@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 20.0,
+      "scores": {
+        "pseudo": 4.0,
+        "sql": 4.0,
+        "verbal": 12.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 8 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI066",
+      "name": "Rashin Shaji",
+      "email": "E24AI066@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 20.0,
+      "scores": {
+        "pseudo": 5.0,
+        "sql": 2.0,
+        "verbal": 13.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 10 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT040",
+      "name": "Sabarideepa BT",
+      "email": "E24IT040@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 20.0,
+      "scores": {
+        "pseudo": 5.0,
+        "sql": 3.0,
+        "verbal": 12.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 27 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI130",
+      "name": "R",
+      "email": "e24ai130@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 20.0,
+      "scores": {
+        "pseudo": 9.0,
+        "sql": 5.0,
+        "verbal": 6.0,
+        "coding": 0.0
+      },
+      "duration": "49 mins 24 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT072",
+      "name": "Mounika P",
+      "email": "E24IT072@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 20.0,
+      "scores": {
+        "pseudo": 9.0,
+        "sql": 3.0,
+        "verbal": 8.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 27 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT066",
+      "name": "Dharshini I",
+      "email": "E24IT066@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 19.5,
+      "scores": {
+        "pseudo": 8.0,
+        "sql": 2.5,
+        "verbal": 9.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 27 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT060",
+      "name": "Varshini G",
+      "email": "E24IT060@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 19.5,
+      "scores": {
+        "pseudo": 4.0,
+        "sql": 4.5,
+        "verbal": 11.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 22 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT030",
+      "name": "Mukesh K",
+      "email": "E24IT030@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 19.0,
+      "scores": {
+        "pseudo": 9.0,
+        "sql": 2.0,
+        "verbal": 8.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 24 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI090",
+      "name": "Munthazir P",
+      "email": "E24AI090@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 19.0,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 5.0,
+        "verbal": 8.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 1 min",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT062",
+      "name": "Devaki P",
+      "email": "E24IT062@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 19.0,
+      "scores": {
+        "pseudo": 7.0,
+        "sql": 4.0,
+        "verbal": 8.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 22 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI048",
+      "name": "Fiza Noor Kolakkattil",
+      "email": "e24ai048@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 19.0,
+      "scores": {
+        "pseudo": 4.0,
+        "sql": 3.0,
+        "verbal": 12.0,
+        "coding": 0.0
+      },
+      "duration": "36 mins 20 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT080",
+      "name": "Radhakrishnan",
+      "email": "E24IT080@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 19.0,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 1.0,
+        "verbal": 12.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 23 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS046",
+      "name": "Sanjay K",
+      "email": "E24CS046@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 18.5,
+      "scores": {
+        "pseudo": 9.0,
+        "sql": 4.5,
+        "verbal": 5.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 26 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI129",
+      "name": "Pooja S",
+      "email": "E24AI129@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 18.5,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 2.5,
+        "verbal": 10.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 17 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT056",
+      "name": "Jai Prabakaran G",
+      "email": "E24IT056@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 18.5,
+      "scores": {
+        "pseudo": 8.0,
+        "sql": 1.5,
+        "verbal": 9.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 23 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS086",
+      "name": "Karan G",
+      "email": "E24CS086@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 18.0,
+      "scores": {
+        "pseudo": 8.0,
+        "sql": 1.0,
+        "verbal": 9.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 22 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS071",
+      "name": "Sandhya Rani",
+      "email": "e24cs071@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 18.0,
+      "scores": {
+        "pseudo": 5.0,
+        "sql": 3.0,
+        "verbal": 10.0,
+        "coding": 0.0
+      },
+      "duration": "14 mins 30 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI134",
+      "name": "Komera Srikanth",
+      "email": "E24AI134@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 18.0,
+      "scores": {
+        "pseudo": 4.0,
+        "sql": 4.0,
+        "verbal": 10.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 4 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI131",
+      "name": "Sripriya L",
+      "email": "E24AI131@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 17.5,
+      "scores": {
+        "pseudo": 5.0,
+        "sql": 1.5,
+        "verbal": 11.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 21 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI109",
+      "name": "Meka Mallikarjuna Rao",
+      "email": "E24AI109@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 17.5,
+      "scores": {
+        "pseudo": 7.0,
+        "sql": 1.5,
+        "verbal": 9.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 17 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT059",
+      "name": "Kumar V",
+      "email": "E24IT059@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 17.5,
+      "scores": {
+        "pseudo": 9.0,
+        "sql": 1.5,
+        "verbal": 7.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 27 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI110",
+      "name": "Isha T K",
+      "email": "E24AI110@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 17.0,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 2.0,
+        "verbal": 9.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 12 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI051",
+      "name": "Kalki L",
+      "email": "E24AI051@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 17.0,
+      "scores": {
+        "pseudo": 5.0,
+        "sql": 1.0,
+        "verbal": 11.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 6 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT071",
+      "name": "Ranjithkumar M",
+      "email": "E24IT071@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 16.5,
+      "scores": {
+        "pseudo": 9.0,
+        "sql": 2.5,
+        "verbal": 5.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 23 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT070",
+      "name": "Gowsalya R",
+      "email": "E24IT070@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 16.0,
+      "scores": {
+        "pseudo": 3.0,
+        "sql": 4.0,
+        "verbal": 9.0,
+        "coding": 0.0
+      },
+      "duration": "10 mins 52 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI140",
+      "name": "Prasanna M",
+      "email": "e24ai140@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 16.0,
+      "scores": {
+        "pseudo": 4.0,
+        "sql": 4.0,
+        "verbal": 8.0,
+        "coding": 0.0
+      },
+      "duration": "11 mins 33 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI111",
+      "name": "Muhammed Shaheem KP",
+      "email": "e24ai111@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 16.0,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 2.0,
+        "verbal": 8.0,
+        "coding": 0.0
+      },
+      "duration": "32 mins 3 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI007",
+      "name": "Santhosh S",
+      "email": "e24ai007@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 15.5,
+      "scores": {
+        "pseudo": 5.0,
+        "sql": 3.5,
+        "verbal": 7.0,
+        "coding": 0.0
+      },
+      "duration": "12 mins 55 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI101",
+      "name": "Kenisha S",
+      "email": "E24AI101@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 15.0,
+      "scores": {
+        "pseudo": 5.0,
+        "sql": 1.0,
+        "verbal": 9.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 11 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS067",
+      "name": "D Pavan Varma",
+      "email": "e24cs067@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 15.0,
+      "scores": {
+        "pseudo": 5.0,
+        "sql": 2.0,
+        "verbal": 8.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 19 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT014",
+      "name": "Dhanush N L",
+      "email": "E24IT014@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 15.0,
+      "scores": {
+        "pseudo": 5.0,
+        "sql": 3.0,
+        "verbal": 7.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 26 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT028",
+      "name": "Jayasri B",
+      "email": "E24IT028@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 15.0,
+      "scores": {
+        "pseudo": 3.0,
+        "sql": 4.0,
+        "verbal": 8.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 30 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT019",
+      "name": "Kanishkar S",
+      "email": "E24IT019@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 15.0,
+      "scores": {
+        "pseudo": 4.0,
+        "sql": 4.0,
+        "verbal": 7.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 3 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI138",
+      "name": "Muniyappan P",
+      "email": "E24AI138@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 14.5,
+      "scores": {
+        "pseudo": 3.0,
+        "sql": 2.5,
+        "verbal": 9.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT012",
+      "name": "Jayasri J",
+      "email": "E24IT012@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 14.5,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 0.5,
+        "verbal": 8.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 23 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI141",
+      "name": "Ganikha N",
+      "email": "E24AI141@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 14.0,
+      "scores": {
+        "pseudo": 2.0,
+        "sql": 3.0,
+        "verbal": 9.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 11 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI085",
+      "name": "Threesha S",
+      "email": "E24AI085@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 14.0,
+      "scores": {
+        "pseudo": 4.0,
+        "sql": 5.0,
+        "verbal": 5.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 4 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT037",
+      "name": "R Arivazhagan",
+      "email": "e24it037@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 14.0,
+      "scores": {
+        "pseudo": 4.0,
+        "sql": 2.0,
+        "verbal": 8.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 23 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS066",
+      "name": "Haritha",
+      "email": "e24cs066@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 13.0,
+      "scores": {
+        "pseudo": 2.0,
+        "sql": 5.0,
+        "verbal": 6.0,
+        "coding": 0.0
+      },
+      "duration": "14 mins 31 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI043",
+      "name": "Vidhya Sri S",
+      "email": "E24AI043@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 13.0,
+      "scores": {
+        "pseudo": 5.0,
+        "sql": 4.0,
+        "verbal": 4.0,
+        "coding": 0.0
+      },
+      "duration": "56 mins 1 sec",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT033",
+      "name": "Sudharsan M",
+      "email": "E24IT033@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 12.5,
+      "scores": {
+        "pseudo": 4.0,
+        "sql": 1.5,
+        "verbal": 7.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 26 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT055",
+      "name": "Bavan R",
+      "email": "E24IT055@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 10.5,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 2.5,
+        "verbal": 2.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 25 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI118",
+      "name": "Shaik Najeer",
+      "email": "E24AI118@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 9.0,
+      "scores": {
+        "pseudo": 3.0,
+        "sql": 2.0,
+        "verbal": 4.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 7 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT073",
+      "name": "Tharun J D",
+      "email": "E24IT073@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 9.0,
+      "scores": {
+        "pseudo": 4.0,
+        "sql": 0.0,
+        "verbal": 5.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 23 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT067",
+      "name": "Kishore D",
+      "email": "E24IT067@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 8.0,
+      "scores": {
+        "pseudo": 1.0,
+        "sql": 3.0,
+        "verbal": 4.0,
+        "coding": 0.0
+      },
+      "duration": "24 mins 45 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT041",
+      "name": "Gokul  K",
+      "email": "E24IT041@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 7.5,
+      "scores": {
+        "pseudo": 1.0,
+        "sql": 2.5,
+        "verbal": 4.0,
+        "coding": 0.0
+      },
+      "duration": "44 mins 10 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "732724106018",
+      "name": "G. P. Jayalakshmi",
+      "email": "e24ec071@shanmugha.edu.in",
+      "program": "?",
+      "grade": 0.0,
+      "scores": {
+        "pseudo": 0.0,
+        "sql": 0.0,
+        "verbal": 0.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 30 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "732724106025",
+      "name": "Menaga Gandhi N",
+      "email": "e24ec026@shanmugha.edu.in",
+      "program": "?",
+      "grade": 0.0,
+      "scores": {
+        "pseudo": 0.0,
+        "sql": 0.0,
+        "verbal": 0.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 30 mins",
+      "status": "Finished"
+    }
+  ],
+  "top15": [
+    {
+      "id": "E24IT039",
+      "name": "Sanjay V",
+      "email": "E24IT039@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 66.0,
+      "scores": {
+        "pseudo": 12.0,
+        "sql": 8.0,
+        "verbal": 16.0,
+        "coding": 30.0
+      },
+      "duration": "1 hour 20 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS085",
+      "name": "Jeevanandham S",
+      "email": "E24CS085@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 65.0,
+      "scores": {
+        "pseudo": 13.0,
+        "sql": 7.0,
+        "verbal": 15.0,
+        "coding": 30.0
+      },
+      "duration": "1 hour 13 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI008",
+      "name": "Gunanithi R",
+      "email": "E24AI008@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 64.5,
+      "scores": {
+        "pseudo": 11.0,
+        "sql": 6.5,
+        "verbal": 17.0,
+        "coding": 30.0
+      },
+      "duration": "53 mins 13 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CY057",
+      "name": "KABILAN C",
+      "email": "E24CY057@shanmugha.edu.in",
+      "program": "CYBERSECURITY",
+      "grade": 64.0,
+      "scores": {
+        "pseudo": 13.0,
+        "sql": 7.0,
+        "verbal": 17.0,
+        "coding": 27.0
+      },
+      "duration": "40 mins 29 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI069",
+      "name": "Kavin L",
+      "email": "E24AI069@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 63.0,
+      "scores": {
+        "pseudo": 11.0,
+        "sql": 6.0,
+        "verbal": 16.0,
+        "coding": 30.0
+      },
+      "duration": "1 hour 5 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS030",
+      "name": "ASHIK AHAMED",
+      "email": "e24cs030@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 63.0,
+      "scores": {
+        "pseudo": 13.0,
+        "sql": 3.0,
+        "verbal": 17.0,
+        "coding": 30.0
+      },
+      "duration": "36 mins 47 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS057",
+      "name": "Senthamil R",
+      "email": "E24CS057@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 62.5,
+      "scores": {
+        "pseudo": 13.0,
+        "sql": 7.5,
+        "verbal": 18.0,
+        "coding": 24.0
+      },
+      "duration": "1 hour 28 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS016",
+      "name": "Kiruthika D",
+      "email": "E24CS016@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 62.0,
+      "scores": {
+        "pseudo": 13.0,
+        "sql": 5.0,
+        "verbal": 14.0,
+        "coding": 30.0
+      },
+      "duration": "1 hour 14 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS074",
+      "name": "Bhavya S",
+      "email": "E24CS074@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 62.0,
+      "scores": {
+        "pseudo": 13.0,
+        "sql": 7.0,
+        "verbal": 15.0,
+        "coding": 27.0
+      },
+      "duration": "1 hour 22 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI011",
+      "name": "Ajay S",
+      "email": "E24AI011@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 62.0,
+      "scores": {
+        "pseudo": 8.0,
+        "sql": 8.0,
+        "verbal": 19.0,
+        "coding": 27.0
+      },
+      "duration": "57 mins 33 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS076",
+      "name": "Hariharan S",
+      "email": "E24CS076@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 61.0,
+      "scores": {
+        "pseudo": 14.0,
+        "sql": 4.0,
+        "verbal": 13.0,
+        "coding": 30.0
+      },
+      "duration": "1 hour 22 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS024",
+      "name": "Kiran S",
+      "email": "E24CS024@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 58.5,
+      "scores": {
+        "pseudo": 14.0,
+        "sql": 4.5,
+        "verbal": 10.0,
+        "coding": 30.0
+      },
+      "duration": "1 hour 23 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS037",
+      "name": "S Logesh",
+      "email": "e24cs037@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 58.0,
+      "scores": {
+        "pseudo": 14.0,
+        "sql": 7.0,
+        "verbal": 19.0,
+        "coding": 18.0
+      },
+      "duration": "1 hour 25 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI013",
+      "name": "Vishal K.R",
+      "email": "E24AI013@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 58.0,
+      "scores": {
+        "pseudo": 12.0,
+        "sql": 6.5,
+        "verbal": 14.0,
+        "coding": 25.5
+      },
+      "duration": "1 hour 1 min",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI077",
+      "name": "Abhi Jayakumar",
+      "email": "E24AI077@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 58.0,
+      "scores": {
+        "pseudo": 9.0,
+        "sql": 5.0,
+        "verbal": 14.0,
+        "coding": 30.0
+      },
+      "duration": "1 hour 8 mins",
+      "status": "Finished"
+    }
+  ],
+  "bottom15": [
+    {
+      "id": "732724106025",
+      "name": "Menaga Gandhi N",
+      "email": "e24ec026@shanmugha.edu.in",
+      "program": "?",
+      "grade": 0.0,
+      "scores": {
+        "pseudo": 0.0,
+        "sql": 0.0,
+        "verbal": 0.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 30 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "732724106018",
+      "name": "G. P. Jayalakshmi",
+      "email": "e24ec071@shanmugha.edu.in",
+      "program": "?",
+      "grade": 0.0,
+      "scores": {
+        "pseudo": 0.0,
+        "sql": 0.0,
+        "verbal": 0.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 30 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT041",
+      "name": "Gokul  K",
+      "email": "E24IT041@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 7.5,
+      "scores": {
+        "pseudo": 1.0,
+        "sql": 2.5,
+        "verbal": 4.0,
+        "coding": 0.0
+      },
+      "duration": "44 mins 10 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT067",
+      "name": "Kishore D",
+      "email": "E24IT067@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 8.0,
+      "scores": {
+        "pseudo": 1.0,
+        "sql": 3.0,
+        "verbal": 4.0,
+        "coding": 0.0
+      },
+      "duration": "24 mins 45 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT073",
+      "name": "Tharun J D",
+      "email": "E24IT073@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 9.0,
+      "scores": {
+        "pseudo": 4.0,
+        "sql": 0.0,
+        "verbal": 5.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 23 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI118",
+      "name": "Shaik Najeer",
+      "email": "E24AI118@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 9.0,
+      "scores": {
+        "pseudo": 3.0,
+        "sql": 2.0,
+        "verbal": 4.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 7 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT055",
+      "name": "Bavan R",
+      "email": "E24IT055@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 10.5,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 2.5,
+        "verbal": 2.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 25 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT033",
+      "name": "Sudharsan M",
+      "email": "E24IT033@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 12.5,
+      "scores": {
+        "pseudo": 4.0,
+        "sql": 1.5,
+        "verbal": 7.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 26 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI043",
+      "name": "Vidhya Sri S",
+      "email": "E24AI043@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 13.0,
+      "scores": {
+        "pseudo": 5.0,
+        "sql": 4.0,
+        "verbal": 4.0,
+        "coding": 0.0
+      },
+      "duration": "56 mins 1 sec",
+      "status": "Finished"
+    },
+    {
+      "id": "E24CS066",
+      "name": "Haritha",
+      "email": "e24cs066@shanmugha.edu.in",
+      "program": "CSE",
+      "grade": 13.0,
+      "scores": {
+        "pseudo": 2.0,
+        "sql": 5.0,
+        "verbal": 6.0,
+        "coding": 0.0
+      },
+      "duration": "14 mins 31 secs",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT037",
+      "name": "R Arivazhagan",
+      "email": "e24it037@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 14.0,
+      "scores": {
+        "pseudo": 4.0,
+        "sql": 2.0,
+        "verbal": 8.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 23 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI085",
+      "name": "Threesha S",
+      "email": "E24AI085@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 14.0,
+      "scores": {
+        "pseudo": 4.0,
+        "sql": 5.0,
+        "verbal": 5.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 4 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI141",
+      "name": "Ganikha N",
+      "email": "E24AI141@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 14.0,
+      "scores": {
+        "pseudo": 2.0,
+        "sql": 3.0,
+        "verbal": 9.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 11 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24IT012",
+      "name": "Jayasri J",
+      "email": "E24IT012@shanmugha.edu.in",
+      "program": "IT",
+      "grade": 14.5,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 0.5,
+        "verbal": 8.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour 23 mins",
+      "status": "Finished"
+    },
+    {
+      "id": "E24AI138",
+      "name": "Muniyappan P",
+      "email": "E24AI138@shanmugha.edu.in",
+      "program": "AI-DS",
+      "grade": 14.5,
+      "scores": {
+        "pseudo": 3.0,
+        "sql": 2.5,
+        "verbal": 9.0,
+        "coding": 0.0
+      },
+      "duration": "1 hour",
+      "status": "Finished"
+    }
+  ],
+  "elite_batch": {
+    "label": "Elite Batch",
+    "students": [
+      {
+        "id": "E24AI005",
+        "name": "Sanjay K M",
+        "email": "E24AI005@shanmugha.edu.in",
+        "program": "AI-DS",
+        "grade": 57.0,
+        "scores": {
+          "pseudo": 8.0,
+          "sql": 4.0,
+          "verbal": 15.0,
+          "coding": 30.0
+        },
+        "duration": "1 hour 5 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24CS028",
+        "name": "Nivas L",
+        "email": "E24CS028@shanmugha.edu.in",
+        "program": "CSE",
+        "grade": 56.0,
+        "scores": {
+          "pseudo": 12.0,
+          "sql": 3.0,
+          "verbal": 11.0,
+          "coding": 30.0
+        },
+        "duration": "1 hour 26 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24AI073",
+        "name": "Yuvarajan S",
+        "email": "E24AI073@shanmugha.edu.in",
+        "program": "AI-DS",
+        "grade": 50.0,
+        "scores": {
+          "pseudo": 11.0,
+          "sql": 7.0,
+          "verbal": 17.0,
+          "coding": 15.0
+        },
+        "duration": "55 mins 8 secs",
+        "status": "Finished"
+      },
+      {
+        "id": "E24CS080",
+        "name": "Saravanan C",
+        "email": "E24CS080@shanmugha.edu.in",
+        "program": "CSE",
+        "grade": 48.0,
+        "scores": {
+          "pseudo": 12.0,
+          "sql": 5.0,
+          "verbal": 16.0,
+          "coding": 15.0
+        },
+        "duration": "1 hour 25 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24CS045",
+        "name": "Arthi M",
+        "email": "E24CS045@shanmugha.edu.in",
+        "program": "CSE",
+        "grade": 47.0,
+        "scores": {
+          "pseudo": 7.0,
+          "sql": 5.0,
+          "verbal": 14.0,
+          "coding": 21.0
+        },
+        "duration": "1 hour 15 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24CS009",
+        "name": "Abarna M",
+        "email": "E24CS009@shanmugha.edu.in",
+        "program": "CSE",
+        "grade": 45.0,
+        "scores": {
+          "pseudo": 10.0,
+          "sql": 5.5,
+          "verbal": 16.0,
+          "coding": 13.5
+        },
+        "duration": "1 hour 28 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24IT009",
+        "name": "Dhanushri J",
+        "email": "E24IT009@shanmugha.edu.in",
+        "program": "IT",
+        "grade": 44.5,
+        "scores": {
+          "pseudo": 11.0,
+          "sql": 2.5,
+          "verbal": 16.0,
+          "coding": 15.0
+        },
+        "duration": "1 hour 30 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24CS049",
+        "name": "Shalbina D",
+        "email": "E24CS049@shanmugha.edu.in",
+        "program": "CSE",
+        "grade": 42.0,
+        "scores": {
+          "pseudo": 10.0,
+          "sql": 5.0,
+          "verbal": 15.0,
+          "coding": 12.0
+        },
+        "duration": "1 hour 28 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24AI027",
+        "name": "Dharun G",
+        "email": "E24AI027@shanmugha.edu.in",
+        "program": "AI-DS",
+        "grade": 41.5,
+        "scores": {
+          "pseudo": 11.0,
+          "sql": 2.5,
+          "verbal": 13.0,
+          "coding": 15.0
+        },
+        "duration": "1 hour 23 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24CS077",
+        "name": "Arthi A",
+        "email": "E24CS077@shanmugha.edu.in",
+        "program": "CSE",
+        "grade": 40.5,
+        "scores": {
+          "pseudo": 9.0,
+          "sql": 3.5,
+          "verbal": 13.0,
+          "coding": 15.0
+        },
+        "duration": "1 hour 27 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24AI078",
+        "name": "Darani S.V",
+        "email": "E24AI078@shanmugha.edu.in",
+        "program": "AI-DS",
+        "grade": 39.5,
+        "scores": {
+          "pseudo": 11.0,
+          "sql": 2.5,
+          "verbal": 11.0,
+          "coding": 15.0
+        },
+        "duration": "1 hour 23 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24CS015",
+        "name": "Durkasri M",
+        "email": "E24CS015@shanmugha.edu.in",
+        "program": "CSE",
+        "grade": 38.5,
+        "scores": {
+          "pseudo": 9.0,
+          "sql": 0.5,
+          "verbal": 11.0,
+          "coding": 18.0
+        },
+        "duration": "1 hour 8 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24CS031",
+        "name": "Gopika S",
+        "email": "E24CS031@shanmugha.edu.in",
+        "program": "CSE",
+        "grade": 38.5,
+        "scores": {
+          "pseudo": 7.0,
+          "sql": 3.0,
+          "verbal": 15.0,
+          "coding": 13.5
+        },
+        "duration": "1 hour 27 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24CS032",
+        "name": "Vidhya S",
+        "email": "E24CS032@shanmugha.edu.in",
+        "program": "CSE",
+        "grade": 37.0,
+        "scores": {
+          "pseudo": 8.0,
+          "sql": 3.0,
+          "verbal": 11.0,
+          "coding": 15.0
+        },
+        "duration": "1 hour 28 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24CS073",
+        "name": "Aarthi M",
+        "email": "E24CS073@shanmugha.edu.in",
+        "program": "CSE",
+        "grade": 35.5,
+        "scores": {
+          "pseudo": 8.0,
+          "sql": 1.5,
+          "verbal": 11.0,
+          "coding": 15.0
+        },
+        "duration": "1 hour 13 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24IT053",
+        "name": "Kavika M",
+        "email": "E24IT053@shanmugha.edu.in",
+        "program": "IT",
+        "grade": 34.0,
+        "scores": {
+          "pseudo": 13.0,
+          "sql": 1.0,
+          "verbal": 11.0,
+          "coding": 9.0
+        },
+        "duration": "1 hour 28 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24CS034",
+        "name": "Sahaya Mary Lathika M",
+        "email": "E24CS034@shanmugha.edu.in",
+        "program": "CSE",
+        "grade": 27.5,
+        "scores": {
+          "pseudo": 7.0,
+          "sql": 3.5,
+          "verbal": 8.0,
+          "coding": 9.0
+        },
+        "duration": "1 hour 20 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24IT036",
+        "name": "Rimjhim Kumari B",
+        "email": "E24IT036@shanmugha.edu.in",
+        "program": "IT",
+        "grade": 27.0,
+        "scores": {
+          "pseudo": 9.0,
+          "sql": 2.0,
+          "verbal": 16.0,
+          "coding": 0.0
+        },
+        "duration": "57 mins 18 secs",
+        "status": "Finished"
+      },
+      {
+        "id": "E24CS061",
+        "name": "Mahalakshmi T",
+        "email": "E24CS061@shanmugha.edu.in",
+        "program": "CSE",
+        "grade": 26.5,
+        "scores": {
+          "pseudo": 8.0,
+          "sql": 6.0,
+          "verbal": 11.0,
+          "coding": 1.5
+        },
+        "duration": "1 hour 30 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24AI041",
+        "name": "Shatha K.R",
+        "email": "E24AI041@shanmugha.edu.in",
+        "program": "AI-DS",
+        "grade": 25.0,
+        "scores": {
+          "pseudo": 12.0,
+          "sql": 3.0,
+          "verbal": 10.0,
+          "coding": 0.0
+        },
+        "duration": "1 hour 24 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24IT023",
+        "name": "Dinesh M",
+        "email": "E24IT023@shanmugha.edu.in",
+        "program": "IT",
+        "grade": 24.0,
+        "scores": {
+          "pseudo": 12.0,
+          "sql": 6.0,
+          "verbal": 6.0,
+          "coding": 0.0
+        },
+        "duration": "1 hour 25 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24AI143",
+        "name": "Shanmughapriyaa P",
+        "email": "E24AI143@shanmugha.edu.in",
+        "program": "AI-DS",
+        "grade": 23.5,
+        "scores": {
+          "pseudo": 10.0,
+          "sql": 1.5,
+          "verbal": 12.0,
+          "coding": 0.0
+        },
+        "duration": "1 hour 25 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24AI017",
+        "name": "Sridhar G",
+        "email": "E24AI017@shanmugha.edu.in",
+        "program": "AI-DS",
+        "grade": 22.5,
+        "scores": {
+          "pseudo": 6.0,
+          "sql": 2.5,
+          "verbal": 14.0,
+          "coding": 0.0
+        },
+        "duration": "1 hour 5 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24IT061",
+        "name": "Naga sabarish I",
+        "email": "E24IT061@shanmugha.edu.in",
+        "program": "IT",
+        "grade": 22.0,
+        "scores": {
+          "pseudo": 11.0,
+          "sql": 3.0,
+          "verbal": 8.0,
+          "coding": 0.0
+        },
+        "duration": "1 hour 21 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24IT082",
+        "name": "Bhuvana P",
+        "email": "E24IT082@shanmugha.edu.in",
+        "program": "IT",
+        "grade": 22.0,
+        "scores": {
+          "pseudo": 5.0,
+          "sql": 4.0,
+          "verbal": 13.0,
+          "coding": 0.0
+        },
+        "duration": "1 hour 30 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24AI021",
+        "name": "Vaishnavi D",
+        "email": "E24AI021@shanmugha.edu.in",
+        "program": "AI-DS",
+        "grade": 21.5,
+        "scores": {
+          "pseudo": 7.0,
+          "sql": 1.5,
+          "verbal": 13.0,
+          "coding": 0.0
+        },
+        "duration": "1 hour 12 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24IT018",
+        "name": "Praveena S",
+        "email": "E24IT018@shanmugha.edu.in",
+        "program": "IT",
+        "grade": 21.0,
+        "scores": {
+          "pseudo": 6.0,
+          "sql": 4.0,
+          "verbal": 11.0,
+          "coding": 0.0
+        },
+        "duration": "1 hour 23 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24IT017",
+        "name": "Kokitha K",
+        "email": "E24IT017@shanmugha.edu.in",
+        "program": "IT",
+        "grade": 20.5,
+        "scores": {
+          "pseudo": 5.0,
+          "sql": 4.5,
+          "verbal": 11.0,
+          "coding": 0.0
+        },
+        "duration": "1 hour 21 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24IT010",
+        "name": "Harini G",
+        "email": "E24IT010@shanmugha.edu.in",
+        "program": "IT",
+        "grade": 20.5,
+        "scores": {
+          "pseudo": 8.0,
+          "sql": 0.5,
+          "verbal": 12.0,
+          "coding": 0.0
+        },
+        "duration": "1 hour 25 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24CS004",
+        "name": "Subashree S",
+        "email": "E24CS004@shanmugha.edu.in",
+        "program": "CSE",
+        "grade": 20.5,
+        "scores": {
+          "pseudo": 5.0,
+          "sql": 4.5,
+          "verbal": 11.0,
+          "coding": 0.0
+        },
+        "duration": "1 hour 29 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24CS019",
+        "name": "Harini T",
+        "email": "E24CS019@shanmugha.edu.in",
+        "program": "CSE",
+        "grade": 20.5,
+        "scores": {
+          "pseudo": 8.0,
+          "sql": 1.5,
+          "verbal": 11.0,
+          "coding": 0.0
+        },
+        "duration": "1 hour 30 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24CS083",
+        "name": "Ponnaiyan J",
+        "email": "E24CS083@shanmugha.edu.in",
+        "program": "CSE",
+        "grade": 20.0,
+        "scores": {
+          "pseudo": 10.0,
+          "sql": 1.0,
+          "verbal": 9.0,
+          "coding": 0.0
+        },
+        "duration": "1 hour 28 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24IT046",
+        "name": "Kavitha M",
+        "email": "E24IT046@shanmugha.edu.in",
+        "program": "IT",
+        "grade": 19.5,
+        "scores": {
+          "pseudo": 5.0,
+          "sql": 3.5,
+          "verbal": 11.0,
+          "coding": 0.0
+        },
+        "duration": "1 hour 28 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24IT054",
+        "name": "Abirami A",
+        "email": "E24IT054@shanmugha.edu.in",
+        "program": "IT",
+        "grade": 19.0,
+        "scores": {
+          "pseudo": 8.0,
+          "sql": 3.0,
+          "verbal": 8.0,
+          "coding": 0.0
+        },
+        "duration": "1 hour 25 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24IT051",
+        "name": "Rohith SK",
+        "email": "E24IT051@shanmugha.edu.in",
+        "program": "IT",
+        "grade": 18.0,
+        "scores": {
+          "pseudo": 8.0,
+          "sql": 4.0,
+          "verbal": 6.0,
+          "coding": 0.0
+        },
+        "duration": "1 hour 21 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24IT052",
+        "name": "Priyanka P",
+        "email": "E24IT052@shanmugha.edu.in",
+        "program": "IT",
+        "grade": 18.0,
+        "scores": {
+          "pseudo": 6.0,
+          "sql": 3.0,
+          "verbal": 9.0,
+          "coding": 0.0
+        },
+        "duration": "1 hour 13 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24IT001",
+        "name": "Vishal S",
+        "email": "E24IT001@shanmugha.edu.in",
+        "program": "IT",
+        "grade": 17.5,
+        "scores": {
+          "pseudo": 4.0,
+          "sql": 3.5,
+          "verbal": 10.0,
+          "coding": 0.0
+        },
+        "duration": "1 hour 20 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24IT004",
+        "name": "Divya  C",
+        "email": "E24IT004@shanmugha.edu.in",
+        "program": "IT",
+        "grade": 16.0,
+        "scores": {
+          "pseudo": 8.0,
+          "sql": 2.0,
+          "verbal": 6.0,
+          "coding": 0.0
+        },
+        "duration": "1 hour 25 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24IT050",
+        "name": "Keerthana K",
+        "email": "E24IT050@shanmugha.edu.in",
+        "program": "IT",
+        "grade": 16.0,
+        "scores": {
+          "pseudo": 6.0,
+          "sql": 1.0,
+          "verbal": 9.0,
+          "coding": 0.0
+        },
+        "duration": "1 hour 30 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24IT069",
+        "name": "Jayalakshmi S",
+        "email": "E24IT069@shanmugha.edu.in",
+        "program": "IT",
+        "grade": 15.5,
+        "scores": {
+          "pseudo": 6.0,
+          "sql": 2.5,
+          "verbal": 7.0,
+          "coding": 0.0
+        },
+        "duration": "1 hour 26 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24AI142",
+        "name": "Nandhitha V",
+        "email": "E24AI142@shanmugha.edu.in",
+        "program": "AI-DS",
+        "grade": 15.5,
+        "scores": {
+          "pseudo": 6.0,
+          "sql": 1.5,
+          "verbal": 8.0,
+          "coding": 0.0
+        },
+        "duration": "1 hour 16 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24AI064",
+        "name": "Santhiya S",
+        "email": "E24AI064@shanmugha.edu.in",
+        "program": "AI-DS",
+        "grade": 15.5,
+        "scores": {
+          "pseudo": 5.0,
+          "sql": 0.5,
+          "verbal": 10.0,
+          "coding": 0.0
+        },
+        "duration": "1 hour 21 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24AI033",
+        "name": "Srinithi P",
+        "email": "E24AI033@shanmugha.edu.in",
+        "program": "AI-DS",
+        "grade": 13.5,
+        "scores": {
+          "pseudo": 2.0,
+          "sql": 3.5,
+          "verbal": 8.0,
+          "coding": 0.0
+        },
+        "duration": "1 hour 19 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24CS029",
+        "name": "Abishek P",
+        "email": "E24CS029@shanmugha.edu.in",
+        "program": "CSE",
+        "grade": 12.0,
+        "scores": {
+          "pseudo": 3.0,
+          "sql": 3.0,
+          "verbal": 6.0,
+          "coding": 0.0
+        },
+        "duration": "1 hour 19 mins",
+        "status": "Finished"
+      },
+      {
+        "id": "E24IT074",
+        "name": "Devi C",
+        "email": "E24IT074@shanmugha.edu.in",
+        "program": "IT",
+        "grade": 10.5,
+        "scores": {
+          "pseudo": 3.0,
+          "sql": 1.5,
+          "verbal": 6.0,
+          "coding": 0.0
+        },
+        "duration": "1 hour 25 mins",
+        "status": "Finished"
+      }
+    ],
+    "summary": {
+      "total": 45,
+      "finished": 45,
+      "not_attempted": 0,
+      "completion_rate": 100.0,
+      "grade_mean": 28.12,
+      "grade_median": 22.5,
+      "grade_max": 57.0,
+      "grade_min": 10.5,
+      "pass_60": 6,
+      "pass_80": 0,
+      "topic_means": {
+        "pseudo": 7.91,
+        "sql": 3.02,
+        "verbal": 11.02,
+        "coding": 6.17
+      }
+    }
+  },
+  "scatter": [
+    {
+      "x": 79.0,
+      "y": 37.5,
+      "gap": 15.0
+    },
+    {
+      "x": 79.0,
+      "y": 34.0,
+      "gap": 21.7
+    },
+    {
+      "x": 74.0,
+      "y": 62.0,
+      "gap": 50.0
+    },
+    {
+      "x": 31.1,
+      "y": 24.5,
+      "gap": 70.0
+    },
+    {
+      "x": 85.0,
+      "y": 25.0,
+      "gap": 75.0
+    },
+    {
+      "x": 83.0,
+      "y": 58.5,
+      "gap": 55.0
+    },
+    {
+      "x": 82.0,
+      "y": 62.0,
+      "gap": 20.0
+    },
+    {
+      "x": 82.0,
+      "y": 61.0,
+      "gap": 60.0
+    },
+    {
+      "x": 88.0,
+      "y": 62.5,
+      "gap": 15.0
+    },
+    {
+      "x": 89.0,
+      "y": 53.5,
+      "gap": 75.0
+    },
+    {
+      "x": 71.0,
+      "y": 56.5,
+      "gap": 55.0
+    },
+    {
+      "x": 23.8,
+      "y": 38.0,
+      "gap": 95.0
+    },
+    {
+      "x": 85.0,
+      "y": 58.0,
+      "gap": 35.0
+    },
+    {
+      "x": 75.0,
+      "y": 47.5,
+      "gap": 55.0
+    },
+    {
+      "x": 90.0,
+      "y": 24.5,
+      "gap": 65.0
+    },
+    {
+      "x": 84.0,
+      "y": 51.0,
+      "gap": 20.0
+    },
+    {
+      "x": 69.0,
+      "y": 37.0,
+      "gap": 43.3
+    },
+    {
+      "x": 86.0,
+      "y": 18.5,
+      "gap": 60.0
+    },
+    {
+      "x": 87.0,
+      "y": 32.0,
+      "gap": 15.0
+    },
+    {
+      "x": 84.0,
+      "y": 52.5,
+      "gap": 75.0
+    },
+    {
+      "x": 86.0,
+      "y": 38.0,
+      "gap": 55.0
+    },
+    {
+      "x": 87.0,
+      "y": 35.5,
+      "gap": 86.7
+    },
+    {
+      "x": 87.0,
+      "y": 17.5,
+      "gap": 60.0
+    },
+    {
+      "x": 84.0,
+      "y": 19.0,
+      "gap": 60.0
+    },
+    {
+      "x": 83.0,
+      "y": 18.5,
+      "gap": 53.3
+    },
+    {
+      "x": 86.0,
+      "y": 12.5,
+      "gap": 35.0
+    },
+    {
+      "x": 85.0,
+      "y": 10.5,
+      "gap": 40.0
+    },
+    {
+      "x": 88.0,
+      "y": 24.5,
+      "gap": 93.3
+    },
+    {
+      "x": 87.0,
+      "y": 41.5,
+      "gap": 100.0
+    },
+    {
+      "x": 90.0,
+      "y": 15.0,
+      "gap": 40.0
+    },
+    {
+      "x": 83.0,
+      "y": 31.5,
+      "gap": 28.3
+    },
+    {
+      "x": 87.0,
+      "y": 35.5,
+      "gap": 80.0
+    },
+    {
+      "x": 78.0,
+      "y": 32.0,
+      "gap": 20.0
+    },
+    {
+      "x": 56.0,
+      "y": 13.0,
+      "gap": 40.0
+    },
+    {
+      "x": 87.0,
+      "y": 19.5,
+      "gap": 53.3
+    },
+    {
+      "x": 87.0,
+      "y": 20.0,
+      "gap": 60.0
+    },
+    {
+      "x": 82.0,
+      "y": 18.0,
+      "gap": 53.3
+    },
+    {
+      "x": 76.0,
+      "y": 30.5,
+      "gap": 35.0
+    },
+    {
+      "x": 55.4,
+      "y": 34.5,
+      "gap": 95.0
+    },
+    {
+      "x": 82.0,
+      "y": 23.0,
+      "gap": 30.0
+    },
+    {
+      "x": 85.0,
+      "y": 21.0,
+      "gap": 75.0
+    },
+    {
+      "x": 83.0,
+      "y": 19.0,
+      "gap": 60.0
+    },
+    {
+      "x": 83.0,
+      "y": 20.5,
+      "gap": 70.0
+    },
+    {
+      "x": 49.8,
+      "y": 51.5,
+      "gap": 55.0
+    },
+    {
+      "x": 83.0,
+      "y": 14.0,
+      "gap": 40.0
+    },
+    {
+      "x": 83.0,
+      "y": 9.0,
+      "gap": 26.7
+    },
+    {
+      "x": 73.0,
+      "y": 25.0,
+      "gap": 73.3
+    },
+    {
+      "x": 84.0,
+      "y": 27.5,
+      "gap": 46.7
+    },
+    {
+      "x": 68.0,
+      "y": 31.0,
+      "gap": 23.3
+    },
+    {
+      "x": 49.4,
+      "y": 40.0,
+      "gap": 10.0
+    },
+    {
+      "x": 87.0,
+      "y": 20.0,
+      "gap": 60.0
+    },
+    {
+      "x": 88.0,
+      "y": 33.0,
+      "gap": 33.3
+    },
+    {
+      "x": 86.0,
+      "y": 15.0,
+      "gap": 35.0
+    },
+    {
+      "x": 84.0,
+      "y": 20.5,
+      "gap": 75.0
+    },
+    {
+      "x": 79.0,
+      "y": 15.0,
+      "gap": 40.0
+    },
+    {
+      "x": 50.1,
+      "y": 25.0,
+      "gap": 60.0
+    },
+    {
+      "x": 90.0,
+      "y": 22.0,
+      "gap": 60.0
+    },
+    {
+      "x": 64.0,
+      "y": 14.0,
+      "gap": 50.0
+    },
+    {
+      "x": 89.0,
+      "y": 35.0,
+      "gap": 93.3
+    },
+    {
+      "x": 77.0,
+      "y": 17.5,
+      "gap": 46.7
+    },
+    {
+      "x": 87.0,
+      "y": 23.0,
+      "gap": 55.0
+    },
+    {
+      "x": 77.0,
+      "y": 20.5,
+      "gap": 66.7
+    },
+    {
+      "x": 77.0,
+      "y": 23.0,
+      "gap": 60.0
+    },
+    {
+      "x": 83.0,
+      "y": 14.5,
+      "gap": 40.0
+    },
+    {
+      "x": 54.5,
+      "y": 30.5,
+      "gap": 80.0
+    },
+    {
+      "x": 82.0,
+      "y": 19.5,
+      "gap": 55.0
+    },
+    {
+      "x": 53.8,
+      "y": 30.5,
+      "gap": 80.0
+    },
+    {
+      "x": 65.0,
+      "y": 63.0,
+      "gap": 40.0
+    },
+    {
+      "x": 80.0,
+      "y": 25.5,
+      "gap": 60.0
+    },
+    {
+      "x": 50.1,
+      "y": 32.5,
+      "gap": 80.0
+    },
+    {
+      "x": 82.0,
+      "y": 19.0,
+      "gap": 46.7
+    },
+    {
+      "x": 53.2,
+      "y": 64.5,
+      "gap": 35.0
+    },
+    {
+      "x": 84.0,
+      "y": 21.5,
+      "gap": 60.0
+    },
+    {
+      "x": 90.0,
+      "y": 32.0,
+      "gap": 80.0
+    },
+    {
+      "x": 80.0,
+      "y": 66.0,
+      "gap": 20.0
+    },
+    {
+      "x": 52.6,
+      "y": 51.0,
+      "gap": 36.7
+    },
+    {
+      "x": 90.0,
+      "y": 34.0,
+      "gap": 93.3
+    },
+    {
+      "x": 79.0,
+      "y": 30.0,
+      "gap": 80.0
+    },
+    {
+      "x": 79.0,
+      "y": 28.0,
+      "gap": 70.0
+    },
+    {
+      "x": 85.0,
+      "y": 24.0,
+      "gap": 73.3
+    },
+    {
+      "x": 64.0,
+      "y": 18.0,
+      "gap": 50.0
+    },
+    {
+      "x": 83.0,
+      "y": 16.5,
+      "gap": 60.0
+    },
+    {
+      "x": 67.0,
+      "y": 9.0,
+      "gap": 20.0
+    },
+    {
+      "x": 71.0,
+      "y": 22.5,
+      "gap": 80.0
+    },
+    {
+      "x": 71.0,
+      "y": 14.0,
+      "gap": 45.0
+    },
+    {
+      "x": 80.0,
+      "y": 26.0,
+      "gap": 70.0
+    },
+    {
+      "x": 79.0,
+      "y": 26.0,
+      "gap": 80.0
+    },
+    {
+      "x": 80.0,
+      "y": 37.0,
+      "gap": 3.3
+    },
+    {
+      "x": 80.0,
+      "y": 38.0,
+      "gap": 20.0
+    },
+    {
+      "x": 78.0,
+      "y": 28.0,
+      "gap": 75.0
+    },
+    {
+      "x": 81.0,
+      "y": 17.5,
+      "gap": 55.0
+    },
+    {
+      "x": 79.0,
+      "y": 27.0,
+      "gap": 86.7
+    },
+    {
+      "x": 90.0,
+      "y": 26.0,
+      "gap": 30.0
+    },
+    {
+      "x": 71.0,
+      "y": 15.0,
+      "gap": 45.0
+    },
+    {
+      "x": 77.0,
+      "y": 18.5,
+      "gap": 50.0
+    },
+    {
+      "x": 61.0,
+      "y": 31.0,
+      "gap": 93.3
+    },
+    {
+      "x": 47.7,
+      "y": 38.0,
+      "gap": 100.0
+    },
+    {
+      "x": 45.9,
+      "y": 33.0,
+      "gap": 80.0
+    },
+    {
+      "x": 85.0,
+      "y": 23.0,
+      "gap": 66.7
+    },
+    {
+      "x": 60.0,
+      "y": 14.5,
+      "gap": 45.0
+    },
+    {
+      "x": 49.6,
+      "y": 40.0,
+      "gap": 100.0
+    },
+    {
+      "x": 66.0,
+      "y": 30.0,
+      "gap": 80.0
+    },
+    {
+      "x": 64.0,
+      "y": 50.5,
+      "gap": 85.0
+    },
+    {
+      "x": 90.0,
+      "y": 0.0,
+      "gap": 0.0
+    },
+    {
+      "x": 90.0,
+      "y": 0.0,
+      "gap": 0.0
+    },
+    {
+      "x": 58.2,
+      "y": 41.5,
+      "gap": 23.3
+    },
+    {
+      "x": 75.0,
+      "y": 48.0,
+      "gap": 40.0
+    },
+    {
+      "x": 73.0,
+      "y": 65.0,
+      "gap": 30.0
+    },
+    {
+      "x": 72.0,
+      "y": 17.0,
+      "gap": 45.0
+    },
+    {
+      "x": 56.0,
+      "y": 27.5,
+      "gap": 66.7
+    },
+    {
+      "x": 24.8,
+      "y": 8.0,
+      "gap": 30.0
+    },
+    {
+      "x": 57.5,
+      "y": 62.0,
+      "gap": 41.7
+    },
+    {
+      "x": 71.0,
+      "y": 29.0,
+      "gap": 23.3
+    },
+    {
+      "x": 67.0,
+      "y": 25.0,
+      "gap": 36.7
+    },
+    {
+      "x": 40.5,
+      "y": 64.0,
+      "gap": 20.0
+    },
+    {
+      "x": 61.0,
+      "y": 58.0,
+      "gap": 20.0
+    },
+    {
+      "x": 66.0,
+      "y": 17.0,
+      "gap": 55.0
+    },
+    {
+      "x": 57.7,
+      "y": 23.0,
+      "gap": 53.3
+    },
+    {
+      "x": 65.0,
+      "y": 24.5,
+      "gap": 75.0
+    },
+    {
+      "x": 68.0,
+      "y": 35.0,
+      "gap": 30.0
+    },
+    {
+      "x": 64.0,
+      "y": 33.0,
+      "gap": 86.7
+    },
+    {
+      "x": 68.0,
+      "y": 20.0,
+      "gap": 60.0
+    },
+    {
+      "x": 60.0,
+      "y": 55.0,
+      "gap": 50.0
+    },
+    {
+      "x": 63.0,
+      "y": 15.0,
+      "gap": 40.0
+    },
+    {
+      "x": 51.1,
+      "y": 23.0,
+      "gap": 70.0
+    },
+    {
+      "x": 70.0,
+      "y": 20.0,
+      "gap": 65.0
+    },
+    {
+      "x": 68.0,
+      "y": 58.0,
+      "gap": 50.0
+    },
+    {
+      "x": 61.0,
+      "y": 21.5,
+      "gap": 65.0
+    },
+    {
+      "x": 61.0,
+      "y": 19.0,
+      "gap": 50.0
+    },
+    {
+      "x": 69.0,
+      "y": 27.0,
+      "gap": 85.0
+    },
+    {
+      "x": 49.4,
+      "y": 20.0,
+      "gap": 60.0
+    },
+    {
+      "x": 36.8,
+      "y": 63.0,
+      "gap": 70.0
+    },
+    {
+      "x": 44.2,
+      "y": 7.5,
+      "gap": 25.0
+    },
+    {
+      "x": 32.3,
+      "y": 26.5,
+      "gap": 65.0
+    },
+    {
+      "x": 27.4,
+      "y": 29.5,
+      "gap": 75.0
+    },
+    {
+      "x": 25.5,
+      "y": 57.0,
+      "gap": 40.0
+    },
+    {
+      "x": 35.8,
+      "y": 28.5,
+      "gap": 85.0
+    },
+    {
+      "x": 11.3,
+      "y": 47.5,
+      "gap": 85.0
+    },
+    {
+      "x": 36.3,
+      "y": 19.0,
+      "gap": 60.0
+    },
+    {
+      "x": 22.6,
+      "y": 53.0,
+      "gap": 70.0
+    },
+    {
+      "x": 18.9,
+      "y": 20.5,
+      "gap": 55.0
+    },
+    {
+      "x": 12.9,
+      "y": 15.5,
+      "gap": 35.0
+    },
+    {
+      "x": 17.0,
+      "y": 49.0,
+      "gap": 60.0
+    },
+    {
+      "x": 11.6,
+      "y": 16.0,
+      "gap": 40.0
+    },
+    {
+      "x": 32.0,
+      "y": 16.0,
+      "gap": 40.0
+    },
+    {
+      "x": 10.9,
+      "y": 16.0,
+      "gap": 45.0
+    },
+    {
+      "x": 14.5,
+      "y": 18.0,
+      "gap": 50.0
+    },
+    {
+      "x": 14.5,
+      "y": 13.0,
+      "gap": 50.0
+    },
+    {
+      "x": 19.1,
+      "y": 45.5,
+      "gap": 45.0
+    },
+    {
+      "x": 18.9,
+      "y": 23.5,
+      "gap": 66.7
+    }
+  ],
+  "watch_list": [
+    {
+      "id": "E24IT055",
+      "name": "Bavan R",
+      "program": "IT",
+      "grade": 10.5,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 2.5,
+        "verbal": 2.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24IT033",
+      "name": "Sudharsan M",
+      "program": "IT",
+      "grade": 12.5,
+      "scores": {
+        "pseudo": 4.0,
+        "sql": 1.5,
+        "verbal": 7.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24CS066",
+      "name": "Haritha",
+      "program": "CSE",
+      "grade": 13.0,
+      "scores": {
+        "pseudo": 2.0,
+        "sql": 5.0,
+        "verbal": 6.0,
+        "coding": 0.0
+      },
+      "issue": "SQL >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI043",
+      "name": "Vidhya Sri S",
+      "program": "AI-DS",
+      "grade": 13.0,
+      "scores": {
+        "pseudo": 5.0,
+        "sql": 4.0,
+        "verbal": 4.0,
+        "coding": 0.0
+      },
+      "issue": "SQL >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI085",
+      "name": "Threesha S",
+      "program": "AI-DS",
+      "grade": 14.0,
+      "scores": {
+        "pseudo": 4.0,
+        "sql": 5.0,
+        "verbal": 5.0,
+        "coding": 0.0
+      },
+      "issue": "SQL >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24IT037",
+      "name": "R Arivazhagan",
+      "program": "IT",
+      "grade": 14.0,
+      "scores": {
+        "pseudo": 4.0,
+        "sql": 2.0,
+        "verbal": 8.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI141",
+      "name": "Ganikha N",
+      "program": "AI-DS",
+      "grade": 14.0,
+      "scores": {
+        "pseudo": 2.0,
+        "sql": 3.0,
+        "verbal": 9.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI138",
+      "name": "Muniyappan P",
+      "program": "AI-DS",
+      "grade": 14.5,
+      "scores": {
+        "pseudo": 3.0,
+        "sql": 2.5,
+        "verbal": 9.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24IT012",
+      "name": "Jayasri J",
+      "program": "IT",
+      "grade": 14.5,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 0.5,
+        "verbal": 8.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24CS067",
+      "name": "D Pavan Varma",
+      "program": "CSE",
+      "grade": 15.0,
+      "scores": {
+        "pseudo": 5.0,
+        "sql": 2.0,
+        "verbal": 8.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24IT014",
+      "name": "Dhanush N L",
+      "program": "IT",
+      "grade": 15.0,
+      "scores": {
+        "pseudo": 5.0,
+        "sql": 3.0,
+        "verbal": 7.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24IT028",
+      "name": "Jayasri B",
+      "program": "IT",
+      "grade": 15.0,
+      "scores": {
+        "pseudo": 3.0,
+        "sql": 4.0,
+        "verbal": 8.0,
+        "coding": 0.0
+      },
+      "issue": "SQL >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI101",
+      "name": "Kenisha S",
+      "program": "AI-DS",
+      "grade": 15.0,
+      "scores": {
+        "pseudo": 5.0,
+        "sql": 1.0,
+        "verbal": 9.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24IT019",
+      "name": "Kanishkar S",
+      "program": "IT",
+      "grade": 15.0,
+      "scores": {
+        "pseudo": 4.0,
+        "sql": 4.0,
+        "verbal": 7.0,
+        "coding": 0.0
+      },
+      "issue": "SQL >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI007",
+      "name": "Santhosh S",
+      "program": "AI-DS",
+      "grade": 15.5,
+      "scores": {
+        "pseudo": 5.0,
+        "sql": 3.5,
+        "verbal": 7.0,
+        "coding": 0.0
+      },
+      "issue": "SQL >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24IT070",
+      "name": "Gowsalya R",
+      "program": "IT",
+      "grade": 16.0,
+      "scores": {
+        "pseudo": 3.0,
+        "sql": 4.0,
+        "verbal": 9.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI111",
+      "name": "Muhammed Shaheem KP",
+      "program": "AI-DS",
+      "grade": 16.0,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 2.0,
+        "verbal": 8.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI140",
+      "name": "Prasanna M",
+      "program": "AI-DS",
+      "grade": 16.0,
+      "scores": {
+        "pseudo": 4.0,
+        "sql": 4.0,
+        "verbal": 8.0,
+        "coding": 0.0
+      },
+      "issue": "SQL >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24IT071",
+      "name": "Ranjithkumar M",
+      "program": "IT",
+      "grade": 16.5,
+      "scores": {
+        "pseudo": 9.0,
+        "sql": 2.5,
+        "verbal": 5.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI051",
+      "name": "Kalki L",
+      "program": "AI-DS",
+      "grade": 17.0,
+      "scores": {
+        "pseudo": 5.0,
+        "sql": 1.0,
+        "verbal": 11.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI110",
+      "name": "Isha T K",
+      "program": "AI-DS",
+      "grade": 17.0,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 2.0,
+        "verbal": 9.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI109",
+      "name": "Meka Mallikarjuna Rao",
+      "program": "AI-DS",
+      "grade": 17.5,
+      "scores": {
+        "pseudo": 7.0,
+        "sql": 1.5,
+        "verbal": 9.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI131",
+      "name": "Sripriya L",
+      "program": "AI-DS",
+      "grade": 17.5,
+      "scores": {
+        "pseudo": 5.0,
+        "sql": 1.5,
+        "verbal": 11.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24IT059",
+      "name": "Kumar V",
+      "program": "IT",
+      "grade": 17.5,
+      "scores": {
+        "pseudo": 9.0,
+        "sql": 1.5,
+        "verbal": 7.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24CS086",
+      "name": "Karan G",
+      "program": "CSE",
+      "grade": 18.0,
+      "scores": {
+        "pseudo": 8.0,
+        "sql": 1.0,
+        "verbal": 9.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI134",
+      "name": "Komera Srikanth",
+      "program": "AI-DS",
+      "grade": 18.0,
+      "scores": {
+        "pseudo": 4.0,
+        "sql": 4.0,
+        "verbal": 10.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24CS071",
+      "name": "Sandhya Rani",
+      "program": "CSE",
+      "grade": 18.0,
+      "scores": {
+        "pseudo": 5.0,
+        "sql": 3.0,
+        "verbal": 10.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI129",
+      "name": "Pooja S",
+      "program": "AI-DS",
+      "grade": 18.5,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 2.5,
+        "verbal": 10.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24IT056",
+      "name": "Jai Prabakaran G",
+      "program": "IT",
+      "grade": 18.5,
+      "scores": {
+        "pseudo": 8.0,
+        "sql": 1.5,
+        "verbal": 9.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24CS046",
+      "name": "Sanjay K",
+      "program": "CSE",
+      "grade": 18.5,
+      "scores": {
+        "pseudo": 9.0,
+        "sql": 4.5,
+        "verbal": 5.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24IT062",
+      "name": "Devaki P",
+      "program": "IT",
+      "grade": 19.0,
+      "scores": {
+        "pseudo": 7.0,
+        "sql": 4.0,
+        "verbal": 8.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24IT030",
+      "name": "Mukesh K",
+      "program": "IT",
+      "grade": 19.0,
+      "scores": {
+        "pseudo": 9.0,
+        "sql": 2.0,
+        "verbal": 8.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI090",
+      "name": "Munthazir P",
+      "program": "AI-DS",
+      "grade": 19.0,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 5.0,
+        "verbal": 8.0,
+        "coding": 0.0
+      },
+      "issue": "SQL >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24IT080",
+      "name": "Radhakrishnan",
+      "program": "IT",
+      "grade": 19.0,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 1.0,
+        "verbal": 12.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI048",
+      "name": "Fiza Noor Kolakkattil",
+      "program": "AI-DS",
+      "grade": 19.0,
+      "scores": {
+        "pseudo": 4.0,
+        "sql": 3.0,
+        "verbal": 12.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24IT060",
+      "name": "Varshini G",
+      "program": "IT",
+      "grade": 19.5,
+      "scores": {
+        "pseudo": 4.0,
+        "sql": 4.5,
+        "verbal": 11.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24IT066",
+      "name": "Dharshini I",
+      "program": "IT",
+      "grade": 19.5,
+      "scores": {
+        "pseudo": 8.0,
+        "sql": 2.5,
+        "verbal": 9.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI066",
+      "name": "Rashin Shaji",
+      "program": "AI-DS",
+      "grade": 20.0,
+      "scores": {
+        "pseudo": 5.0,
+        "sql": 2.0,
+        "verbal": 13.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24IT021",
+      "name": "Ranjith D",
+      "program": "IT",
+      "grade": 20.0,
+      "scores": {
+        "pseudo": 4.0,
+        "sql": 4.0,
+        "verbal": 12.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24IT040",
+      "name": "Sabarideepa BT",
+      "program": "IT",
+      "grade": 20.0,
+      "scores": {
+        "pseudo": 5.0,
+        "sql": 3.0,
+        "verbal": 12.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI130",
+      "name": "R",
+      "program": "AI-DS",
+      "grade": 20.0,
+      "scores": {
+        "pseudo": 9.0,
+        "sql": 5.0,
+        "verbal": 6.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24IT072",
+      "name": "Mounika P",
+      "program": "IT",
+      "grade": 20.0,
+      "scores": {
+        "pseudo": 9.0,
+        "sql": 3.0,
+        "verbal": 8.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI106",
+      "name": "Akshaya P P",
+      "program": "AI-DS",
+      "grade": 20.5,
+      "scores": {
+        "pseudo": 3.0,
+        "sql": 2.5,
+        "verbal": 15.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24IT049",
+      "name": "Punithraj P",
+      "program": "IT",
+      "grade": 20.5,
+      "scores": {
+        "pseudo": 3.0,
+        "sql": 3.5,
+        "verbal": 14.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI102",
+      "name": "Madala Ayyappa",
+      "program": "AI-DS",
+      "grade": 20.5,
+      "scores": {
+        "pseudo": 10.0,
+        "sql": 2.5,
+        "verbal": 8.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI082",
+      "name": "Tebin Joseph Roja",
+      "program": "AI-DS",
+      "grade": 20.5,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 3.5,
+        "verbal": 11.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI093",
+      "name": "Ayishath Najma P",
+      "program": "AI-DS",
+      "grade": 21.0,
+      "scores": {
+        "pseudo": 4.0,
+        "sql": 2.0,
+        "verbal": 15.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI132",
+      "name": "Joshika S",
+      "program": "AI-DS",
+      "grade": 21.5,
+      "scores": {
+        "pseudo": 9.0,
+        "sql": 5.5,
+        "verbal": 7.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI107",
+      "name": "Muhammed Dilshad A",
+      "program": "AI-DS",
+      "grade": 21.5,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 2.5,
+        "verbal": 13.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24IT005",
+      "name": "Monika S",
+      "program": "IT",
+      "grade": 22.0,
+      "scores": {
+        "pseudo": 7.0,
+        "sql": 3.0,
+        "verbal": 12.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI016",
+      "name": "Nisha Harini S",
+      "program": "AI-DS",
+      "grade": 22.5,
+      "scores": {
+        "pseudo": 4.0,
+        "sql": 2.5,
+        "verbal": 16.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI086",
+      "name": "Vadhudullah S",
+      "program": "AI-DS",
+      "grade": 23.0,
+      "scores": {
+        "pseudo": 8.0,
+        "sql": 5.0,
+        "verbal": 10.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI079",
+      "name": "Vaikunda muthu K",
+      "program": "AI-DS",
+      "grade": 23.0,
+      "scores": {
+        "pseudo": 8.0,
+        "sql": 7.0,
+        "verbal": 8.0,
+        "coding": 0.0
+      },
+      "issue": "SQL >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24IT003",
+      "name": "Priyadharshini D",
+      "program": "IT",
+      "grade": 23.0,
+      "scores": {
+        "pseudo": 7.0,
+        "sql": 5.0,
+        "verbal": 11.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI133",
+      "name": "Subha shree N",
+      "program": "AI-DS",
+      "grade": 23.0,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 6.0,
+        "verbal": 11.0,
+        "coding": 0.0
+      },
+      "issue": "SQL >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24CY014",
+      "name": "JEEVIKA V",
+      "program": "CYBERSECURITY",
+      "grade": 23.0,
+      "scores": {
+        "pseudo": 10.0,
+        "sql": 2.0,
+        "verbal": 11.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI047",
+      "name": "Bharath P",
+      "program": "AI-DS",
+      "grade": 23.5,
+      "scores": {
+        "pseudo": 10.0,
+        "sql": 5.5,
+        "verbal": 8.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI070",
+      "name": "Dhaniyasri A",
+      "program": "AI-DS",
+      "grade": 24.0,
+      "scores": {
+        "pseudo": 11.0,
+        "sql": 5.0,
+        "verbal": 8.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24CS025",
+      "name": "Nitharshana T",
+      "program": "CSE",
+      "grade": 24.5,
+      "scores": {
+        "pseudo": 7.0,
+        "sql": 3.5,
+        "verbal": 14.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24CS059",
+      "name": "Muhammad Nihal",
+      "program": "CSE",
+      "grade": 24.5,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 3.5,
+        "verbal": 15.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI045",
+      "name": "Dharshini M",
+      "program": "AI-DS",
+      "grade": 24.5,
+      "scores": {
+        "pseudo": 14.0,
+        "sql": 2.5,
+        "verbal": 8.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24IT068",
+      "name": "Arunraj S",
+      "program": "IT",
+      "grade": 24.5,
+      "scores": {
+        "pseudo": 8.0,
+        "sql": 6.5,
+        "verbal": 10.0,
+        "coding": 0.0
+      },
+      "issue": "SQL >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI137",
+      "name": "Gowri S",
+      "program": "AI-DS",
+      "grade": 25.0,
+      "scores": {
+        "pseudo": 2.0,
+        "sql": 2.0,
+        "verbal": 6.0,
+        "coding": 15.0
+      },
+      "issue": "COD >> PSD \u2014 focus Pseudocode"
+    },
+    {
+      "id": "E24AI128",
+      "name": "Nisha begam M",
+      "program": "AI-DS",
+      "grade": 25.0,
+      "scores": {
+        "pseudo": 9.0,
+        "sql": 4.0,
+        "verbal": 12.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI120",
+      "name": "Narisetti Maruthi Sukumar",
+      "program": "AI-DS",
+      "grade": 25.0,
+      "scores": {
+        "pseudo": 11.0,
+        "sql": 1.0,
+        "verbal": 13.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24CS035",
+      "name": "Prathipa D",
+      "program": "CSE",
+      "grade": 25.0,
+      "scores": {
+        "pseudo": 7.0,
+        "sql": 3.0,
+        "verbal": 15.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI126",
+      "name": "Prabhavathi S",
+      "program": "AI-DS",
+      "grade": 25.5,
+      "scores": {
+        "pseudo": 9.0,
+        "sql": 4.5,
+        "verbal": 12.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI139",
+      "name": "Deepasri S",
+      "program": "AI-DS",
+      "grade": 26.0,
+      "scores": {
+        "pseudo": 5.0,
+        "sql": 5.0,
+        "verbal": 16.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI108",
+      "name": "Yamini S",
+      "program": "AI-DS",
+      "grade": 26.0,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 6.0,
+        "verbal": 14.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI059",
+      "name": "Niranjan M",
+      "program": "AI-DS",
+      "grade": 26.5,
+      "scores": {
+        "pseudo": 7.0,
+        "sql": 6.5,
+        "verbal": 13.0,
+        "coding": 0.0
+      },
+      "issue": "SQL >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24CS048",
+      "name": "Mohammed Rishal C K",
+      "program": "CSE",
+      "grade": 27.0,
+      "scores": {
+        "pseudo": 13.0,
+        "sql": 3.0,
+        "verbal": 11.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI057",
+      "name": "Muhammed Fahid N K",
+      "program": "AI-DS",
+      "grade": 27.0,
+      "scores": {
+        "pseudo": 5.0,
+        "sql": 5.0,
+        "verbal": 17.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI124",
+      "name": "Gummadi Mouli Nagavardhan",
+      "program": "AI-DS",
+      "grade": 27.5,
+      "scores": {
+        "pseudo": 10.0,
+        "sql": 2.0,
+        "verbal": 5.0,
+        "coding": 10.5
+      },
+      "issue": "PSD >> SQL \u2014 focus SQL"
+    },
+    {
+      "id": "E24AI029",
+      "name": "Amirtagadesan M",
+      "program": "AI-DS",
+      "grade": 27.5,
+      "scores": {
+        "pseudo": 10.0,
+        "sql": 5.5,
+        "verbal": 12.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI050",
+      "name": "Shalini K",
+      "program": "AI-DS",
+      "grade": 28.0,
+      "scores": {
+        "pseudo": 10.0,
+        "sql": 4.0,
+        "verbal": 14.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI136",
+      "name": "Dharshini R",
+      "program": "AI-DS",
+      "grade": 28.0,
+      "scores": {
+        "pseudo": 8.0,
+        "sql": 5.0,
+        "verbal": 15.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI091",
+      "name": "Muhammed Razi",
+      "program": "AI-DS",
+      "grade": 28.5,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 5.5,
+        "verbal": 17.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24CS007",
+      "name": "Raguprasath S",
+      "program": "CSE",
+      "grade": 29.5,
+      "scores": {
+        "pseudo": 11.0,
+        "sql": 7.5,
+        "verbal": 11.0,
+        "coding": 0.0
+      },
+      "issue": "SQL >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI022",
+      "name": "Velan K",
+      "program": "AI-DS",
+      "grade": 30.0,
+      "scores": {
+        "pseudo": 12.0,
+        "sql": 6.0,
+        "verbal": 12.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI080",
+      "name": "Kowsalya K",
+      "program": "AI-DS",
+      "grade": 30.0,
+      "scores": {
+        "pseudo": 10.0,
+        "sql": 4.0,
+        "verbal": 16.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24IT064",
+      "name": "Kowshika L",
+      "program": "IT",
+      "grade": 30.5,
+      "scores": {
+        "pseudo": 7.0,
+        "sql": 1.5,
+        "verbal": 7.0,
+        "coding": 15.0
+      },
+      "issue": "COD >> SQL \u2014 focus SQL"
+    },
+    {
+      "id": "E24AI028",
+      "name": "Barun C",
+      "program": "AI-DS",
+      "grade": 30.5,
+      "scores": {
+        "pseudo": 11.0,
+        "sql": 3.5,
+        "verbal": 16.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI083",
+      "name": "Gurucharan V",
+      "program": "AI-DS",
+      "grade": 30.5,
+      "scores": {
+        "pseudo": 12.0,
+        "sql": 5.5,
+        "verbal": 13.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI037",
+      "name": "Hariharan G",
+      "program": "AI-DS",
+      "grade": 31.0,
+      "scores": {
+        "pseudo": 14.0,
+        "sql": 2.0,
+        "verbal": 15.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24CS052",
+      "name": "Sridhar V",
+      "program": "CSE",
+      "grade": 32.0,
+      "scores": {
+        "pseudo": 12.0,
+        "sql": 5.0,
+        "verbal": 15.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI032",
+      "name": "Kathirvel V",
+      "program": "AI-DS",
+      "grade": 32.5,
+      "scores": {
+        "pseudo": 11.0,
+        "sql": 5.5,
+        "verbal": 16.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI023",
+      "name": "Thamaraiselvi N",
+      "program": "AI-DS",
+      "grade": 33.0,
+      "scores": {
+        "pseudo": 13.0,
+        "sql": 6.0,
+        "verbal": 14.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI072",
+      "name": "Nithish T",
+      "program": "AI-DS",
+      "grade": 33.0,
+      "scores": {
+        "pseudo": 12.0,
+        "sql": 8.0,
+        "verbal": 13.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24IT008",
+      "name": "Kavya Sri P",
+      "program": "IT",
+      "grade": 34.0,
+      "scores": {
+        "pseudo": 14.0,
+        "sql": 7.0,
+        "verbal": 13.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI127",
+      "name": "Boopathi R",
+      "program": "AI-DS",
+      "grade": 34.5,
+      "scores": {
+        "pseudo": 11.0,
+        "sql": 4.5,
+        "verbal": 19.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24IT063",
+      "name": "Sri Naveena G",
+      "program": "IT",
+      "grade": 35.0,
+      "scores": {
+        "pseudo": 14.0,
+        "sql": 7.0,
+        "verbal": 14.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI123",
+      "name": "Ahash L",
+      "program": "AI-DS",
+      "grade": 35.5,
+      "scores": {
+        "pseudo": 10.0,
+        "sql": 4.5,
+        "verbal": 18.0,
+        "coding": 3.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24CS047",
+      "name": "Sangeetha K",
+      "program": "CSE",
+      "grade": 35.5,
+      "scores": {
+        "pseudo": 13.0,
+        "sql": 7.5,
+        "verbal": 15.0,
+        "coding": 0.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24CS056",
+      "name": "Saran V",
+      "program": "CSE",
+      "grade": 37.0,
+      "scores": {
+        "pseudo": 11.0,
+        "sql": 4.0,
+        "verbal": 13.0,
+        "coding": 9.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "732724104304",
+      "name": "Sudhakar A",
+      "program": "?",
+      "grade": 38.0,
+      "scores": {
+        "pseudo": 11.0,
+        "sql": 8.0,
+        "verbal": 19.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24CS079",
+      "name": "Mahalakshmi S",
+      "program": "CSE",
+      "grade": 38.0,
+      "scores": {
+        "pseudo": 10.0,
+        "sql": 4.5,
+        "verbal": 16.0,
+        "coding": 7.5
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI003",
+      "name": "Gowtham M",
+      "program": "AI-DS",
+      "grade": 38.0,
+      "scores": {
+        "pseudo": 13.0,
+        "sql": 5.0,
+        "verbal": 20.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI009",
+      "name": "Sewaag K",
+      "program": "AI-DS",
+      "grade": 40.0,
+      "scores": {
+        "pseudo": 12.0,
+        "sql": 8.0,
+        "verbal": 20.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI067",
+      "name": "Harshini S",
+      "program": "AI-DS",
+      "grade": 41.5,
+      "scores": {
+        "pseudo": 14.0,
+        "sql": 7.5,
+        "verbal": 20.0,
+        "coding": 0.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI061",
+      "name": "V",
+      "program": "AI-DS",
+      "grade": 45.5,
+      "scores": {
+        "pseudo": 8.0,
+        "sql": 4.5,
+        "verbal": 18.0,
+        "coding": 15.0
+      },
+      "issue": "VERB >> SQL \u2014 focus SQL"
+    },
+    {
+      "id": "E24CS020",
+      "name": "Deepankar M R",
+      "program": "CSE",
+      "grade": 47.5,
+      "scores": {
+        "pseudo": 11.0,
+        "sql": 2.0,
+        "verbal": 12.0,
+        "coding": 22.5
+      },
+      "issue": "COD >> SQL \u2014 focus SQL"
+    },
+    {
+      "id": "E24CS044",
+      "name": "S.Harish",
+      "program": "CSE",
+      "grade": 47.5,
+      "scores": {
+        "pseudo": 9.0,
+        "sql": 1.5,
+        "verbal": 7.0,
+        "coding": 30.0
+      },
+      "issue": "COD >> SQL \u2014 focus SQL"
+    },
+    {
+      "id": "E24CS055",
+      "name": "Saminathan OM",
+      "program": "CSE",
+      "grade": 48.0,
+      "scores": {
+        "pseudo": 10.0,
+        "sql": 5.0,
+        "verbal": 18.0,
+        "coding": 15.0
+      },
+      "issue": "VERB >> SQL \u2014 focus SQL"
+    },
+    {
+      "id": "E24AI068",
+      "name": "Thiru Murugan K",
+      "program": "AI-DS",
+      "grade": 49.0,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 5.0,
+        "verbal": 8.0,
+        "coding": 30.0
+      },
+      "issue": "COD >> PSD \u2014 focus Pseudocode"
+    },
+    {
+      "id": "E24AI089",
+      "name": "Godson M J",
+      "program": "AI-DS",
+      "grade": 50.5,
+      "scores": {
+        "pseudo": 11.0,
+        "sql": 0.5,
+        "verbal": 18.0,
+        "coding": 21.0
+      },
+      "issue": "VERB >> SQL \u2014 focus SQL"
+    },
+    {
+      "id": "E24AI063",
+      "name": "Abinath R",
+      "program": "AI-DS",
+      "grade": 51.0,
+      "scores": {
+        "pseudo": 13.0,
+        "sql": 7.0,
+        "verbal": 16.0,
+        "coding": 15.0
+      },
+      "issue": "PSD >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI026",
+      "name": "Mohan Kumar J",
+      "program": "AI-DS",
+      "grade": 51.5,
+      "scores": {
+        "pseudo": 6.0,
+        "sql": 4.0,
+        "verbal": 13.0,
+        "coding": 28.5
+      },
+      "issue": "COD >> PSD \u2014 focus Pseudocode"
+    },
+    {
+      "id": "E24CS078",
+      "name": "Desikan S",
+      "program": "CSE",
+      "grade": 52.5,
+      "scores": {
+        "pseudo": 13.0,
+        "sql": 1.5,
+        "verbal": 11.0,
+        "coding": 27.0
+      },
+      "issue": "COD >> SQL \u2014 focus SQL"
+    },
+    {
+      "id": "E24CS008",
+      "name": "S. Vishal",
+      "program": "CSE",
+      "grade": 53.0,
+      "scores": {
+        "pseudo": 12.0,
+        "sql": 2.0,
+        "verbal": 12.0,
+        "coding": 27.0
+      },
+      "issue": "COD >> SQL \u2014 focus SQL"
+    },
+    {
+      "id": "E24CS003",
+      "name": "Dharani M",
+      "program": "CSE",
+      "grade": 53.5,
+      "scores": {
+        "pseudo": 12.0,
+        "sql": 6.5,
+        "verbal": 5.0,
+        "coding": 30.0
+      },
+      "issue": "COD >> VERB \u2014 focus Verbal Ability"
+    },
+    {
+      "id": "E24AI058",
+      "name": "Abhinand B R",
+      "program": "AI-DS",
+      "grade": 55.0,
+      "scores": {
+        "pseudo": 12.0,
+        "sql": 3.0,
+        "verbal": 16.0,
+        "coding": 24.0
+      },
+      "issue": "PSD >> SQL \u2014 focus SQL"
+    },
+    {
+      "id": "E24CS039",
+      "name": "Kanishka R",
+      "program": "CSE",
+      "grade": 56.5,
+      "scores": {
+        "pseudo": 10.0,
+        "sql": 4.0,
+        "verbal": 14.0,
+        "coding": 28.5
+      },
+      "issue": "COD >> SQL \u2014 focus SQL"
+    },
+    {
+      "id": "E24CS084",
+      "name": "R PRAVINRAJ",
+      "program": "CSE",
+      "grade": 57.0,
+      "scores": {
+        "pseudo": 11.0,
+        "sql": 6.5,
+        "verbal": 11.0,
+        "coding": 28.5
+      },
+      "issue": "COD >> VERB \u2014 focus Verbal Ability"
+    },
+    {
+      "id": "E24CS037",
+      "name": "S Logesh",
+      "program": "CSE",
+      "grade": 58.0,
+      "scores": {
+        "pseudo": 14.0,
+        "sql": 7.0,
+        "verbal": 19.0,
+        "coding": 18.0
+      },
+      "issue": "VERB >> COD \u2014 focus Coding"
+    },
+    {
+      "id": "E24AI077",
+      "name": "Abhi Jayakumar",
+      "program": "AI-DS",
+      "grade": 58.0,
+      "scores": {
+        "pseudo": 9.0,
+        "sql": 5.0,
+        "verbal": 14.0,
+        "coding": 30.0
+      },
+      "issue": "COD >> SQL \u2014 focus SQL"
+    },
+    {
+      "id": "E24CS024",
+      "name": "Kiran S",
+      "program": "CSE",
+      "grade": 58.5,
+      "scores": {
+        "pseudo": 14.0,
+        "sql": 4.5,
+        "verbal": 10.0,
+        "coding": 30.0
+      },
+      "issue": "COD >> SQL \u2014 focus SQL"
+    },
+    {
+      "id": "E24CS076",
+      "name": "Hariharan S",
+      "program": "CSE",
+      "grade": 61.0,
+      "scores": {
+        "pseudo": 14.0,
+        "sql": 4.0,
+        "verbal": 13.0,
+        "coding": 30.0
+      },
+      "issue": "COD >> SQL \u2014 focus SQL"
+    },
+    {
+      "id": "E24AI011",
+      "name": "Ajay S",
+      "program": "AI-DS",
+      "grade": 62.0,
+      "scores": {
+        "pseudo": 8.0,
+        "sql": 8.0,
+        "verbal": 19.0,
+        "coding": 27.0
+      },
+      "issue": "VERB >> PSD \u2014 focus Pseudocode"
+    },
+    {
+      "id": "E24CS016",
+      "name": "Kiruthika D",
+      "program": "CSE",
+      "grade": 62.0,
+      "scores": {
+        "pseudo": 13.0,
+        "sql": 5.0,
+        "verbal": 14.0,
+        "coding": 30.0
+      },
+      "issue": "COD >> SQL \u2014 focus SQL"
+    },
+    {
+      "id": "E24AI069",
+      "name": "Kavin L",
+      "program": "AI-DS",
+      "grade": 63.0,
+      "scores": {
+        "pseudo": 11.0,
+        "sql": 6.0,
+        "verbal": 16.0,
+        "coding": 30.0
+      },
+      "issue": "COD >> SQL \u2014 focus SQL"
+    },
+    {
+      "id": "E24CS030",
+      "name": "ASHIK AHAMED",
+      "program": "CSE",
+      "grade": 63.0,
+      "scores": {
+        "pseudo": 13.0,
+        "sql": 3.0,
+        "verbal": 17.0,
+        "coding": 30.0
+      },
+      "issue": "COD >> SQL \u2014 focus SQL"
+    },
+    {
+      "id": "E24AI008",
+      "name": "Gunanithi R",
+      "program": "AI-DS",
+      "grade": 64.5,
+      "scores": {
+        "pseudo": 11.0,
+        "sql": 6.5,
+        "verbal": 17.0,
+        "coding": 30.0
+      },
+      "issue": "COD >> SQL \u2014 focus SQL"
+    }
+  ],
+  "flags": {
+    "topic_zero": 3,
+    "zero_topic_short": "SQL",
+    "zero_topic_name": "SQL",
+    "rush_attempts": 0,
+    "rush_low": 0,
+    "critical": 120,
+    "topic_imbalance": 122
+  },
+  "insights": {
+    "stronger_topic": "Verbal Ability",
+    "stronger_mean": 11.19,
+    "stronger_max": 20,
+    "weaker_topic": "Coding",
+    "weaker_mean": 7.07,
+    "weaker_max": 30,
+    "topic_gap_pts": 3.24
+  }
+}

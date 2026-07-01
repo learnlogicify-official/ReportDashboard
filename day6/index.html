@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>KPRCAS Day 6 — Assessment Intelligence Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+:root {
+  --bg: #f4f6fb;
+  --surface: #ffffff;
+  --surface2: #f8fafc;
+  --border: #e2e8f0;
+  --text: #0f172a;
+  --muted: #64748b;
+  --accent: #4f46e5;
+  --accent-soft: #eef2ff;
+  --green: #059669;
+  --green-soft: #ecfdf5;
+  --amber: #d97706;
+  --amber-soft: #fffbeb;
+  --red: #dc2626;
+  --red-soft: #fef2f2;
+  --radius: 12px;
+  --shadow: 0 1px 3px rgba(15,23,42,.06), 0 4px 16px rgba(15,23,42,.04);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'DM Sans', system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+  min-height: 100vh;
+}
+.mono { font-family: 'JetBrains Mono', monospace; font-size: 0.85em; }
+
+/* Header */
+.header {
+  background: linear-gradient(135deg, #312e81 0%, #4f46e5 50%, #6366f1 100%);
+  color: #fff;
+  padding: 28px 32px 0;
+}
+.header-inner { max-width: 1280px; margin: 0 auto; }
+.header h1 { font-size: 1.65rem; font-weight: 700; letter-spacing: -0.02em; }
+.header .meta { opacity: .85; font-size: 0.9rem; margin-top: 6px; }
+.header .meta span { margin-right: 16px; }
+
+/* Nav */
+.nav {
+  max-width: 1280px; margin: 20px auto 0;
+  display: flex; gap: 4px; flex-wrap: wrap;
+  background: rgba(255,255,255,.12);
+  border-radius: 10px; padding: 4px;
+  width: fit-content;
+}
+.nav button {
+  background: transparent; border: none; color: rgba(255,255,255,.75);
+  padding: 10px 18px; border-radius: 8px; cursor: pointer;
+  font-family: inherit; font-size: 0.875rem; font-weight: 500;
+  transition: all .2s;
+}
+.nav button:hover { color: #fff; background: rgba(255,255,255,.1); }
+.nav button.active { background: #fff; color: var(--accent); }
+
+.main { max-width: 1280px; margin: 0 auto; padding: 24px 32px 48px; }
+.panel { display: none; animation: fadeIn .3s ease; }
+.panel.active { display: block; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+/* KPI */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+  gap: 14px;
+  margin-bottom: 24px;
+}
+.kpi {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  box-shadow: var(--shadow);
+}
+.kpi .val { font-size: 1.75rem; font-weight: 700; letter-spacing: -0.03em; color: var(--accent); }
+.kpi .val.green { color: var(--green); }
+.kpi .val.amber { color: var(--amber); }
+.kpi .val.red { color: var(--red); }
+.kpi .lbl { font-size: 0.78rem; color: var(--muted); margin-top: 4px; font-weight: 500; }
+.kpi .sub { font-size: 0.72rem; color: var(--muted); margin-top: 2px; }
+
+/* Cards */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px 24px;
+  box-shadow: var(--shadow);
+  margin-bottom: 20px;
+}
+.card h2 {
+  font-size: 1rem; font-weight: 600; margin-bottom: 4px;
+  display: flex; align-items: center; gap: 8px;
+}
+.card .desc { font-size: 0.8rem; color: var(--muted); margin-bottom: 16px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+@media (max-width: 900px) { .grid2, .grid3 { grid-template-columns: 1fr; } }
+
+/* Insights */
+.insight-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin-bottom: 24px; }
+.insight {
+  border-radius: var(--radius); padding: 16px 18px;
+  border: 1px solid var(--border);
+  font-size: 0.875rem;
+}
+.insight.info { background: var(--accent-soft); border-color: #c7d2fe; }
+.insight.warn { background: var(--amber-soft); border-color: #fde68a; }
+.insight.danger { background: var(--red-soft); border-color: #fecaca; }
+.insight.success { background: var(--green-soft); border-color: #a7f3d0; }
+.insight strong { display: block; margin-bottom: 4px; font-size: 0.8rem; text-transform: uppercase; letter-spacing: .04em; }
+
+/* Program cards */
+.prog-card {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px;
+}
+.prog-card .badge {
+  display: inline-block; background: var(--accent); color: #fff;
+  font-weight: 700; font-size: 0.75rem; padding: 4px 10px; border-radius: 6px;
+  margin-bottom: 10px;
+}
+.prog-card .row { display: flex; justify-content: space-between; font-size: 0.82rem; padding: 4px 0; border-bottom: 1px solid var(--border); }
+.prog-card .row:last-child { border: none; }
+.prog-card .row span:last-child { font-weight: 600; }
+
+/* Tables */
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
+th { text-align: left; padding: 10px 12px; color: var(--muted); font-weight: 600; font-size: 0.72rem; text-transform: uppercase; letter-spacing: .04em; border-bottom: 2px solid var(--border); background: var(--surface2); }
+td { padding: 10px 12px; border-bottom: 1px solid var(--border); }
+tr:hover td { background: var(--surface2); }
+.badge-pill {
+  display: inline-block; padding: 2px 8px; border-radius: 99px;
+  font-size: 0.7rem; font-weight: 600;
+}
+.badge-aa,.badge-ab,.badge-ad,.badge-aj { background: var(--accent-soft); color: var(--accent); }
+.score-high { color: var(--green); font-weight: 700; }
+.score-low { color: var(--red); font-weight: 700; }
+.search { width: 100%; max-width: 320px; padding: 10px 14px; border: 1px solid var(--border); border-radius: 8px; font-family: inherit; margin-bottom: 14px; font-size: 0.875rem; }
+.chart-box { position: relative; height: 280px; }
+.chart-box.sm { height: 220px; }
+.chart-box.lg { height: 320px; }
+
+/* Funnel */
+.funnel { display: flex; flex-direction: column; gap: 8px; }
+.funnel-row { display: flex; align-items: center; gap: 12px; }
+.funnel-label { width: 100px; font-size: 0.8rem; font-weight: 600; text-align: right; color: var(--muted); }
+.funnel-bar-wrap { flex: 1; height: 32px; background: var(--surface2); border-radius: 6px; overflow: hidden; }
+.funnel-bar { height: 100%; border-radius: 6px; display: flex; align-items: center; padding-left: 10px; font-size: 0.75rem; font-weight: 600; color: #fff; min-width: 40px; }
+.funnel-pct { width: 48px; font-size: 0.8rem; font-weight: 600; color: var(--muted); }
+
+footer { text-align: center; padding: 24px; color: var(--muted); font-size: 0.75rem; }
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="header-inner">
+    <h1>KPRCAS Day 6 — Assessment Intelligence</h1>
+    <p class="meta">
+      <span>30 Questions</span>
+      <span>Data Interpretation (15) · Number & Letter Series (15)</span>
+      <span>6 June 2026</span>
+    </p>
+    
+    <p class="day-switch" style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">
+      <a href="/combined/" style="color:#fff;opacity:.9;text-decoration:none;font-size:.85rem;padding:6px 12px;border-radius:6px;background:rgba(255,255,255,.15)">Combined</a>
+      <a href="/day1/" style="color:#fff;opacity:.9;text-decoration:none;font-size:.85rem;padding:6px 12px;border-radius:6px;background:rgba(255,255,255,.15)">Day 1</a>
+      <a href="/day2/" style="color:#fff;opacity:.9;text-decoration:none;font-size:.85rem;padding:6px 12px;border-radius:6px;background:rgba(255,255,255,.15)">Day 2</a>
+      <a href="/day3/" style="color:#fff;opacity:.9;text-decoration:none;font-size:.85rem;padding:6px 12px;border-radius:6px;background:rgba(255,255,255,.15)">Day 3</a>
+      <a href="/day4/" style="color:#fff;opacity:.9;text-decoration:none;font-size:.85rem;padding:6px 12px;border-radius:6px;background:rgba(255,255,255,.15)">Day 4</a>
+      <a href="/day5/" style="color:#fff;opacity:.9;text-decoration:none;font-size:.85rem;padding:6px 12px;border-radius:6px;background:rgba(255,255,255,.15)">Day 5</a>
+      <a href="/day6/" style="color:#fff;opacity:.9;text-decoration:none;font-size:.85rem;padding:6px 12px;border-radius:6px;background:rgba(255,255,255,.15)">Day 6</a>
+    </p>
+<nav class="nav" id="nav">
+      <button class="active" data-panel="overview">Overview</button>
+      <button data-panel="topics">Topic Analysis</button>
+      <button data-panel="programs">Programs</button>
+      <button data-panel="students">Students</button>
+      <button data-panel="insights">Insights & Actions</button>
+    </nav>
+  </div>
+</header>
+
+<main class="main">
+
+<!-- OVERVIEW -->
+<section class="panel active" id="overview">
+  <div class="kpi-grid" id="kpi-overview"></div>
+
+  <div class="insight-grid" id="insight-cards"></div>
+
+  <div class="grid2">
+    <div class="card">
+      <h2>Participation</h2>
+      <p class="desc" id="participation-desc">Completion vs non-attempt</p>
+      <div class="chart-box sm"><canvas id="chartStatus"></canvas></div>
+    </div>
+    <div class="card">
+      <h2>Performance bands</h2>
+      <p class="desc">Distribution among completed students</p>
+      <div class="chart-box sm"><canvas id="chartBands"></canvas></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Score distribution</h2>
+    <p class="desc">Number of students at each total score (out of 30)</p>
+    <div class="chart-box"><canvas id="chartGrades"></canvas></div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h2>Score vs time spent</h2>
+      <p class="desc" id="scatter-desc">Each dot = one student</p>
+      <div class="chart-box lg"><canvas id="chartScatter"></canvas></div>
+    </div>
+    <div class="card">
+      <h2>Score threshold funnel</h2>
+      <p class="desc">% of finishers reaching each minimum score</p>
+      <div id="funnel"></div>
+    </div>
+  </div>
+</section>
+
+<!-- TOPICS -->
+<section class="panel" id="topics">
+  <div class="kpi-grid" id="kpi-topics"></div>
+  <div class="grid2">
+    <div class="card">
+      <h2>Topic mastery comparison</h2>
+      <p class="desc">Class average score out of 15 per topic</p>
+      <div class="chart-box sm"><canvas id="chartTopicAvg"></canvas></div>
+    </div>
+    <div class="card">
+      <h2 id="topic-win-title">Which topic was stronger?</h2>
+      <p class="desc" id="topic-win-desc">Per-student topic comparison</p>
+      <div class="chart-box sm"><canvas id="chartTopicWin"></canvas></div>
+    </div>
+  </div>
+  <div class="card">
+    <h2>Score distribution by topic</h2>
+    <p class="desc">How many students scored each mark (0–15) on each topic</p>
+    <div class="chart-box lg"><canvas id="chartTopicDist"></canvas></div>
+  </div>
+  <div class="card">
+    <h2>DI vs NLS correlation</h2>
+    <p class="desc">Students who do well on one topic tend to do well on the other (r = <span id="corr-val"></span>)</p>
+    <div class="insight-grid" style="margin-top:12px" id="topic-insights"></div>
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+<section class="panel" id="programs">
+  <div class="card">
+    <h2>Batch comparison</h2>
+    <p class="desc">Derived from register number prefix (242AA, 242AB, 242AD, 242AJ)</p>
+    <div class="chart-box"><canvas id="chartPrograms"></canvas></div>
+  </div>
+  <div class="grid2" id="prog-cards"></div>
+  <div class="grid2">
+    <div class="card">
+      <h2>Avg score by time bucket</h2>
+      <p class="desc">Does longer time = better score?</p>
+      <div class="chart-box sm"><canvas id="chartDurPerf"></canvas></div>
+    </div>
+    <div class="card">
+      <h2>Performance by start hour</h2>
+      <p class="desc">Performance by hour of test start</p>
+      <div class="chart-box sm"><canvas id="chartHour"></canvas></div>
+    </div>
+  </div>
+</section>
+
+<!-- STUDENTS -->
+<section class="panel" id="students">
+  <div class="card">
+    <h2>Top 15 performers</h2>
+    <input type="text" class="search" id="searchTop" placeholder="Search name or register number…"/>
+    <div class="table-wrap"><table id="tableTop"><thead><tr>
+      <th>#</th><th>Register</th><th>Name</th><th>Batch</th><th>Score</th><th>DI</th><th>NLS</th><th class="t3-col"></th><th>Duration</th>
+    </tr></thead><tbody></tbody></table></div>
+  </div>
+  <div class="card">
+    <h2>Students needing intervention (bottom 15)</h2>
+    <div class="table-wrap"><table id="tableBottom"><thead><tr>
+      <th>#</th><th>Register</th><th>Name</th><th>Batch</th><th>Score</th><th>DI</th><th>NLS</th><th class="t3-col"></th><th>Duration</th>
+    </tr></thead><tbody></tbody></table></div>
+  </div>
+  <div class="card" id="watch-card" style="display:none">
+    <h2>Topic imbalance alerts</h2>
+    <p class="desc">Strong on one topic, weak on the other — needs targeted practice</p>
+    <div class="table-wrap"><table id="tableWatch"><thead><tr>
+      <th>Register</th><th>Name</th><th>Score</th><th>DI</th><th>NLS</th><th class="t3-col"></th><th>Alert</th>
+    </tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<!-- INSIGHTS -->
+<section class="panel" id="insights">
+  <div class="insight-grid" id="action-insights"></div>
+  <div class="card">
+    <h2>Diagnostic flags</h2>
+    <div class="kpi-grid" id="flags-kpi"></div>
+  </div>
+  <div class="card">
+    <h2>Statistical summary</h2>
+    <div class="table-wrap"><table id="stats-table"><tbody></tbody></table></div>
+  </div>
+</section>
+
+</main>
+<footer>KPRCAS Day 6 Assessment · KPRCAS - Day 6 - Assessment Report.xlsx · <a href="/" style="color:inherit">Home</a> · <a href="/combined/" style="color:inherit">Combined</a> · <a href="/day1/" style="color:inherit">Day 1</a> · <a href="/day2/" style="color:inherit">Day 2</a> · <a href="/day3/" style="color:inherit">Day 3</a> · <a href="/day4/" style="color:inherit">Day 4</a> · <a href="/day5/" style="color:inherit">Day 5</a> · <a href="/day6/" style="color:inherit">Day 6</a></footer>
+
+<script>
+const D = {"meta": {"day": 6, "date": "6 June 2026", "topic1_name": "Data Interpretation", "topic2_name": "Number & Letter Series", "topic1_short": "DI", "topic2_short": "NLS", "topics_line": "Data Interpretation (15) · Number & Letter Series (15)", "source_file": "KPRCAS - Day 6 - Assessment Report.xlsx", "topic_count": 2, "topic_max": 15}, "summary": {"total": 126, "finished": 86, "not_attempted": 40, "completion_rate": 68.3, "grade_mean": 20.77, "grade_median": 23.0, "grade_std": 4.93, "grade_max": 26.0, "tsd_mean": 8.57, "cc_mean": 12.2, "tsd_pct": 57.1, "cc_pct": 81.3, "duration_mean": 24.8, "duration_median": 23.4, "corr_grade_dur": -0.219, "corr_tsd_cc": 0.451, "q25": 19.0, "q75": 24.0, "pass_50": 77, "pass_80": 28}, "bands": {"Average": 35, "Good": 28, "Below Average": 14, "Critical": 9}, "band_order": ["Excellent", "Good", "Average", "Below Average", "Critical"], "band_colors": {"Excellent": "#22c55e", "Good": "#3b82f6", "Average": "#94a3b8", "Below Average": "#f59e0b", "Critical": "#ef4444"}, "thresholds": [{"threshold": 15, "count": 77, "pct": 89.5}, {"threshold": 18, "count": 70, "pct": 81.4}, {"threshold": 21, "count": 60, "pct": 69.8}, {"threshold": 24, "count": 28, "pct": 32.6}, {"threshold": 27, "count": 0, "pct": 0.0}], "status": [{"label": "Completed", "value": 86}, {"label": "Not Attempted", "value": 40}], "grade_hist": {"26": 3, "25": 11, "24": 14, "23": 16, "22": 7, "21": 9, "20": 3, "19": 2, "18": 5, "17": 4, "16": 2, "15": 1, "14": 1, "13": 2, "12": 2, "8": 1, "6": 1, "3": 1, "2": 1}, "tsd_dist": {"0": 1, "1": 0, "2": 3, "3": 5, "4": 3, "5": 3, "6": 3, "7": 6, "8": 7, "9": 12, "10": 17, "11": 17, "12": 9, "13": 0, "14": 0, "15": 0}, "cc_dist": {"0": 3, "1": 0, "2": 0, "3": 0, "4": 0, "5": 0, "6": 1, "7": 1, "8": 2, "9": 0, "10": 4, "11": 6, "12": 11, "13": 30, "14": 28, "15": 0}, "br_dist": null, "topic_compare": {"tsd_stronger": 5, "cc_stronger": 77, "equal": 4}, "dur_performance": [{"dur_bucket": "10-20 min", "avg_grade": 22.1, "count": 31}, {"dur_bucket": "20-30 min", "avg_grade": 22.14, "count": 21}, {"dur_bucket": "30-40 min", "avg_grade": 21.3, "count": 20}, {"dur_bucket": "40+ min", "avg_grade": 15.0, "count": 10}, {"dur_bucket": "<10 min", "avg_grade": 15.0, "count": 4}], "hour_performance": [{"hour": 19, "count": 35, "avg": 21.74}, {"hour": 20, "count": 48, "avg": 20.1}, {"hour": 21, "count": 3, "avg": 20.0}], "programs": [{"program": "AA", "enrolled": 44, "finished": 41, "not_attempted": 3, "attempt_rate": 93.2, "avg_grade": 19.56, "avg_tsd": 7.68, "avg_cc": 11.88, "median_dur": 19.4}, {"program": "AB", "enrolled": 29, "finished": 23, "not_attempted": 6, "attempt_rate": 79.3, "avg_grade": 21.3, "avg_tsd": 9.09, "avg_cc": 12.22, "median_dur": 30.1}, {"program": "AD", "enrolled": 19, "finished": 4, "not_attempted": 15, "attempt_rate": 21.1, "avg_grade": 17.75, "avg_tsd": 7.5, "avg_cc": 10.25, "median_dur": 25.9}, {"program": "AJ", "enrolled": 34, "finished": 18, "not_attempted": 16, "attempt_rate": 52.9, "avg_grade": 23.5, "avg_tsd": 10.17, "avg_cc": 13.33, "median_dur": 23.2}], "top15": [["242AJ0452", "DHANUSH K", 26.0, 12.0, 14.0, "18 mins 19 secs", "AJ"], ["242AJ0505", "VINITHA M", 26.0, 12.0, 14.0, "20 mins 59 secs", "AJ"], ["242AA2441", "VISALI K", 26.0, 12.0, 14.0, "17 mins 45 secs", "AA"], ["242AA2319", "AKSHAYA R", 25.0, 11.0, 14.0, "17 mins 57 secs", "AA"], ["242AJ0448", "BRINDHA P", 25.0, 11.0, 14.0, "27 mins 23 secs", "AJ"], ["242AD0038", "GOWSIK A K", 25.0, 11.0, 14.0, "18 mins 59 secs", "AD"], ["242AA2354", "KARISHMA N", 25.0, 12.0, 13.0, "30 mins 13 secs", "AA"], ["242AA2359", "KAVINAYA J", 25.0, 11.0, 14.0, "14 mins 33 secs", "AA"], ["242AB0214", "KOWSALYA T", 25.0, 12.0, 13.0, "35 mins 44 secs", "AB"], ["242AB0224", "NAVEEN KUMAR V", 25.0, 11.0, 14.0, "15 mins 36 secs", "AB"], ["242AJ0485", "NITHARSHANA B", 25.0, 11.0, 14.0, "21 mins 20 secs", "AJ"], ["242AB0233", "RITHIKA M", 25.0, 11.0, 14.0, "22 mins 57 secs", "AB"], ["242AJ0499", "SRIDHAR S", 25.0, 11.0, 14.0, "26 mins 18 secs", "AJ"], ["242AJ0501", "THARNIKA SRI V", 25.0, 12.0, 13.0, "13 mins 49 secs", "AJ"], ["242AB0196", "DHARSHINI V", 24.0, 11.0, 13.0, "31 mins 8 secs", "AB"]], "bottom15": [["242AA2358", "KAVIN T", 2.0, 2.0, 0.0, "45 mins", "AA"], ["242AA2350", "JAYAGANESH R", 3.0, 3.0, 0.0, "45 mins", "AA"], ["242AD0045", "KEERTHIKA N", 6.0, 6.0, 0.0, "45 mins", "AD"], ["242AA2443", "VISHNUPRASATH S", 8.0, 2.0, 6.0, "3 mins 32 secs", "AA"], ["242AB0199", "EBINEZER C", 12.0, 2.0, 10.0, "29 mins 10 secs", "AB"], ["242AA2389", "PAVITHRA A", 12.0, 4.0, 8.0, "3 mins 44 secs", "AA"], ["242AA2343", "HARINI V", 13.0, 3.0, 10.0, "34 mins 24 secs", "AA"], ["242AA2382", "NAVEENA K", 13.0, 3.0, 10.0, "10 mins 29 secs", "AA"], ["242AA2355", "KARTHIKEYAN K", 14.0, 0.0, 14.0, "10 mins 57 secs", "AA"], ["242AB0236", "SARAVANAPRIYA M", 15.0, 8.0, 7.0, "45 mins 2 secs", "AB"], ["242AJ0464", "JANARTHANAN K", 16.0, 3.0, 13.0, "18 mins 2 secs", "AJ"], ["242AA2374", "MANOJ K S", 16.0, 8.0, 8.0, "7 mins 49 secs", "AA"], ["242AA2379", "MIRUTHULAA K", 17.0, 3.0, 14.0, "34 mins 18 secs", "AA"], ["242AA2377", "MOHAMED IRFAN S", 17.0, 4.0, 13.0, "15 mins 43 secs", "AA"], ["242AD0065", "SAMEERA H", 17.0, 4.0, 13.0, "24 mins 26 secs", "AD"]], "scatter": [{"x": 18.3, "y": 26.0, "gap": 2.0}, {"x": 21.0, "y": 26.0, "gap": 2.0}, {"x": 17.8, "y": 26.0, "gap": 2.0}, {"x": 17.9, "y": 25.0, "gap": 3.0}, {"x": 27.4, "y": 25.0, "gap": 3.0}, {"x": 19.0, "y": 25.0, "gap": 3.0}, {"x": 30.2, "y": 25.0, "gap": 1.0}, {"x": 14.6, "y": 25.0, "gap": 3.0}, {"x": 35.7, "y": 25.0, "gap": 1.0}, {"x": 15.6, "y": 25.0, "gap": 3.0}, {"x": 21.3, "y": 25.0, "gap": 3.0}, {"x": 22.9, "y": 25.0, "gap": 3.0}, {"x": 26.3, "y": 25.0, "gap": 3.0}, {"x": 13.8, "y": 25.0, "gap": 1.0}, {"x": 31.1, "y": 24.0, "gap": 2.0}, {"x": 31.3, "y": 24.0, "gap": 2.0}, {"x": 20.4, "y": 24.0, "gap": 2.0}, {"x": 29.2, "y": 24.0, "gap": 2.0}, {"x": 25.1, "y": 24.0, "gap": 4.0}, {"x": 18.2, "y": 24.0, "gap": 2.0}, {"x": 14.8, "y": 24.0, "gap": 4.0}, {"x": 42.1, "y": 24.0, "gap": 4.0}, {"x": 10.1, "y": 24.0, "gap": 4.0}, {"x": 8.7, "y": 24.0, "gap": 2.0}, {"x": 30.4, "y": 24.0, "gap": 0.0}, {"x": 45.0, "y": 24.0, "gap": 4.0}, {"x": 16.5, "y": 24.0, "gap": 2.0}, {"x": 16.9, "y": 24.0, "gap": 0.0}, {"x": 32.5, "y": 23.0, "gap": 3.0}, {"x": 27.3, "y": 23.0, "gap": 5.0}, {"x": 33.5, "y": 23.0, "gap": 3.0}, {"x": 18.3, "y": 23.0, "gap": 3.0}, {"x": 32.4, "y": 23.0, "gap": 3.0}, {"x": 15.9, "y": 23.0, "gap": 5.0}, {"x": 20.4, "y": 23.0, "gap": -1.0}, {"x": 12.5, "y": 23.0, "gap": 3.0}, {"x": 24.4, "y": 23.0, "gap": 3.0}, {"x": 11.3, "y": 23.0, "gap": 5.0}, {"x": 29.2, "y": 23.0, "gap": 3.0}, {"x": 32.1, "y": 23.0, "gap": 5.0}, {"x": 18.5, "y": 23.0, "gap": 5.0}, {"x": 15.5, "y": 23.0, "gap": 5.0}, {"x": 18.7, "y": 23.0, "gap": 3.0}, {"x": 32.3, "y": 23.0, "gap": 1.0}, {"x": 27.7, "y": 22.0, "gap": 2.0}, {"x": 36.1, "y": 22.0, "gap": 2.0}, {"x": 12.0, "y": 22.0, "gap": 0.0}, {"x": 33.1, "y": 22.0, "gap": 4.0}, {"x": 11.3, "y": 22.0, "gap": 6.0}, {"x": 23.6, "y": 22.0, "gap": 4.0}, {"x": 14.2, "y": 22.0, "gap": 6.0}, {"x": 30.6, "y": 21.0, "gap": 1.0}, {"x": 21.7, "y": 21.0, "gap": 5.0}, {"x": 22.9, "y": 21.0, "gap": 1.0}, {"x": 23.2, "y": 21.0, "gap": 3.0}, {"x": 17.4, "y": 21.0, "gap": 7.0}, {"x": 27.4, "y": 21.0, "gap": 7.0}, {"x": 45.0, "y": 21.0, "gap": 3.0}, {"x": 18.9, "y": 21.0, "gap": 3.0}, {"x": 19.4, "y": 21.0, "gap": 5.0}, {"x": 35.5, "y": 20.0, "gap": 6.0}, {"x": 45.0, "y": 20.0, "gap": 2.0}, {"x": 17.4, "y": 20.0, "gap": 4.0}, {"x": 31.2, "y": 19.0, "gap": 5.0}, {"x": 32.8, "y": 19.0, "gap": 7.0}, {"x": 30.1, "y": 18.0, "gap": 8.0}, {"x": 41.3, "y": 18.0, "gap": 8.0}, {"x": 13.0, "y": 18.0, "gap": 8.0}, {"x": 29.1, "y": 18.0, "gap": 6.0}, {"x": 36.2, "y": 18.0, "gap": 4.0}, {"x": 34.3, "y": 17.0, "gap": 11.0}, {"x": 15.7, "y": 17.0, "gap": 9.0}, {"x": 24.4, "y": 17.0, "gap": 9.0}, {"x": 45.0, "y": 17.0, "gap": 3.0}, {"x": 18.0, "y": 16.0, "gap": 10.0}, {"x": 7.8, "y": 16.0, "gap": 0.0}, {"x": 45.0, "y": 15.0, "gap": -1.0}, {"x": 10.9, "y": 14.0, "gap": 14.0}, {"x": 34.4, "y": 13.0, "gap": 7.0}, {"x": 10.5, "y": 13.0, "gap": 7.0}, {"x": 29.2, "y": 12.0, "gap": 8.0}, {"x": 3.7, "y": 12.0, "gap": 4.0}, {"x": 3.5, "y": 8.0, "gap": 4.0}, {"x": 45.0, "y": 6.0, "gap": -6.0}, {"x": 45.0, "y": 3.0, "gap": -3.0}, {"x": 45.0, "y": 2.0, "gap": -2.0}], "watch_list": [{"reg": "242AD0045", "name": "KEERTHIKA N", "grade": 6.0, "tsd": 6.0, "cc": 0.0, "issue": "DI >> NLS — focus Number & Letter Series"}, {"reg": "242AB0199", "name": "EBINEZER C", "grade": 12.0, "tsd": 2.0, "cc": 10.0, "issue": "NLS >> DI — focus Data Interpretation"}, {"reg": "242AA2343", "name": "HARINI V", "grade": 13.0, "tsd": 3.0, "cc": 10.0, "issue": "NLS >> DI — focus Data Interpretation"}, {"reg": "242AA2382", "name": "NAVEENA K", "grade": 13.0, "tsd": 3.0, "cc": 10.0, "issue": "NLS >> DI — focus Data Interpretation"}, {"reg": "242AA2355", "name": "KARTHIKEYAN K", "grade": 14.0, "tsd": 0.0, "cc": 14.0, "issue": "NLS >> DI — focus Data Interpretation"}, {"reg": "242AJ0464", "name": "JANARTHANAN K", "grade": 16.0, "tsd": 3.0, "cc": 13.0, "issue": "NLS >> DI — focus Data Interpretation"}, {"reg": "242AD0065", "name": "SAMEERA H", "grade": 17.0, "tsd": 4.0, "cc": 13.0, "issue": "NLS >> DI — focus Data Interpretation"}, {"reg": "242AA2377", "name": "MOHAMED IRFAN S", "grade": 17.0, "tsd": 4.0, "cc": 13.0, "issue": "NLS >> DI — focus Data Interpretation"}, {"reg": "242AA2379", "name": "MIRUTHULAA K", "grade": 17.0, "tsd": 3.0, "cc": 14.0, "issue": "NLS >> DI — focus Data Interpretation"}, {"reg": "242AA2414", "name": "SARADA DEVI S", "grade": 18.0, "tsd": 6.0, "cc": 12.0, "issue": "NLS >> DI — focus Data Interpretation"}, {"reg": "242AA2402", "name": "RITHANYA S J", "grade": 18.0, "tsd": 5.0, "cc": 13.0, "issue": "NLS >> DI — focus Data Interpretation"}, {"reg": "242AB0219", "name": "MADHUMITHA G", "grade": 18.0, "tsd": 5.0, "cc": 13.0, "issue": "NLS >> DI — focus Data Interpretation"}, {"reg": "242AB0210", "name": "KAVYA R", "grade": 18.0, "tsd": 5.0, "cc": 13.0, "issue": "NLS >> DI — focus Data Interpretation"}, {"reg": "242AA2416", "name": "SIVADHARSHINI S", "grade": 19.0, "tsd": 6.0, "cc": 13.0, "issue": "NLS >> DI — focus Data Interpretation"}, {"reg": "242AA2396", "name": "PRIYADHARSHINI M", "grade": 19.0, "tsd": 7.0, "cc": 12.0, "issue": "NLS >> DI — focus Data Interpretation"}, {"reg": "242AA2386", "name": "NIVETHA A", "grade": 20.0, "tsd": 7.0, "cc": 13.0, "issue": "NLS >> DI — focus Data Interpretation"}, {"reg": "242AA2413", "name": "SARANYAN K", "grade": 21.0, "tsd": 8.0, "cc": 13.0, "issue": "NLS >> DI — focus Data Interpretation"}, {"reg": "242AJ0470", "name": "KOWSIKA K", "grade": 21.0, "tsd": 7.0, "cc": 14.0, "issue": "NLS >> DI — focus Data Interpretation"}, {"reg": "242AA2362", "name": "KEERTHIVASAN T", "grade": 21.0, "tsd": 7.0, "cc": 14.0, "issue": "NLS >> DI — focus Data Interpretation"}, {"reg": "242AA2341", "name": "GOWTHAM S", "grade": 21.0, "tsd": 8.0, "cc": 13.0, "issue": "NLS >> DI — focus Data Interpretation"}, {"reg": "242AA2439", "name": "VIJAYALATHA S", "grade": 22.0, "tsd": 8.0, "cc": 14.0, "issue": "NLS >> DI — focus Data Interpretation"}, {"reg": "242AA2428", "name": "THARRIKA K", "grade": 22.0, "tsd": 8.0, "cc": 14.0, "issue": "NLS >> DI — focus Data Interpretation"}, {"reg": "242AA2431", "name": "VAISHNAVI C", "grade": 23.0, "tsd": 9.0, "cc": 14.0, "issue": "NLS >> DI — focus Data Interpretation"}, {"reg": "242AJ0498", "name": "SOWNDARYA J R", "grade": 23.0, "tsd": 9.0, "cc": 14.0, "issue": "NLS >> DI — focus Data Interpretation"}, {"reg": "242AA2417", "name": "SHOBIKA A", "grade": 23.0, "tsd": 9.0, "cc": 14.0, "issue": "NLS >> DI — focus Data Interpretation"}, {"reg": "242AA2387", "name": "OM PRANAVI S", "grade": 23.0, "tsd": 9.0, "cc": 14.0, "issue": "NLS >> DI — focus Data Interpretation"}, {"reg": "242AA2345", "name": "HARISHMITHA K", "grade": 23.0, "tsd": 9.0, "cc": 14.0, "issue": "NLS >> DI — focus Data Interpretation"}, {"reg": "242AD0027", "name": "ANAKHA SANTHOSH S", "grade": 23.0, "tsd": 9.0, "cc": 14.0, "issue": "NLS >> DI — focus Data Interpretation"}], "flags": {"cc_zero": 3, "zero_topic_short": "NLS", "rush_attempts": 2, "rush_low": 2, "critical": 9, "topic_imbalance": 28}, "insights": {"stronger_topic": "Number & Letter Series", "stronger_count": 77, "weaker_topic": "Data Interpretation", "weaker_mean": 8.57, "weaker_count": 5, "topic_gap_pts": 3.63, "ad_attempt_rate": 21.1, "ad_not_attempted": 15}};
+const M = D.meta;
+const threeTopic = M.topic_count === 3;
+const topicMax = M.topic_max || 15;
+const scoreLabels = Array.from({length: topicMax + 1}, (_, i) => String(i));
+if (!threeTopic) document.querySelectorAll('.t3-col').forEach(el => el.style.display = 'none');
+
+Chart.defaults.font.family = "'DM Sans', system-ui, sans-serif";
+Chart.defaults.color = '#64748b';
+
+const chartColors = {
+  accent: '#4f46e5', green: '#059669', amber: '#d97706', red: '#dc2626',
+  slate: '#94a3b8', indigo: '#818cf8', teal: '#14b8a6'
+};
+
+// Nav
+document.querySelectorAll('.nav button').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.nav button').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById(btn.dataset.panel).classList.add('active');
+  });
+});
+
+const s = D.summary;
+const f = D.flags;
+const ins = D.insights;
+const notAttemptedPct = s.total ? (100 * s.not_attempted / s.total).toFixed(1) : 0;
+document.getElementById('participation-desc').textContent = s.total + ' enrolled · completion vs non-attempt';
+document.getElementById('scatter-desc').textContent = threeTopic
+  ? 'Each dot = one student · color = max−min topic gap (green = balanced, red = spread)'
+  : 'Each dot = one student · color = ' + M.topic2_short + '−' + M.topic1_short + ' gap (green = ' + M.topic2_short + ' stronger)';
+
+const topicAvgLine = threeTopic
+  ? M.topic1_short + ' ' + s.tsd_mean + ' · ' + M.topic2_short + ' ' + s.cc_mean + ' · ' + M.topic3_short + ' ' + s.br_mean
+  : M.topic1_short + ' · ' + M.topic2_short + ' avg';
+const topicPctLine = threeTopic
+  ? s.tsd_pct + '% · ' + s.cc_pct + '% · ' + s.br_pct + '% mastery'
+  : s.tsd_pct + '% · ' + s.cc_pct + '% mastery';
+
+// KPI Overview
+document.getElementById('kpi-overview').innerHTML = [
+  [s.completion_rate + '%', 'Completion rate', s.finished + ' of ' + s.total, ''],
+  [s.grade_mean, 'Mean score', '/ 30 · σ ' + s.grade_std, ''],
+  [s.grade_median, 'Median score', 'Q1 ' + s.q25 + ' · Q3 ' + s.q75, ''],
+  [threeTopic ? (s.tsd_mean + ' · ' + s.cc_mean + ' · ' + s.br_mean) : (s.tsd_mean + ' / ' + s.cc_mean), topicAvgLine, topicPctLine, 'green'],
+  [s.duration_median + ' min', 'Median time', 'Mean ' + s.duration_mean + ' min', ''],
+  [s.pass_80, 'Scored ≥24', s.pass_50 + ' scored ≥15 (50%)', 'green'],
+  [s.not_attempted, 'Not attempted', notAttemptedPct + '% of cohort', 'amber'],
+  [s.grade_max + '/30', 'Highest score', '', '']
+].map(([v,l,sub,cls]) => `<div class="kpi"><div class="val ${cls}">${v}</div><div class="lbl">${l}</div><div class="sub">${sub}</div></div>`).join('');
+
+// Insight cards overview
+const adP = D.programs.find(p=>p.program==='AD') || {attempt_rate:0,not_attempted:0,finished:0,enrolled:0};
+const strengthText = threeTopic
+  ? `${ins.stronger_topic} leads class avg by ${ins.topic_gap_pts} pts over ${ins.weaker_topic}.`
+  : `${ins.stronger_topic} leads by ${ins.topic_gap_pts} pts (${ins.stronger_count} vs ${ins.weaker_count} students stronger on ${ins.stronger_topic}).`;
+const zeroTopicName = threeTopic
+  ? (f.zero_topic_short === M.topic1_short ? M.topic1_name : f.zero_topic_short === M.topic2_short ? M.topic2_name : M.topic3_name)
+  : M.topic2_name;
+document.getElementById('insight-cards').innerHTML = `
+  <div class="insight success"><strong>Strength</strong>${strengthText}</div>
+  <div class="insight warn"><strong>Participation gap</strong>AD batch: ${adP.attempt_rate}% attempted (${adP.finished}/${adP.enrolled}). ${adP.not_attempted} students missing.</div>
+  <div class="insight info"><strong>Time ≠ score</strong>Correlation between duration and grade is ${s.corr_grade_dur} — time spent does not predict score.</div>
+  <div class="insight danger"><strong>At risk</strong>${f.critical} students below 50% (${f.cc_zero} scored 0 on ${zeroTopicName}). ${s.not_attempted} never started.</div>
+`;
+
+// KPI Topics
+const t2adv = s.cc_mean - s.tsd_mean;
+const topicKpis = threeTopic ? [
+  [s.tsd_pct + '%', M.topic1_short + ' mastery', 'Avg ' + s.tsd_mean + '/' + topicMax],
+  [s.cc_pct + '%', M.topic2_short + ' mastery', 'Avg ' + s.cc_mean + '/' + topicMax],
+  [s.br_pct + '%', M.topic3_short + ' mastery', 'Avg ' + s.br_mean + '/' + topicMax],
+  [ins.stronger_topic, 'Strongest topic', 'Class avg leader'],
+] : [
+  [s.tsd_pct + '%', M.topic1_short + ' mastery', 'Avg ' + s.tsd_mean + '/' + topicMax],
+  [s.cc_pct + '%', M.topic2_short + ' mastery', 'Avg ' + s.cc_mean + '/' + topicMax],
+  [(t2adv>=0?'+':'')+t2adv.toFixed(2), (t2adv>=0?M.topic2_short:M.topic1_short)+' advantage', 'points over '+(t2adv>=0?M.topic1_short:M.topic2_short)],
+  [s.corr_tsd_cc, 'Topic correlation', M.topic1_short + ' ↔ ' + M.topic2_short + ' Pearson r'],
+];
+document.getElementById('kpi-topics').innerHTML = topicKpis
+  .map(([v,l,sub]) => `<div class="kpi"><div class="val">${v}</div><div class="lbl">${l}</div><div class="sub">${sub}</div></div>`).join('');
+
+document.getElementById('corr-val').textContent = s.corr_tsd_cc;
+
+function peakScore(dist){let best=0,c=0;for(let k in dist){if(+dist[k]>c){c=+dist[k];best=+k;}}return [best,c];}
+const [t1p,t1c]=peakScore(D.tsd_dist); const [t2p,t2c]=peakScore(D.cc_dist);
+const perfectMax = String(topicMax);
+const perfect1=D.tsd_dist[perfectMax]||0; const perfect2=D.cc_dist[perfectMax]||0;
+const perfect3=threeTopic?(D.br_dist[perfectMax]||0):0;
+const peakLine = threeTopic
+  ? `Peak ${M.topic1_short}: <strong>${t1p}/${topicMax}</strong> (${t1c} students). Peak ${M.topic2_short}: <strong>${t2p}/${topicMax}</strong> (${t2c} students). Peak ${M.topic3_short}: <strong>${peakScore(D.br_dist)[0]}/${topicMax}</strong> (${peakScore(D.br_dist)[1]} students).`
+  : `Peak ${M.topic1_short}: <strong>${t1p}/${topicMax}</strong> (${t1c} students). Peak ${M.topic2_short}: <strong>${t2p}/${topicMax}</strong> (${t2c} students).`;
+const perfectLine = threeTopic
+  ? `${perfect1} perfect on ${M.topic1_short}, ${perfect2} on ${M.topic2_short}, ${perfect3} on ${M.topic3_short} (${topicMax}/${topicMax}).`
+  : `${perfect1} perfect on ${M.topic1_short}, ${perfect2} perfect on ${M.topic2_short} (${topicMax}/${topicMax}).`;
+const avgLine = threeTopic
+  ? `Class averages: ${M.topic1_short} ${s.tsd_mean}/${topicMax} · ${M.topic2_short} ${s.cc_mean}/${topicMax} · ${M.topic3_short} ${s.br_mean}/${topicMax}.`
+  : `Class averages: ${M.topic1_short} ${s.tsd_mean}/${topicMax} · ${M.topic2_short} ${s.cc_mean}/${topicMax}.`;
+document.getElementById('topic-insights').innerHTML = `
+  <div class="insight info">${peakLine}</div>
+  <div class="insight warn">${perfectLine}</div>
+  <div class="insight info">${avgLine}</div>
+`;
+
+document.getElementById('topic-win-title').textContent = threeTopic ? 'Strongest topic per student' : 'Which topic was stronger?';
+document.getElementById('topic-win-desc').textContent = threeTopic
+  ? 'Count of students whose highest score was in each topic'
+  : 'Per-student comparison of ' + topicMax + ' ' + M.topic1_short + ' vs ' + topicMax + ' ' + M.topic2_short + ' marks';
+
+// Funnel
+const funnelColors = ['#4f46e5','#6366f1','#818cf8','#a5b4fc','#c7d2fe'];
+document.getElementById('funnel').innerHTML = '<div class="funnel">' + D.thresholds.map((t,i) => `
+  <div class="funnel-row">
+    <span class="funnel-label">≥ ${t.threshold}/30</span>
+    <div class="funnel-bar-wrap"><div class="funnel-bar" style="width:${t.pct}%;background:${funnelColors[i]}">${t.count} students</div></div>
+    <span class="funnel-pct">${t.pct}%</span>
+  </div>`).join('') + '</div>';
+
+// Charts helper
+function mkChart(id, cfg) {
+  const ctx = document.getElementById(id);
+  if (!ctx) return null;
+  return new Chart(ctx, cfg);
+}
+
+mkChart('chartStatus', {
+  type: 'doughnut',
+  data: {
+    labels: D.status.map(x => x.label),
+    datasets: [{ data: D.status.map(x => x.value), backgroundColor: [chartColors.green, '#cbd5e1'], borderWidth: 0 }]
+  },
+  options: { plugins: { legend: { position: 'bottom' } }, cutout: '65%' }
+});
+
+const bandLabels = D.band_order.filter(b => D.bands[b]);
+mkChart('chartBands', {
+  type: 'bar',
+  data: {
+    labels: bandLabels,
+    datasets: [{ label: 'Students', data: bandLabels.map(b => D.bands[b]), backgroundColor: bandLabels.map(b => D.band_colors[b]), borderRadius: 6 }]
+  },
+  options: { indexAxis: 'y', plugins: { legend: { display: false } }, scales: { x: { beginAtZero: true, title: { display: true, text: 'Students' } } } }
+});
+
+const gh = D.grade_hist;
+const ghLabels = Object.keys(gh).sort((a,b) => +b - +a);
+mkChart('chartGrades', {
+  type: 'bar',
+  data: {
+    labels: ghLabels.map(g => g + '/30'),
+    datasets: [{ label: 'Students', data: ghLabels.map(g => gh[g]), backgroundColor: chartColors.indigo, borderRadius: 4 }]
+  },
+  options: { plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true, title: { display: true, text: 'Count' } } } }
+});
+
+// Scatter
+const scatterColors = D.scatter.map(p => {
+  if (threeTopic) return p.gap >= 3 ? 'rgba(220,38,38,0.65)' : p.gap <= 1 ? 'rgba(5,150,105,0.65)' : 'rgba(79,70,229,0.5)';
+  return p.gap > 0 ? 'rgba(5,150,105,0.65)' : p.gap < 0 ? 'rgba(220,38,38,0.65)' : 'rgba(79,70,229,0.5)';
+});
+mkChart('chartScatter', {
+  type: 'scatter',
+  data: {
+    datasets: [{
+      label: 'Students',
+      data: D.scatter.map(p => ({ x: p.x, y: p.y })),
+      backgroundColor: scatterColors,
+      pointRadius: 5,
+      pointHoverRadius: 7
+    }]
+  },
+  options: {
+    scales: {
+      x: { title: { display: true, text: 'Duration (minutes)' } },
+      y: { title: { display: true, text: 'Total score (/30)' }, min: 0, max: 30 }
+    },
+    plugins: { legend: { display: false }, tooltip: {
+      callbacks: { label: ctx => {
+        const p = D.scatter[ctx.dataIndex];
+        const gapLabel = threeTopic ? 'Topic spread' : M.topic2_short + '−' + M.topic1_short;
+        return `Score: ${p.y}/30 · Time: ${p.x}m · ${gapLabel}: ${p.gap > 0 ? '+' : ''}${p.gap}`;
+      }}
+    }}
+  }
+});
+
+const topicAvgLabels = threeTopic
+  ? [M.topic1_name, M.topic2_name, M.topic3_name]
+  : [M.topic1_name, M.topic2_name];
+const topicAvgData = threeTopic
+  ? [s.tsd_mean, s.cc_mean, s.br_mean]
+  : [s.tsd_mean, s.cc_mean];
+const topicAvgColors = threeTopic
+  ? [chartColors.indigo, chartColors.green, chartColors.teal]
+  : [chartColors.indigo, chartColors.green];
+
+mkChart('chartTopicAvg', {
+  type: 'bar',
+  data: {
+    labels: topicAvgLabels,
+    datasets: [{ label: 'Avg /' + topicMax, data: topicAvgData, backgroundColor: topicAvgColors, borderRadius: 8, barThickness: 60 }]
+  },
+  options: { plugins: { legend: { display: false } }, scales: { y: { max: topicMax, title: { display: true, text: 'Score / ' + topicMax } } } }
+});
+
+const topicWinLabels = threeTopic
+  ? [M.topic1_short + ' highest', M.topic2_short + ' highest', M.topic3_short + ' highest']
+  : [M.topic2_short + ' stronger', M.topic1_short + ' stronger', 'Equal'];
+const topicWinData = threeTopic
+  ? [D.topic_compare.tsd_stronger, D.topic_compare.cc_stronger, D.topic_compare.br_stronger]
+  : [D.topic_compare.cc_stronger, D.topic_compare.tsd_stronger, D.topic_compare.equal];
+const topicWinColors = threeTopic
+  ? [chartColors.indigo, chartColors.green, chartColors.teal]
+  : [chartColors.green, chartColors.indigo, chartColors.slate];
+
+mkChart('chartTopicWin', {
+  type: 'doughnut',
+  data: {
+    labels: topicWinLabels,
+    datasets: [{ data: topicWinData, backgroundColor: topicWinColors, borderWidth: 0 }]
+  },
+  options: { plugins: { legend: { position: 'bottom' } }, cutout: '55%' }
+});
+
+const distDatasets = [
+  { label: M.topic1_short, data: scoreLabels.map(k => D.tsd_dist[k]||0), backgroundColor: 'rgba(79,70,229,0.7)', borderRadius: 3 },
+  { label: M.topic2_name, data: scoreLabels.map(k => D.cc_dist[k]||0), backgroundColor: 'rgba(5,150,105,0.7)', borderRadius: 3 }
+];
+if (threeTopic) {
+  distDatasets.push({ label: M.topic3_name, data: scoreLabels.map(k => D.br_dist[k]||0), backgroundColor: 'rgba(20,184,166,0.7)', borderRadius: 3 });
+}
+mkChart('chartTopicDist', {
+  type: 'bar',
+  data: { labels: scoreLabels, datasets: distDatasets },
+  options: { scales: { x: { title: { display: true, text: 'Correct answers / ' + topicMax } }, y: { beginAtZero: true, title: { display: true, text: 'Students' } } } }
+});
+
+// Programs chart
+const progs = D.programs;
+const progDatasets = [
+  { label: 'Avg /30', data: progs.map(p => p.avg_grade), backgroundColor: chartColors.accent, borderRadius: 4 },
+  { label: M.topic1_short + ' /' + topicMax, data: progs.map(p => p.avg_tsd), backgroundColor: chartColors.indigo, borderRadius: 4 },
+  { label: M.topic2_short + ' /' + topicMax, data: progs.map(p => p.avg_cc), backgroundColor: chartColors.green, borderRadius: 4 }
+];
+if (threeTopic) {
+  progDatasets.push({ label: M.topic3_short + ' /' + topicMax, data: progs.map(p => p.avg_br), backgroundColor: chartColors.teal, borderRadius: 4 });
+}
+mkChart('chartPrograms', {
+  type: 'bar',
+  data: { labels: progs.map(p => 'Batch ' + p.program), datasets: progDatasets },
+  options: { scales: { y: { beginAtZero: true, max: 30 } } }
+});
+
+// Program cards
+document.getElementById('prog-cards').innerHTML = progs.map(p => `
+  <div class="prog-card">
+    <span class="badge">Batch ${p.program}</span>
+    <div class="row"><span>Enrolled</span><span>${p.enrolled}</span></div>
+    <div class="row"><span>Completed</span><span>${p.finished}</span></div>
+    <div class="row"><span>Attempt rate</span><span style="color:${p.attempt_rate<50?'var(--red)':'var(--green)'}">${p.attempt_rate}%</span></div>
+    <div class="row"><span>Avg score</span><span>${p.avg_grade}/30</span></div>
+    <div class="row"><span>${threeTopic ? M.topic1_short + ' · ' + M.topic2_short + ' · ' + M.topic3_short : M.topic1_short + ' · ' + M.topic2_short}</span><span>${threeTopic ? p.avg_tsd + ' · ' + p.avg_cc + ' · ' + p.avg_br : p.avg_tsd + ' · ' + p.avg_cc}</span></div>
+    <div class="row"><span>Median time</span><span>${p.median_dur} min</span></div>
+  </div>
+`).join('');
+
+mkChart('chartDurPerf', {
+  type: 'bar',
+  data: {
+    labels: D.dur_performance.map(x => x.dur_bucket),
+    datasets: [{ label: 'Avg score /30', data: D.dur_performance.map(x => x.avg_grade), backgroundColor: chartColors.accent, borderRadius: 6 }]
+  },
+  options: { plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true, title: { display: true, text: 'Avg score /30' } } } }
+});
+
+mkChart('chartHour', {
+  type: 'bar',
+  data: {
+    labels: D.hour_performance.map(h => (h.hour > 12 ? h.hour-12 : h.hour) + ':00 PM'),
+    datasets: [
+      { label: 'Avg score', data: D.hour_performance.map(h => h.avg), backgroundColor: chartColors.accent, borderRadius: 6, yAxisID: 'y' },
+      { label: 'Students', data: D.hour_performance.map(h => h.count), backgroundColor: chartColors.slate, borderRadius: 6, yAxisID: 'y1' }
+    ]
+  },
+  options: {
+    scales: {
+      y: { position: 'left', title: { display: true, text: 'Avg score' }, beginAtZero: false },
+      y1: { position: 'right', title: { display: true, text: 'Count' }, grid: { drawOnChartArea: false } }
+    }
+  }
+});
+
+// Tables
+function renderTable(id, rows, rank=true) {
+  const tbody = document.querySelector(`#${id} tbody`);
+  tbody.innerHTML = rows.map((r,i) => {
+    const scoreCls = r[2] >= 24 ? 'score-high' : r[2] < 15 ? 'score-low' : '';
+    const batchIdx = threeTopic ? 7 : 6;
+    const durIdx = threeTopic ? 6 : 5;
+    const t3Cell = threeTopic ? `<td>${r[5]}</td>` : '';
+    return `<tr data-search="${(r[0]+r[1]).toLowerCase()}">
+      <td>${rank ? i+1 : ''}</td>
+      <td class="mono">${r[0]}</td>
+      <td>${r[1]}</td>
+      <td><span class="badge-pill badge-${r[batchIdx].toLowerCase()}">${r[batchIdx]}</span></td>
+      <td class="${scoreCls}">${r[2]}</td>
+      <td>${r[3]}</td>
+      <td>${r[4]}</td>
+      ${t3Cell}
+      <td>${r[durIdx]}</td>
+    </tr>`;
+  }).join('');
+}
+renderTable('tableTop', D.top15);
+renderTable('tableBottom', D.bottom15);
+
+if (D.watch_list.length) {
+  document.getElementById('watch-card').style.display = 'block';
+  document.querySelector('#tableWatch tbody').innerHTML = D.watch_list.map(w => {
+    if (threeTopic) {
+      return `<tr><td class="mono">${w.reg}</td><td>${w.name}</td><td>${w.grade}</td><td>${w.tsd}</td><td>${w.cc}</td><td>${w.br}</td><td>${w.issue}</td></tr>`;
+    }
+    return `<tr><td class="mono">${w.reg}</td><td>${w.name}</td><td>${w.grade}</td><td>${w.tsd}</td><td class="score-low">${w.cc}</td><td>${w.issue}</td></tr>`;
+  }).join('');
+}
+
+document.getElementById('searchTop').addEventListener('input', e => {
+  const q = e.target.value.toLowerCase();
+  document.querySelectorAll('#tableTop tbody tr').forEach(tr => {
+    tr.style.display = tr.dataset.search.includes(q) ? '' : 'none';
+  });
+});
+
+// Insights panel
+const h0=D.hour_performance[0], h1=D.hour_performance[1]||null;
+const durBest=D.dur_performance.reduce((a,b)=>!a||b.avg_grade>a.avg_grade?b:a,null);
+const durWorst=D.dur_performance.reduce((a,b)=>!a||b.avg_grade<b.avg_grade?b:a,null);
+const weakerTopic = ins.weaker_topic;
+const weakerMean = ins.weaker_mean != null ? ins.weaker_mean : Math.min(s.tsd_mean, s.cc_mean);
+document.getElementById('action-insights').innerHTML = `
+  <div class="insight danger"><strong>Priority 1 — Non-attempters</strong>Contact ${s.not_attempted} students who did not start. AD: ${adP.not_attempted} missing (${adP.attempt_rate}% attempt rate).</div>
+  <div class="insight warn"><strong>Priority 2 — ${weakerTopic}</strong>Class avg ${weakerMean}/${topicMax} on weakest topic. Schedule focused revision.</div>
+  <div class="insight warn"><strong>Priority 3 — Zero scores</strong>${f.cc_zero} students scored 0 on ${zeroTopicName} despite finishing.</div>
+  <div class="insight info"><strong>Priority 4 — High performers</strong>${D.bands.Excellent||0} students at 27–30. Highest score: ${s.grade_max}/30.</div>
+  ${h0&&h1?`<div class="insight success"><strong>Priority 5 — Start time</strong>Hour ${h0.hour}:00 avg ${h0.avg}/30 (${h0.count} students) vs hour ${h1.hour}:00 avg ${h1.avg}/30.</div>`:''}
+  ${durBest?`<div class="insight info"><strong>Priority 6 — Duration</strong>Best avg in "${durBest.dur_bucket}" (${durBest.avg_grade}/30, n=${durBest.count}). Worst: "${durWorst?.dur_bucket}" (${durWorst?.avg_grade}/30).</div>`:''}
+`;
+
+document.getElementById('flags-kpi').innerHTML = [
+  [f.critical, 'Below 50%', 'score'],
+  [f.cc_zero, 'Zero on ' + f.zero_topic_short, ''],
+  [f.topic_imbalance, 'Topic imbalance', ''],
+  [f.rush_attempts, 'Under 5 min', ''],
+  [s.not_attempted, 'Never started', 'amber'],
+].map(([v,l,cls]) => `<div class="kpi"><div class="val ${cls}">${v}</div><div class="lbl">${l}</div></div>`).join('');
+
+const topicMeansLine = threeTopic
+  ? `${M.topic1_short} ${s.tsd_mean}/${topicMax} · ${M.topic2_short} ${s.cc_mean}/${topicMax} · ${M.topic3_short} ${s.br_mean}/${topicMax}`
+  : `${M.topic1_short} ${s.tsd_mean}/${topicMax} · ${M.topic2_short} ${s.cc_mean}/${topicMax}`;
+
+document.querySelector('#stats-table tbody').innerHTML = [
+  ['Cohort size', s.total],
+  ['Completion rate', s.completion_rate + '%'],
+  ['Mean · Median · Std Dev', `${s.grade_mean} · ${s.grade_median} · ${s.grade_std}`],
+  ['Interquartile range', `${s.q25} – ${s.q75}`],
+  ['Topic means', topicMeansLine],
+  ['Topic correlation', s.corr_tsd_cc],
+  ['Grade–Duration correlation', s.corr_grade_dur],
+  ['Students ≥80% (24/30)', `${s.pass_80} (${(100*s.pass_80/s.finished).toFixed(1)}%)`],
+  ['Students ≥50% (15/30)', `${s.pass_50} (${(100*s.pass_50/s.finished).toFixed(1)}%)`],
+  ['Excellent band (27+)', D.bands.Excellent || 0],
+].map(([k,v]) => `<tr><td style="font-weight:600;width:40%">${k}</td><td>${v}</td></tr>`).join('');
+</script>
+</body>
+</html>

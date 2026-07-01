@@ -1,0 +1,1782 @@
+{
+  "meta": {
+    "title": "KPRCAS 6-Day Series",
+    "college": "KPRCAS",
+    "period": "1\u20136 June 2026",
+    "total_days": 6
+  },
+  "series": {
+    "cohort_size": 126,
+    "students_attempted": 126,
+    "students_all_six": 57,
+    "all_six_pct": 45.2,
+    "all_six_avg": 21.67,
+    "series_mean": 21.65,
+    "series_completion_avg": 77.0,
+    "total_assessments": 582
+  },
+  "days": [
+    {
+      "day": 1,
+      "date": "1 June 2026",
+      "topics": "Time, Speed & Distance (15) \u00b7 Clocks & Calendar (15)",
+      "topic1": "TSD",
+      "topic2": "CC",
+      "topic3": null,
+      "finished": 94,
+      "not_attempted": 32,
+      "completion_rate": 74.6,
+      "mean": 21.77,
+      "median": 23.0,
+      "std": 5.44,
+      "max": 27.0,
+      "pass_50": 83,
+      "pass_80": 43,
+      "link": "/day1/"
+    },
+    {
+      "day": 2,
+      "date": "2 June 2026",
+      "topics": "Time and Work (15) \u00b7 Data Arrangement (15)",
+      "topic1": "TAW",
+      "topic2": "DA",
+      "topic3": null,
+      "finished": 104,
+      "not_attempted": 22,
+      "completion_rate": 82.5,
+      "mean": 18.88,
+      "median": 19.0,
+      "std": 3.65,
+      "max": 26.0,
+      "pass_50": 95,
+      "pass_80": 10,
+      "link": "/day2/"
+    },
+    {
+      "day": 3,
+      "date": "3 June 2026",
+      "topics": "Permutation & Combination (10) \u00b7 Averages (10) \u00b7 Blood Relation (10)",
+      "topic1": "PnC",
+      "topic2": "AVG",
+      "topic3": "BR",
+      "finished": 101,
+      "not_attempted": 25,
+      "completion_rate": 80.2,
+      "mean": 23.7,
+      "median": 25.0,
+      "std": 2.96,
+      "max": 27.0,
+      "pass_50": 99,
+      "pass_80": 68,
+      "link": "/day3/"
+    },
+    {
+      "day": 4,
+      "date": "4 June 2026",
+      "topics": "Probability (10) \u00b7 Order and Ranking (10) \u00b7 Data Sufficiency (10)",
+      "topic1": "PROB",
+      "topic2": "OR",
+      "topic3": "DS",
+      "finished": 102,
+      "not_attempted": 24,
+      "completion_rate": 81.0,
+      "mean": 23.53,
+      "median": 25.0,
+      "std": 4.27,
+      "max": 29.0,
+      "pass_50": 98,
+      "pass_80": 67,
+      "link": "/day4/"
+    },
+    {
+      "day": 5,
+      "date": "5 June 2026",
+      "topics": "Mixtures & Alligations (10) \u00b7 Directions (10) \u00b7 Coding & Decoding (10)",
+      "topic1": "M&A",
+      "topic2": "DIR",
+      "topic3": "CD",
+      "finished": 95,
+      "not_attempted": 31,
+      "completion_rate": 75.4,
+      "mean": 21.25,
+      "median": 22.0,
+      "std": 3.87,
+      "max": 26.0,
+      "pass_50": 91,
+      "pass_80": 24,
+      "link": "/day5/"
+    },
+    {
+      "day": 6,
+      "date": "6 June 2026",
+      "topics": "Data Interpretation (15) \u00b7 Number & Letter Series (15)",
+      "topic1": "DI",
+      "topic2": "NLS",
+      "topic3": null,
+      "finished": 86,
+      "not_attempted": 40,
+      "completion_rate": 68.3,
+      "mean": 20.77,
+      "median": 23.0,
+      "std": 4.93,
+      "max": 26.0,
+      "pass_50": 77,
+      "pass_80": 28,
+      "link": "/day6/"
+    }
+  ],
+  "participation_funnel": [
+    {
+      "days": 6,
+      "count": 57,
+      "pct": 45.2
+    },
+    {
+      "days": 5,
+      "count": 32,
+      "pct": 25.4
+    },
+    {
+      "days": 4,
+      "count": 9,
+      "pct": 7.1
+    },
+    {
+      "days": 3,
+      "count": 7,
+      "pct": 5.6
+    },
+    {
+      "days": 2,
+      "count": 6,
+      "pct": 4.8
+    },
+    {
+      "days": 1,
+      "count": 11,
+      "pct": 8.7
+    },
+    {
+      "days": 0,
+      "count": 4,
+      "pct": 3.2
+    }
+  ],
+  "programs": [
+    {
+      "program": "AA",
+      "students": 44,
+      "all_six": 30,
+      "series_avg": 21.18,
+      "days": [
+        {
+          "day": 1,
+          "finished": 39,
+          "enrolled": 44,
+          "attempt_rate": 88.6,
+          "avg_grade": 20.46
+        },
+        {
+          "day": 2,
+          "finished": 41,
+          "enrolled": 44,
+          "attempt_rate": 93.2,
+          "avg_grade": 19.0
+        },
+        {
+          "day": 3,
+          "finished": 41,
+          "enrolled": 44,
+          "attempt_rate": 93.2,
+          "avg_grade": 23.15
+        },
+        {
+          "day": 4,
+          "finished": 39,
+          "enrolled": 44,
+          "attempt_rate": 88.6,
+          "avg_grade": 23.23
+        },
+        {
+          "day": 5,
+          "finished": 38,
+          "enrolled": 44,
+          "attempt_rate": 86.4,
+          "avg_grade": 21.68
+        },
+        {
+          "day": 6,
+          "finished": 41,
+          "enrolled": 44,
+          "attempt_rate": 93.2,
+          "avg_grade": 19.56
+        }
+      ]
+    },
+    {
+      "program": "AB",
+      "students": 29,
+      "all_six": 14,
+      "series_avg": 21.55,
+      "days": [
+        {
+          "day": 1,
+          "finished": 26,
+          "enrolled": 29,
+          "attempt_rate": 89.7,
+          "avg_grade": 22.27
+        },
+        {
+          "day": 2,
+          "finished": 27,
+          "enrolled": 29,
+          "attempt_rate": 93.1,
+          "avg_grade": 18.59
+        },
+        {
+          "day": 3,
+          "finished": 27,
+          "enrolled": 29,
+          "attempt_rate": 93.1,
+          "avg_grade": 23.67
+        },
+        {
+          "day": 4,
+          "finished": 26,
+          "enrolled": 29,
+          "attempt_rate": 89.7,
+          "avg_grade": 23.85
+        },
+        {
+          "day": 5,
+          "finished": 20,
+          "enrolled": 29,
+          "attempt_rate": 69.0,
+          "avg_grade": 19.9
+        },
+        {
+          "day": 6,
+          "finished": 23,
+          "enrolled": 29,
+          "attempt_rate": 79.3,
+          "avg_grade": 21.3
+        }
+      ]
+    },
+    {
+      "program": "AD",
+      "students": 19,
+      "all_six": 1,
+      "series_avg": 21.84,
+      "days": [
+        {
+          "day": 1,
+          "finished": 4,
+          "enrolled": 19,
+          "attempt_rate": 21.1,
+          "avg_grade": 26.25
+        },
+        {
+          "day": 2,
+          "finished": 7,
+          "enrolled": 19,
+          "attempt_rate": 36.8,
+          "avg_grade": 22.71
+        },
+        {
+          "day": 3,
+          "finished": 7,
+          "enrolled": 19,
+          "attempt_rate": 36.8,
+          "avg_grade": 25.14
+        },
+        {
+          "day": 4,
+          "finished": 11,
+          "enrolled": 19,
+          "attempt_rate": 57.9,
+          "avg_grade": 22.64
+        },
+        {
+          "day": 5,
+          "finished": 11,
+          "enrolled": 19,
+          "attempt_rate": 57.9,
+          "avg_grade": 22.0
+        },
+        {
+          "day": 6,
+          "finished": 4,
+          "enrolled": 19,
+          "attempt_rate": 21.1,
+          "avg_grade": 17.75
+        }
+      ]
+    },
+    {
+      "program": "AJ",
+      "students": 34,
+      "all_six": 12,
+      "series_avg": 21.54,
+      "days": [
+        {
+          "day": 1,
+          "finished": 25,
+          "enrolled": 34,
+          "attempt_rate": 73.5,
+          "avg_grade": 22.56
+        },
+        {
+          "day": 2,
+          "finished": 29,
+          "enrolled": 34,
+          "attempt_rate": 85.3,
+          "avg_grade": 18.07
+        },
+        {
+          "day": 3,
+          "finished": 26,
+          "enrolled": 34,
+          "attempt_rate": 76.5,
+          "avg_grade": 24.23
+        },
+        {
+          "day": 4,
+          "finished": 26,
+          "enrolled": 34,
+          "attempt_rate": 76.5,
+          "avg_grade": 24.04
+        },
+        {
+          "day": 5,
+          "finished": 26,
+          "enrolled": 34,
+          "attempt_rate": 76.5,
+          "avg_grade": 21.35
+        },
+        {
+          "day": 6,
+          "finished": 18,
+          "enrolled": 34,
+          "attempt_rate": 52.9,
+          "avg_grade": 23.5
+        }
+      ]
+    }
+  ],
+  "top_series": [
+    {
+      "reg": "242AA2354",
+      "name": "KARISHMA N",
+      "program": "AA",
+      "grades": {
+        "1": 22.0,
+        "2": 22.0,
+        "3": 26.0,
+        "4": 28.0,
+        "5": 22.0,
+        "6": 25.0
+      },
+      "days_done": 6,
+      "total": 145.0,
+      "avg": 24.17
+    },
+    {
+      "reg": "242AJ0505",
+      "name": "VINITHA M",
+      "program": "AJ",
+      "grades": {
+        "1": 27.0,
+        "2": 19.0,
+        "3": 27.0,
+        "4": 23.0,
+        "5": 23.0,
+        "6": 26.0
+      },
+      "days_done": 6,
+      "total": 145.0,
+      "avg": 24.17
+    },
+    {
+      "reg": "242AA2433",
+      "name": "VEERA KUMAR N",
+      "program": "AA",
+      "grades": {
+        "1": 26.0,
+        "2": 22.0,
+        "3": 25.0,
+        "4": 26.0,
+        "5": 22.0,
+        "6": 23.0
+      },
+      "days_done": 6,
+      "total": 144.0,
+      "avg": 24.0
+    },
+    {
+      "reg": "242AB0233",
+      "name": "RITHIKA M",
+      "program": "AB",
+      "grades": {
+        "1": 25.0,
+        "2": 18.0,
+        "3": 27.0,
+        "4": 26.0,
+        "5": 22.0,
+        "6": 25.0
+      },
+      "days_done": 6,
+      "total": 143.0,
+      "avg": 23.83
+    },
+    {
+      "reg": "242AJ0485",
+      "name": "NITHARSHANA B",
+      "program": "AJ",
+      "grades": {
+        "1": 26.0,
+        "2": 19.0,
+        "3": 26.0,
+        "4": 26.0,
+        "5": 21.0,
+        "6": 25.0
+      },
+      "days_done": 6,
+      "total": 143.0,
+      "avg": 23.83
+    },
+    {
+      "reg": "242AA2356",
+      "name": "KATHIR M S",
+      "program": "AA",
+      "grades": {
+        "1": 26.0,
+        "2": 26.0,
+        "3": 27.0,
+        "4": 27.0,
+        "5": 13.0,
+        "6": 23.0
+      },
+      "days_done": 6,
+      "total": 142.0,
+      "avg": 23.67
+    },
+    {
+      "reg": "242AB0234",
+      "name": "SABARISH V",
+      "program": "AB",
+      "grades": {
+        "1": 26.0,
+        "2": 25.0,
+        "3": 25.0,
+        "4": 26.0,
+        "5": 16.0,
+        "6": 24.0
+      },
+      "days_done": 6,
+      "total": 142.0,
+      "avg": 23.67
+    },
+    {
+      "reg": "242AA2319",
+      "name": "AKSHAYA R",
+      "program": "AA",
+      "grades": {
+        "1": 23.0,
+        "2": 16.0,
+        "3": 25.0,
+        "4": 27.0,
+        "5": 25.0,
+        "6": 25.0
+      },
+      "days_done": 6,
+      "total": 141.0,
+      "avg": 23.5
+    },
+    {
+      "reg": "242AJ0475",
+      "name": "MALARVIZHI K",
+      "program": "AJ",
+      "grades": {
+        "1": 25.0,
+        "2": 20.0,
+        "3": 25.0,
+        "4": 25.0,
+        "5": 22.0,
+        "6": 24.0
+      },
+      "days_done": 6,
+      "total": 141.0,
+      "avg": 23.5
+    },
+    {
+      "reg": "242AA2441",
+      "name": "VISALI K",
+      "program": "AA",
+      "grades": {
+        "1": 26.0,
+        "2": 17.0,
+        "3": 26.0,
+        "4": 26.0,
+        "5": 20.0,
+        "6": 26.0
+      },
+      "days_done": 6,
+      "total": 141.0,
+      "avg": 23.5
+    },
+    {
+      "reg": "242AD0038",
+      "name": "GOWSIK A K",
+      "program": "AD",
+      "grades": {
+        "1": 26.0,
+        "2": 22.0,
+        "3": 21.0,
+        "4": 23.0,
+        "5": 23.0,
+        "6": 25.0
+      },
+      "days_done": 6,
+      "total": 140.0,
+      "avg": 23.33
+    },
+    {
+      "reg": "242AJ0498",
+      "name": "SOWNDARYA J R",
+      "program": "AJ",
+      "grades": {
+        "1": 25.0,
+        "2": 18.0,
+        "3": 25.0,
+        "4": 26.0,
+        "5": 23.0,
+        "6": 23.0
+      },
+      "days_done": 6,
+      "total": 140.0,
+      "avg": 23.33
+    },
+    {
+      "reg": "242AB0186",
+      "name": "ANUKIRUTHIKA J",
+      "program": "AB",
+      "grades": {
+        "1": 25.0,
+        "2": 21.0,
+        "3": 23.0,
+        "4": 28.0,
+        "5": 22.0,
+        "6": 21.0
+      },
+      "days_done": 6,
+      "total": 140.0,
+      "avg": 23.33
+    },
+    {
+      "reg": "242AJ0502",
+      "name": "UDAYAKEERTHI K",
+      "program": "AJ",
+      "grades": {
+        "1": 24.0,
+        "2": 17.0,
+        "3": 24.0,
+        "4": 27.0,
+        "5": 24.0,
+        "6": 24.0
+      },
+      "days_done": 6,
+      "total": 140.0,
+      "avg": 23.33
+    },
+    {
+      "reg": "242AB0206",
+      "name": "KALAIVANI K",
+      "program": "AB",
+      "grades": {
+        "1": 26.0,
+        "2": 18.0,
+        "3": 25.0,
+        "4": 26.0,
+        "5": 23.0,
+        "6": 21.0
+      },
+      "days_done": 6,
+      "total": 139.0,
+      "avg": 23.17
+    },
+    {
+      "reg": "242AJ0501",
+      "name": "THARNIKA SRI V",
+      "program": "AJ",
+      "grades": {
+        "1": 24.0,
+        "2": 16.0,
+        "3": 25.0,
+        "4": 27.0,
+        "5": 22.0,
+        "6": 25.0
+      },
+      "days_done": 6,
+      "total": 139.0,
+      "avg": 23.17
+    },
+    {
+      "reg": "242AA2345",
+      "name": "HARISHMITHA K",
+      "program": "AA",
+      "grades": {
+        "1": 24.0,
+        "2": 23.0,
+        "3": 24.0,
+        "4": 25.0,
+        "5": 20.0,
+        "6": 23.0
+      },
+      "days_done": 6,
+      "total": 139.0,
+      "avg": 23.17
+    },
+    {
+      "reg": "242AB0200",
+      "name": "ESHWARAN G R",
+      "program": "AB",
+      "grades": {
+        "1": 22.0,
+        "2": 20.0,
+        "3": 24.0,
+        "4": 27.0,
+        "5": 22.0,
+        "6": 24.0
+      },
+      "days_done": 6,
+      "total": 139.0,
+      "avg": 23.17
+    },
+    {
+      "reg": "242AA2413",
+      "name": "SARANYAN K",
+      "program": "AA",
+      "grades": {
+        "1": 25.0,
+        "2": 17.0,
+        "3": 23.0,
+        "4": 27.0,
+        "5": 25.0,
+        "6": 21.0
+      },
+      "days_done": 6,
+      "total": 138.0,
+      "avg": 23.0
+    },
+    {
+      "reg": "242AB0214",
+      "name": "KOWSALYA T",
+      "program": "AB",
+      "grades": {
+        "1": 23.0,
+        "2": 19.0,
+        "3": 24.0,
+        "4": 24.0,
+        "5": 23.0,
+        "6": 25.0
+      },
+      "days_done": 6,
+      "total": 138.0,
+      "avg": 23.0
+    }
+  ],
+  "all_six_top": [
+    {
+      "reg": "242AA2354",
+      "name": "KARISHMA N",
+      "program": "AA",
+      "grades": {
+        "1": 22.0,
+        "2": 22.0,
+        "3": 26.0,
+        "4": 28.0,
+        "5": 22.0,
+        "6": 25.0
+      },
+      "days_done": 6,
+      "total": 145.0,
+      "avg": 24.17
+    },
+    {
+      "reg": "242AJ0505",
+      "name": "VINITHA M",
+      "program": "AJ",
+      "grades": {
+        "1": 27.0,
+        "2": 19.0,
+        "3": 27.0,
+        "4": 23.0,
+        "5": 23.0,
+        "6": 26.0
+      },
+      "days_done": 6,
+      "total": 145.0,
+      "avg": 24.17
+    },
+    {
+      "reg": "242AA2433",
+      "name": "VEERA KUMAR N",
+      "program": "AA",
+      "grades": {
+        "1": 26.0,
+        "2": 22.0,
+        "3": 25.0,
+        "4": 26.0,
+        "5": 22.0,
+        "6": 23.0
+      },
+      "days_done": 6,
+      "total": 144.0,
+      "avg": 24.0
+    },
+    {
+      "reg": "242AB0233",
+      "name": "RITHIKA M",
+      "program": "AB",
+      "grades": {
+        "1": 25.0,
+        "2": 18.0,
+        "3": 27.0,
+        "4": 26.0,
+        "5": 22.0,
+        "6": 25.0
+      },
+      "days_done": 6,
+      "total": 143.0,
+      "avg": 23.83
+    },
+    {
+      "reg": "242AJ0485",
+      "name": "NITHARSHANA B",
+      "program": "AJ",
+      "grades": {
+        "1": 26.0,
+        "2": 19.0,
+        "3": 26.0,
+        "4": 26.0,
+        "5": 21.0,
+        "6": 25.0
+      },
+      "days_done": 6,
+      "total": 143.0,
+      "avg": 23.83
+    },
+    {
+      "reg": "242AA2356",
+      "name": "KATHIR M S",
+      "program": "AA",
+      "grades": {
+        "1": 26.0,
+        "2": 26.0,
+        "3": 27.0,
+        "4": 27.0,
+        "5": 13.0,
+        "6": 23.0
+      },
+      "days_done": 6,
+      "total": 142.0,
+      "avg": 23.67
+    },
+    {
+      "reg": "242AB0234",
+      "name": "SABARISH V",
+      "program": "AB",
+      "grades": {
+        "1": 26.0,
+        "2": 25.0,
+        "3": 25.0,
+        "4": 26.0,
+        "5": 16.0,
+        "6": 24.0
+      },
+      "days_done": 6,
+      "total": 142.0,
+      "avg": 23.67
+    },
+    {
+      "reg": "242AA2319",
+      "name": "AKSHAYA R",
+      "program": "AA",
+      "grades": {
+        "1": 23.0,
+        "2": 16.0,
+        "3": 25.0,
+        "4": 27.0,
+        "5": 25.0,
+        "6": 25.0
+      },
+      "days_done": 6,
+      "total": 141.0,
+      "avg": 23.5
+    },
+    {
+      "reg": "242AJ0475",
+      "name": "MALARVIZHI K",
+      "program": "AJ",
+      "grades": {
+        "1": 25.0,
+        "2": 20.0,
+        "3": 25.0,
+        "4": 25.0,
+        "5": 22.0,
+        "6": 24.0
+      },
+      "days_done": 6,
+      "total": 141.0,
+      "avg": 23.5
+    },
+    {
+      "reg": "242AA2441",
+      "name": "VISALI K",
+      "program": "AA",
+      "grades": {
+        "1": 26.0,
+        "2": 17.0,
+        "3": 26.0,
+        "4": 26.0,
+        "5": 20.0,
+        "6": 26.0
+      },
+      "days_done": 6,
+      "total": 141.0,
+      "avg": 23.5
+    },
+    {
+      "reg": "242AD0038",
+      "name": "GOWSIK A K",
+      "program": "AD",
+      "grades": {
+        "1": 26.0,
+        "2": 22.0,
+        "3": 21.0,
+        "4": 23.0,
+        "5": 23.0,
+        "6": 25.0
+      },
+      "days_done": 6,
+      "total": 140.0,
+      "avg": 23.33
+    },
+    {
+      "reg": "242AJ0498",
+      "name": "SOWNDARYA J R",
+      "program": "AJ",
+      "grades": {
+        "1": 25.0,
+        "2": 18.0,
+        "3": 25.0,
+        "4": 26.0,
+        "5": 23.0,
+        "6": 23.0
+      },
+      "days_done": 6,
+      "total": 140.0,
+      "avg": 23.33
+    },
+    {
+      "reg": "242AB0186",
+      "name": "ANUKIRUTHIKA J",
+      "program": "AB",
+      "grades": {
+        "1": 25.0,
+        "2": 21.0,
+        "3": 23.0,
+        "4": 28.0,
+        "5": 22.0,
+        "6": 21.0
+      },
+      "days_done": 6,
+      "total": 140.0,
+      "avg": 23.33
+    },
+    {
+      "reg": "242AJ0502",
+      "name": "UDAYAKEERTHI K",
+      "program": "AJ",
+      "grades": {
+        "1": 24.0,
+        "2": 17.0,
+        "3": 24.0,
+        "4": 27.0,
+        "5": 24.0,
+        "6": 24.0
+      },
+      "days_done": 6,
+      "total": 140.0,
+      "avg": 23.33
+    },
+    {
+      "reg": "242AB0206",
+      "name": "KALAIVANI K",
+      "program": "AB",
+      "grades": {
+        "1": 26.0,
+        "2": 18.0,
+        "3": 25.0,
+        "4": 26.0,
+        "5": 23.0,
+        "6": 21.0
+      },
+      "days_done": 6,
+      "total": 139.0,
+      "avg": 23.17
+    }
+  ],
+  "declining": [
+    {
+      "reg": "242AB0199",
+      "name": "EBINEZER C",
+      "program": "AB",
+      "grades": {
+        "3": 23.0,
+        "4": 26.0,
+        "5": 0.0,
+        "6": 12.0
+      },
+      "days_done": 4,
+      "total": 61.0,
+      "avg": 15.25,
+      "drop": 18.5
+    },
+    {
+      "reg": "242AD0045",
+      "name": "KEERTHIKA N",
+      "program": "AD",
+      "grades": {
+        "2": 24.0,
+        "4": 25.0,
+        "6": 6.0
+      },
+      "days_done": 3,
+      "total": 55.0,
+      "avg": 18.33,
+      "drop": 8.5
+    },
+    {
+      "reg": "242AJ0469",
+      "name": "KISHORE KUMAR R",
+      "program": "AJ",
+      "grades": {
+        "1": 26.0,
+        "2": 22.0,
+        "3": 26.0,
+        "4": 25.0,
+        "5": 5.0,
+        "6": 23.0
+      },
+      "days_done": 6,
+      "total": 127.0,
+      "avg": 21.17,
+      "drop": 7.0
+    },
+    {
+      "reg": "242AD0027",
+      "name": "ANAKHA SANTHOSH S",
+      "program": "AD",
+      "grades": {
+        "2": 25.0,
+        "3": 25.0,
+        "4": 14.0,
+        "6": 23.0
+      },
+      "days_done": 4,
+      "total": 87.0,
+      "avg": 21.75,
+      "drop": 6.5
+    },
+    {
+      "reg": "242AA2356",
+      "name": "KATHIR M S",
+      "program": "AA",
+      "grades": {
+        "1": 26.0,
+        "2": 26.0,
+        "3": 27.0,
+        "4": 27.0,
+        "5": 13.0,
+        "6": 23.0
+      },
+      "days_done": 6,
+      "total": 142.0,
+      "avg": 23.67,
+      "drop": 5.3
+    },
+    {
+      "reg": "242AA2416",
+      "name": "SIVADHARSHINI S",
+      "program": "AA",
+      "grades": {
+        "1": 23.0,
+        "2": 23.0,
+        "3": 25.0,
+        "4": 24.0,
+        "5": 15.0,
+        "6": 19.0
+      },
+      "days_done": 6,
+      "total": 129.0,
+      "avg": 21.5,
+      "drop": 4.3
+    },
+    {
+      "reg": "242AB0192",
+      "name": "DEVATHA J C",
+      "program": "AB",
+      "grades": {
+        "1": 24.0,
+        "2": 15.0,
+        "5": 25.0
+      },
+      "days_done": 3,
+      "total": 64.0,
+      "avg": 21.33,
+      "drop": 4.0
+    },
+    {
+      "reg": "242AB0244",
+      "name": "VAISHNAVI C",
+      "program": "AB",
+      "grades": {
+        "1": 27.0,
+        "2": 19.0,
+        "3": 26.0,
+        "4": 23.0,
+        "5": 20.0,
+        "6": 17.0
+      },
+      "days_done": 6,
+      "total": 132.0,
+      "avg": 22.0,
+      "drop": 4.0
+    },
+    {
+      "reg": "242AB0234",
+      "name": "SABARISH V",
+      "program": "AB",
+      "grades": {
+        "1": 26.0,
+        "2": 25.0,
+        "3": 25.0,
+        "4": 26.0,
+        "5": 16.0,
+        "6": 24.0
+      },
+      "days_done": 6,
+      "total": 142.0,
+      "avg": 23.67,
+      "drop": 3.3
+    }
+  ],
+  "improving": [
+    {
+      "reg": "242AJ0494",
+      "name": "SHUBHAKARINI R",
+      "program": "AJ",
+      "grades": {
+        "1": 3.0,
+        "2": 11.0,
+        "3": 19.0,
+        "4": 2.0,
+        "5": 25.0
+      },
+      "days_done": 5,
+      "total": 60.0,
+      "avg": 12.0,
+      "gain": 8.3
+    },
+    {
+      "reg": "242AB0224",
+      "name": "NAVEEN KUMAR M",
+      "program": "AB",
+      "grades": {
+        "1": 14.0,
+        "2": 18.0,
+        "3": 23.0,
+        "4": 22.0,
+        "6": 25.0
+      },
+      "days_done": 5,
+      "total": 102.0,
+      "avg": 20.4,
+      "gain": 7.3
+    },
+    {
+      "reg": "242AJ0503",
+      "name": "VIDHYA J",
+      "program": "AJ",
+      "grades": {
+        "1": 13.0,
+        "2": 24.0,
+        "3": 26.0,
+        "4": 26.0,
+        "5": 24.0
+      },
+      "days_done": 5,
+      "total": 113.0,
+      "avg": 22.6,
+      "gain": 6.8
+    },
+    {
+      "reg": "242AJ0484",
+      "name": "NIKHIL K",
+      "program": "AJ",
+      "grades": {
+        "1": 24.0,
+        "2": 17.0,
+        "3": 26.0,
+        "4": 27.0
+      },
+      "days_done": 4,
+      "total": 94.0,
+      "avg": 23.5,
+      "gain": 6.0
+    },
+    {
+      "reg": "242AA2387",
+      "name": "OM PRANAVI S",
+      "program": "AA",
+      "grades": {
+        "1": 11.0,
+        "2": 23.0,
+        "3": 26.0,
+        "4": 19.0,
+        "6": 23.0
+      },
+      "days_done": 5,
+      "total": 102.0,
+      "avg": 20.4,
+      "gain": 5.7
+    },
+    {
+      "reg": "242AB0221",
+      "name": "MOHANA RAMAN A",
+      "program": "AB",
+      "grades": {
+        "1": 8.0,
+        "2": 14.0,
+        "3": 24.0,
+        "4": 9.0
+      },
+      "days_done": 4,
+      "total": 55.0,
+      "avg": 13.75,
+      "gain": 5.5
+    },
+    {
+      "reg": "242AJ0471",
+      "name": "LAKSHANA K",
+      "program": "AJ",
+      "grades": {
+        "2": 18.0,
+        "3": 23.0,
+        "5": 23.0
+      },
+      "days_done": 3,
+      "total": 64.0,
+      "avg": 21.33,
+      "missing_days": [
+        1,
+        4,
+        6
+      ],
+      "gain": 5.0
+    },
+    {
+      "reg": "242AA2396",
+      "name": "PRIYADHARSHINI M",
+      "program": "AA",
+      "grades": {
+        "1": 14.0,
+        "2": 16.0,
+        "3": 20.0,
+        "4": 20.0,
+        "5": 25.0,
+        "6": 19.0
+      },
+      "days_done": 6,
+      "total": 114.0,
+      "avg": 19.0,
+      "gain": 4.7
+    },
+    {
+      "reg": "242AB0204",
+      "name": "HARIPRASANTH S",
+      "program": "AB",
+      "grades": {
+        "1": 22.0,
+        "2": 20.0,
+        "3": 25.0,
+        "4": 26.0
+      },
+      "days_done": 4,
+      "total": 93.0,
+      "avg": 23.25,
+      "gain": 4.5
+    },
+    {
+      "reg": "242AB0212",
+      "name": "KIRUTHICKRAJ S",
+      "program": "AB",
+      "grades": {
+        "1": 21.0,
+        "2": 20.0,
+        "3": 18.0,
+        "4": 25.0,
+        "5": 23.0,
+        "6": 24.0
+      },
+      "days_done": 6,
+      "total": 131.0,
+      "avg": 21.83,
+      "gain": 4.3
+    },
+    {
+      "reg": "242AA2362",
+      "name": "KEERTHIVASAN T",
+      "program": "AA",
+      "grades": {
+        "1": 19.0,
+        "2": 21.0,
+        "3": 25.0,
+        "4": 27.0,
+        "6": 21.0
+      },
+      "days_done": 5,
+      "total": 113.0,
+      "avg": 22.6,
+      "gain": 4.3
+    },
+    {
+      "reg": "242AA2319",
+      "name": "AKSHAYA R",
+      "program": "AA",
+      "grades": {
+        "1": 23.0,
+        "2": 16.0,
+        "3": 25.0,
+        "4": 27.0,
+        "5": 25.0,
+        "6": 25.0
+      },
+      "days_done": 6,
+      "total": 141.0,
+      "avg": 23.5,
+      "gain": 4.3
+    },
+    {
+      "reg": "242AA2438",
+      "name": "VIJAYA DHARSINI M",
+      "program": "AA",
+      "grades": {
+        "1": 21.0,
+        "2": 17.0,
+        "3": 16.0,
+        "4": 22.0,
+        "5": 23.0,
+        "6": 22.0
+      },
+      "days_done": 6,
+      "total": 121.0,
+      "avg": 20.17,
+      "gain": 4.3
+    },
+    {
+      "reg": "242AA2358",
+      "name": "KAVIN T",
+      "program": "AA",
+      "grades": {
+        "1": 6.0,
+        "2": 21.0,
+        "3": 25.0,
+        "5": 26.0,
+        "6": 2.0
+      },
+      "days_done": 5,
+      "total": 80.0,
+      "avg": 16.0,
+      "gain": 4.2
+    },
+    {
+      "reg": "242AA2331",
+      "name": "DEVAKI L",
+      "program": "AA",
+      "grades": {
+        "1": 19.0,
+        "2": 15.0,
+        "3": 20.0,
+        "4": 19.0,
+        "5": 25.0,
+        "6": 22.0
+      },
+      "days_done": 6,
+      "total": 120.0,
+      "avg": 20.0,
+      "gain": 4.0
+    }
+  ],
+  "missing": [
+    {
+      "reg": "242AD0086",
+      "name": "VIGNESHWARAN M",
+      "program": "AD",
+      "grades": {},
+      "days_done": 0,
+      "total": 0,
+      "avg": 0,
+      "missing_days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "reg": "242AA2338",
+      "name": "DHIVAGAR S S",
+      "program": "AA",
+      "grades": {},
+      "days_done": 0,
+      "total": 0,
+      "avg": 0,
+      "missing_days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "reg": "242AD0035",
+      "name": "DHIVAKAR K",
+      "program": "AD",
+      "grades": {},
+      "days_done": 0,
+      "total": 0,
+      "avg": 0,
+      "missing_days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "reg": "242AD0073",
+      "name": "SEENIVASAN V",
+      "program": "AD",
+      "grades": {},
+      "days_done": 0,
+      "total": 0,
+      "avg": 0,
+      "missing_days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "reg": "242AB0209",
+      "name": "KAVINKUMAR G",
+      "program": "AB",
+      "grades": {
+        "5": 22.0
+      },
+      "days_done": 1,
+      "total": 22.0,
+      "avg": 22.0,
+      "missing_days": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "reg": "242AD0069",
+      "name": "SANTHOSH T",
+      "program": "AD",
+      "grades": {
+        "5": 21.0
+      },
+      "days_done": 1,
+      "total": 21.0,
+      "avg": 21.0,
+      "missing_days": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "reg": "242AD0077",
+      "name": "SRI BARATH S",
+      "program": "AD",
+      "grades": {
+        "5": 19.0
+      },
+      "days_done": 1,
+      "total": 19.0,
+      "avg": 19.0,
+      "missing_days": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "reg": "242AJ0459",
+      "name": "HARI C",
+      "program": "AJ",
+      "grades": {
+        "5": 23.0
+      },
+      "days_done": 1,
+      "total": 23.0,
+      "avg": 23.0,
+      "missing_days": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "reg": "242AD0089",
+      "name": "VISHNU M",
+      "program": "AD",
+      "grades": {
+        "5": 15.0
+      },
+      "days_done": 1,
+      "total": 15.0,
+      "avg": 15.0,
+      "missing_days": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "reg": "242AD0087",
+      "name": "VIMANA K",
+      "program": "AD",
+      "grades": {
+        "5": 19.0
+      },
+      "days_done": 1,
+      "total": 19.0,
+      "avg": 19.0,
+      "missing_days": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "reg": "242AJ0473",
+      "name": "MADHU SRI S",
+      "program": "AJ",
+      "grades": {
+        "5": 24.0
+      },
+      "days_done": 1,
+      "total": 24.0,
+      "avg": 24.0,
+      "missing_days": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "reg": "242AJ0447",
+      "name": "BOOPATHI P",
+      "program": "AJ",
+      "grades": {
+        "2": 0.0
+      },
+      "days_done": 1,
+      "total": 0.0,
+      "avg": 0.0,
+      "missing_days": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "reg": "242AD0081",
+      "name": "SURJITH V",
+      "program": "AD",
+      "grades": {
+        "5": 25.0
+      },
+      "days_done": 1,
+      "total": 25.0,
+      "avg": 25.0,
+      "missing_days": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "reg": "242AJ0492",
+      "name": "SANTHIYA S",
+      "program": "AJ",
+      "grades": {
+        "5": 20.0
+      },
+      "days_done": 1,
+      "total": 20.0,
+      "avg": 20.0,
+      "missing_days": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "reg": "242AJ0472",
+      "name": "LINGESH S",
+      "program": "AJ",
+      "grades": {
+        "5": 21.0
+      },
+      "days_done": 1,
+      "total": 21.0,
+      "avg": 21.0,
+      "missing_days": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "reg": "242AD0051",
+      "name": "MOHAMED AJMAL M",
+      "program": "AD",
+      "grades": {
+        "4": 29.0,
+        "5": 25.0
+      },
+      "days_done": 2,
+      "total": 54.0,
+      "avg": 27.0,
+      "missing_days": [
+        1,
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "reg": "242AJ0486",
+      "name": "NITHISH T",
+      "program": "AJ",
+      "grades": {
+        "4": 25.0,
+        "5": 21.0
+      },
+      "days_done": 2,
+      "total": 46.0,
+      "avg": 23.0,
+      "missing_days": [
+        1,
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "reg": "242AJ0458",
+      "name": "GOKUL KARTHIKEYAN S",
+      "program": "AJ",
+      "grades": {
+        "2": 16.0,
+        "5": 23.0
+      },
+      "days_done": 2,
+      "total": 39.0,
+      "avg": 19.5,
+      "missing_days": [
+        1,
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "reg": "242AA2373",
+      "name": "MANOJ K S",
+      "program": "AA",
+      "grades": {
+        "1": 27.0,
+        "3": 26.0
+      },
+      "days_done": 2,
+      "total": 53.0,
+      "avg": 26.5,
+      "missing_days": [
+        2,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "reg": "242AD0036",
+      "name": "ELAMARAN S S",
+      "program": "AD",
+      "grades": {
+        "4": 10.0,
+        "5": 24.0
+      },
+      "days_done": 2,
+      "total": 34.0,
+      "avg": 17.0,
+      "missing_days": [
+        1,
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "reg": "242AD0078",
+      "name": "SRINIDHI S",
+      "program": "AD",
+      "grades": {
+        "2": 17.0,
+        "4": 19.0
+      },
+      "days_done": 2,
+      "total": 36.0,
+      "avg": 18.0,
+      "missing_days": [
+        1,
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "reg": "242AD0037",
+      "name": "GOPALAKRISHNAN P",
+      "program": "AD",
+      "grades": {
+        "3": 25.0,
+        "4": 26.0,
+        "5": 25.0
+      },
+      "days_done": 3,
+      "total": 76.0,
+      "avg": 25.33,
+      "missing_days": [
+        1,
+        2,
+        6
+      ]
+    },
+    {
+      "reg": "242AJ0471",
+      "name": "LAKSHANA K",
+      "program": "AJ",
+      "grades": {
+        "2": 18.0,
+        "3": 23.0,
+        "5": 23.0
+      },
+      "days_done": 3,
+      "total": 64.0,
+      "avg": 21.33,
+      "missing_days": [
+        1,
+        4,
+        6
+      ]
+    },
+    {
+      "reg": "242AA2374",
+      "name": "MANOJ R",
+      "program": "AA",
+      "grades": {
+        "2": 21.0,
+        "5": 20.0,
+        "6": 16.0
+      },
+      "days_done": 3,
+      "total": 57.0,
+      "avg": 19.0,
+      "missing_days": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "reg": "242AD0045",
+      "name": "KEERTHIKA N",
+      "program": "AD",
+      "grades": {
+        "2": 24.0,
+        "4": 25.0,
+        "6": 6.0
+      },
+      "days_done": 3,
+      "total": 55.0,
+      "avg": 18.33,
+      "missing_days": [
+        1,
+        3,
+        5
+      ]
+    }
+  ],
+  "insights": {
+    "best_day": 3,
+    "best_day_mean": 23.7,
+    "worst_day": 2,
+    "worst_day_mean": 18.88,
+    "best_completion_day": 2,
+    "best_completion_rate": 82.5,
+    "worst_completion_day": 6,
+    "worst_completion_rate": 68.3,
+    "participation_drop": 8
+  }
+}

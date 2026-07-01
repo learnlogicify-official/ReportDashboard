@@ -1,0 +1,2297 @@
+{
+  "meta": {
+    "college": "Sri Shanmugha College of Engineering and Technology (SSCET)",
+    "batch": "2027 Batch A",
+    "title": "Assessment 1",
+    "subtitle": "Assessment \u00b7 19 May 2026",
+    "date": "19 May 2026",
+    "assessment_num": 1,
+    "assessment_key": "assessment01",
+    "grade_max": 100,
+    "topics": [
+      {
+        "col": "DBMS - MCQ /25.00",
+        "name": "DBMS - MCQ",
+        "domain": "DBMS",
+        "short": "DBMS",
+        "max": 25.0,
+        "key": "dbms_mcq"
+      },
+      {
+        "col": "Programming Challenges /75.00",
+        "name": "Programming Challenges",
+        "domain": "Coding",
+        "short": "COD",
+        "max": 75.0,
+        "key": "programming_challenges"
+      }
+    ],
+    "topics_line": "DBMS - MCQ (25) \u00b7 Programming Challenges (75)",
+    "source_file": "SSCET - 2027 - Batch A-19-05-2026 - Assessment-marks-per-section.csv"
+  },
+  "summary": {
+    "total": 60,
+    "finished": 59,
+    "not_attempted": 1,
+    "completion_rate": 98.3,
+    "grade_mean": 41.09,
+    "grade_median": 35.5,
+    "grade_max": 89.0,
+    "grade_min": 3.0,
+    "pass_60": 12,
+    "pass_80": 10
+  },
+  "topic_stats": [
+    {
+      "col": "DBMS - MCQ /25.00",
+      "name": "DBMS - MCQ",
+      "domain": "DBMS",
+      "short": "DBMS",
+      "max": 25.0,
+      "key": "dbms_mcq",
+      "mean": 7.53,
+      "mean_pct": 30.1,
+      "median": 7.5,
+      "max_score": 14.0,
+      "zero_count": 1
+    },
+    {
+      "col": "Programming Challenges /75.00",
+      "name": "Programming Challenges",
+      "domain": "Coding",
+      "short": "COD",
+      "max": 75.0,
+      "key": "programming_challenges",
+      "mean": 33.56,
+      "mean_pct": 44.7,
+      "median": 25.0,
+      "max_score": 75.0,
+      "zero_count": 14
+    }
+  ],
+  "topic_domains": [
+    {
+      "domain": "DBMS",
+      "sections": [
+        {
+          "col": "DBMS - MCQ /25.00",
+          "name": "DBMS - MCQ",
+          "domain": "DBMS",
+          "short": "DBMS",
+          "max": 25.0,
+          "key": "dbms_mcq",
+          "mean": 7.53,
+          "mean_pct": 30.1,
+          "median": 7.5,
+          "max_score": 14.0,
+          "zero_count": 1
+        }
+      ]
+    },
+    {
+      "domain": "Coding",
+      "sections": [
+        {
+          "col": "Programming Challenges /75.00",
+          "name": "Programming Challenges",
+          "domain": "Coding",
+          "short": "COD",
+          "max": 75.0,
+          "key": "programming_challenges",
+          "mean": 33.56,
+          "mean_pct": 44.7,
+          "median": 25.0,
+          "max_score": 75.0,
+          "zero_count": 14
+        }
+      ]
+    }
+  ],
+  "student_feedback": [
+    {
+      "id": "E23IT059",
+      "name": "Deepa J",
+      "email": "e23it059@shanmugha.edu.in",
+      "grade": 89.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 14.0,
+          "max": 25.0,
+          "pct": 56.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (56.0% of 25.0). Well above class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 75.0,
+          "max": 75.0,
+          "pct": 100.0,
+          "band": "Excellent",
+          "feedback": "Excellent (100.0% of 75.0). Well above class average. Maintain consistency and mentor peers."
+        }
+      ],
+      "overall_feedback": "Overall 89.0/100. Strongest domain: Coding (100.0%). Focus area: DBMS (56.0%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "E23IT052",
+      "name": "Venkatesan K",
+      "email": "e23it052@shanmugha.edu.in",
+      "grade": 88.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 13.0,
+          "max": 25.0,
+          "pct": 52.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (52.0% of 25.0). Well above class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 75.0,
+          "max": 75.0,
+          "pct": 100.0,
+          "band": "Excellent",
+          "feedback": "Excellent (100.0% of 75.0). Well above class average. Maintain consistency and mentor peers."
+        }
+      ],
+      "overall_feedback": "Overall 88.0/100. Strongest domain: Coding (100.0%). Focus area: DBMS (52.0%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "Abhiman Kumar Jha",
+      "name": "Abhiman Kumar Jha G",
+      "email": "abhimankumarg@gmail.com",
+      "grade": 87.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 12.5,
+          "max": 25.0,
+          "pct": 50.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (50.0% of 25.0). Well above class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 75.0,
+          "max": 75.0,
+          "pct": 100.0,
+          "band": "Excellent",
+          "feedback": "Excellent (100.0% of 75.0). Well above class average. Maintain consistency and mentor peers."
+        }
+      ],
+      "overall_feedback": "Overall 87.5/100. Strongest domain: Coding (100.0%). Focus area: DBMS (50.0%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "E23AI045",
+      "name": "Vishal Murugavel",
+      "email": "e23ai045@shanmugha.edu.in",
+      "grade": 84.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 11.5,
+          "max": 25.0,
+          "pct": 46.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (46.0% of 25.0). Well above class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 72.5,
+          "max": 75.0,
+          "pct": 96.7,
+          "band": "Excellent",
+          "feedback": "Excellent (96.7% of 75.0). Well above class average. Maintain consistency and mentor peers."
+        }
+      ],
+      "overall_feedback": "Overall 84.0/100. Strongest domain: Coding (96.7%). Focus area: DBMS (46.0%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "E23IT020",
+      "name": "Ariprakash N",
+      "email": "e23it020@shanmugha.edu.in",
+      "grade": 84.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 9.0,
+          "max": 25.0,
+          "pct": 36.0,
+          "band": "Critical",
+          "feedback": "Critical (36.0% of 25.0). At or above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 75.0,
+          "max": 75.0,
+          "pct": 100.0,
+          "band": "Excellent",
+          "feedback": "Excellent (100.0% of 75.0). Well above class average. Maintain consistency and mentor peers."
+        }
+      ],
+      "overall_feedback": "Overall 84.0/100. Strongest domain: Coding (100.0%). Focus area: DBMS (36.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS026",
+      "name": "Vinothika M",
+      "email": "e23cs026@shanmugha.edu.in",
+      "grade": 84.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 9.0,
+          "max": 25.0,
+          "pct": 36.0,
+          "band": "Critical",
+          "feedback": "Critical (36.0% of 25.0). At or above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 75.0,
+          "max": 75.0,
+          "pct": 100.0,
+          "band": "Excellent",
+          "feedback": "Excellent (100.0% of 75.0). Well above class average. Maintain consistency and mentor peers."
+        }
+      ],
+      "overall_feedback": "Overall 84.0/100. Strongest domain: Coding (100.0%). Focus area: DBMS (36.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT038",
+      "name": "Pragadeeshwaran S",
+      "email": "e23it038@shanmugha.edu.in",
+      "grade": 83.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 8.5,
+          "max": 25.0,
+          "pct": 34.0,
+          "band": "Critical",
+          "feedback": "Critical (34.0% of 25.0). At or above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 75.0,
+          "max": 75.0,
+          "pct": 100.0,
+          "band": "Excellent",
+          "feedback": "Excellent (100.0% of 75.0). Well above class average. Maintain consistency and mentor peers."
+        }
+      ],
+      "overall_feedback": "Overall 83.5/100. Strongest domain: Coding (100.0%). Focus area: DBMS (34.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS035",
+      "name": "Meghasri S",
+      "email": "e23cs035@shanmugha.edu.in",
+      "grade": 82.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 10.0,
+          "max": 25.0,
+          "pct": 40.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (40.0% of 25.0). At or above class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 72.5,
+          "max": 75.0,
+          "pct": 96.7,
+          "band": "Excellent",
+          "feedback": "Excellent (96.7% of 75.0). Well above class average. Maintain consistency and mentor peers."
+        }
+      ],
+      "overall_feedback": "Overall 82.5/100. Strongest domain: Coding (96.7%). Focus area: DBMS (40.0%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "E23CS041",
+      "name": "Rathnasri M",
+      "email": "e23cs041@shanmugha.edu.in",
+      "grade": 81.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 6.0,
+          "max": 25.0,
+          "pct": 24.0,
+          "band": "Critical",
+          "feedback": "Critical (24.0% of 25.0). Slightly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 75.0,
+          "max": 75.0,
+          "pct": 100.0,
+          "band": "Excellent",
+          "feedback": "Excellent (100.0% of 75.0). Well above class average. Maintain consistency and mentor peers."
+        }
+      ],
+      "overall_feedback": "Overall 81.0/100. Strongest domain: Coding (100.0%). Focus area: DBMS (24.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI073",
+      "name": "Pachiyammal D",
+      "email": "e23ai073@shanmugha.edu.in",
+      "grade": 81.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 11.0,
+          "max": 25.0,
+          "pct": 44.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (44.0% of 25.0). Well above class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 70.0,
+          "max": 75.0,
+          "pct": 93.3,
+          "band": "Excellent",
+          "feedback": "Excellent (93.3% of 75.0). Well above class average. Maintain consistency and mentor peers."
+        }
+      ],
+      "overall_feedback": "Overall 81.0/100. Strongest domain: Coding (93.3%). Focus area: DBMS (44.0%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "E23IT048",
+      "name": "Boomika Nallasivam",
+      "email": "e23it048@shanmugha.edu.in",
+      "grade": 79.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 6.5,
+          "max": 25.0,
+          "pct": 26.0,
+          "band": "Critical",
+          "feedback": "Critical (26.0% of 25.0). Slightly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 72.5,
+          "max": 75.0,
+          "pct": 96.7,
+          "band": "Excellent",
+          "feedback": "Excellent (96.7% of 75.0). Well above class average. Maintain consistency and mentor peers."
+        }
+      ],
+      "overall_feedback": "Overall 79.0/100. Strongest domain: Coding (96.7%). Focus area: DBMS (26.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI036",
+      "name": "fathima jinan",
+      "email": "e23ai036@shanmugha.edu.in",
+      "grade": 60.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 10.5,
+          "max": 25.0,
+          "pct": 42.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (42.0% of 25.0). Well above class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 50.0,
+          "max": 75.0,
+          "pct": 66.7,
+          "band": "Average",
+          "feedback": "Average (66.7% of 75.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        }
+      ],
+      "overall_feedback": "Overall 60.5/100. Strongest domain: Coding (66.7%). Focus area: DBMS (42.0%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "E23CS001",
+      "name": "Pirravina DR",
+      "email": "e23cs001@shanmugha.edu.in",
+      "grade": 59.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 9.5,
+          "max": 25.0,
+          "pct": 38.0,
+          "band": "Critical",
+          "feedback": "Critical (38.0% of 25.0). At or above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 50.0,
+          "max": 75.0,
+          "pct": 66.7,
+          "band": "Average",
+          "feedback": "Average (66.7% of 75.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        }
+      ],
+      "overall_feedback": "Overall 59.5/100. Strongest domain: Coding (66.7%). Focus area: DBMS (38.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT010",
+      "name": "Thavimathi JP",
+      "email": "e23it010@shanmugha.edu.in",
+      "grade": 58.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 10.5,
+          "max": 25.0,
+          "pct": 42.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (42.0% of 25.0). Well above class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 47.5,
+          "max": 75.0,
+          "pct": 63.3,
+          "band": "Average",
+          "feedback": "Average (63.3% of 75.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        }
+      ],
+      "overall_feedback": "Overall 58.0/100. Strongest domain: Coding (63.3%). Focus area: DBMS (42.0%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "Kalaiarasu",
+      "name": "Kalaiarasu Murugesan",
+      "email": "e23cso48@shanmugha.edu.in",
+      "grade": 57.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 7.5,
+          "max": 25.0,
+          "pct": 30.0,
+          "band": "Critical",
+          "feedback": "Critical (30.0% of 25.0). Slightly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 50.0,
+          "max": 75.0,
+          "pct": 66.7,
+          "band": "Average",
+          "feedback": "Average (66.7% of 75.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        }
+      ],
+      "overall_feedback": "Overall 57.5/100. Strongest domain: Coding (66.7%). Focus area: DBMS (30.0%) \u2014 Critical."
+    },
+    {
+      "id": "mohammed",
+      "name": "mohammed farshin",
+      "email": "farshinmangalath@gmail.com",
+      "grade": 57.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 7.5,
+          "max": 25.0,
+          "pct": 30.0,
+          "band": "Critical",
+          "feedback": "Critical (30.0% of 25.0). Slightly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 50.0,
+          "max": 75.0,
+          "pct": 66.7,
+          "band": "Average",
+          "feedback": "Average (66.7% of 75.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        }
+      ],
+      "overall_feedback": "Overall 57.5/100. Strongest domain: Coding (66.7%). Focus area: DBMS (30.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS015",
+      "name": "Haridevi J",
+      "email": "e23cs015@shanmugha.edu.in",
+      "grade": 57.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 7.0,
+          "max": 25.0,
+          "pct": 28.0,
+          "band": "Critical",
+          "feedback": "Critical (28.0% of 25.0). Slightly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 50.0,
+          "max": 75.0,
+          "pct": 66.7,
+          "band": "Average",
+          "feedback": "Average (66.7% of 75.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        }
+      ],
+      "overall_feedback": "Overall 57.0/100. Strongest domain: Coding (66.7%). Focus area: DBMS (28.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT023",
+      "name": "Kaarthi S",
+      "email": "e23it023@shanmugha.edu.in",
+      "grade": 56.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 6.5,
+          "max": 25.0,
+          "pct": 26.0,
+          "band": "Critical",
+          "feedback": "Critical (26.0% of 25.0). Slightly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 50.0,
+          "max": 75.0,
+          "pct": 66.7,
+          "band": "Average",
+          "feedback": "Average (66.7% of 75.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        }
+      ],
+      "overall_feedback": "Overall 56.5/100. Strongest domain: Coding (66.7%). Focus area: DBMS (26.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI030",
+      "name": "Durga G",
+      "email": "e23ai030@shanmugha.edu.in",
+      "grade": 56.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 8.5,
+          "max": 25.0,
+          "pct": 34.0,
+          "band": "Critical",
+          "feedback": "Critical (34.0% of 25.0). At or above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 47.5,
+          "max": 75.0,
+          "pct": 63.3,
+          "band": "Average",
+          "feedback": "Average (63.3% of 75.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        }
+      ],
+      "overall_feedback": "Overall 56.0/100. Strongest domain: Coding (63.3%). Focus area: DBMS (34.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS027",
+      "name": "Dhanushya M",
+      "email": "e23cs027@shanmugha.edu.in",
+      "grade": 55.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 5.0,
+          "max": 25.0,
+          "pct": 20.0,
+          "band": "Critical",
+          "feedback": "Critical (20.0% of 25.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 50.0,
+          "max": 75.0,
+          "pct": 66.7,
+          "band": "Average",
+          "feedback": "Average (66.7% of 75.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        }
+      ],
+      "overall_feedback": "Overall 55.0/100. Strongest domain: Coding (66.7%). Focus area: DBMS (20.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS021",
+      "name": "sanjay v",
+      "email": "e23cs021@shanmugha.edu.in",
+      "grade": 55.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 5.0,
+          "max": 25.0,
+          "pct": 20.0,
+          "band": "Critical",
+          "feedback": "Critical (20.0% of 25.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 50.0,
+          "max": 75.0,
+          "pct": 66.7,
+          "band": "Average",
+          "feedback": "Average (66.7% of 75.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        }
+      ],
+      "overall_feedback": "Overall 55.0/100. Strongest domain: Coding (66.7%). Focus area: DBMS (20.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT024",
+      "name": "Cibiarasi Ramesh",
+      "email": "e23it024@shanmugha.edu.in",
+      "grade": 53.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 6.0,
+          "max": 25.0,
+          "pct": 24.0,
+          "band": "Critical",
+          "feedback": "Critical (24.0% of 25.0). Slightly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 47.5,
+          "max": 75.0,
+          "pct": 63.3,
+          "band": "Average",
+          "feedback": "Average (63.3% of 75.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        }
+      ],
+      "overall_feedback": "Overall 53.5/100. Strongest domain: Coding (63.3%). Focus area: DBMS (24.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS010",
+      "name": "Aswinraj D",
+      "email": "e23cs010@shanmugha.edu.in",
+      "grade": 53.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 8.5,
+          "max": 25.0,
+          "pct": 34.0,
+          "band": "Critical",
+          "feedback": "Critical (34.0% of 25.0). At or above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 45.0,
+          "max": 75.0,
+          "pct": 60.0,
+          "band": "Average",
+          "feedback": "Average (60.0% of 75.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        }
+      ],
+      "overall_feedback": "Overall 53.5/100. Strongest domain: Coding (60.0%). Focus area: DBMS (34.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS032",
+      "name": "Gokulnath K",
+      "email": "e23cs032@shanmugha.edu.in",
+      "grade": 52.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 7.5,
+          "max": 25.0,
+          "pct": 30.0,
+          "band": "Critical",
+          "feedback": "Critical (30.0% of 25.0). Slightly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 45.0,
+          "max": 75.0,
+          "pct": 60.0,
+          "band": "Average",
+          "feedback": "Average (60.0% of 75.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        }
+      ],
+      "overall_feedback": "Overall 52.5/100. Strongest domain: Coding (60.0%). Focus area: DBMS (30.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI072",
+      "name": "Santhi Subramanian",
+      "email": "e23ai072@shanmugha.edu.in",
+      "grade": 52.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 5.0,
+          "max": 25.0,
+          "pct": 20.0,
+          "band": "Critical",
+          "feedback": "Critical (20.0% of 25.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 47.5,
+          "max": 75.0,
+          "pct": 63.3,
+          "band": "Average",
+          "feedback": "Average (63.3% of 75.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        }
+      ],
+      "overall_feedback": "Overall 52.5/100. Strongest domain: Coding (63.3%). Focus area: DBMS (20.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT032",
+      "name": "Madhumitha D",
+      "email": "e23it032@shanmugha.edu.in",
+      "grade": 52.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 7.0,
+          "max": 25.0,
+          "pct": 28.0,
+          "band": "Critical",
+          "feedback": "Critical (28.0% of 25.0). Slightly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 45.0,
+          "max": 75.0,
+          "pct": 60.0,
+          "band": "Average",
+          "feedback": "Average (60.0% of 75.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        }
+      ],
+      "overall_feedback": "Overall 52.0/100. Strongest domain: Coding (60.0%). Focus area: DBMS (28.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS042",
+      "name": "Ajmal P",
+      "email": "e23cs042@shanmugha.edu.in",
+      "grade": 50.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 0.0,
+          "max": 25.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 25.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 50.0,
+          "max": 75.0,
+          "pct": 66.7,
+          "band": "Average",
+          "feedback": "Average (66.7% of 75.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        }
+      ],
+      "overall_feedback": "Overall 50.0/100. Strongest domain: Coding (66.7%). Focus area: DBMS (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT028",
+      "name": "Nandhak kishore D",
+      "email": "e23it028@shanmugha.edu.in",
+      "grade": 36.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 11.5,
+          "max": 25.0,
+          "pct": 46.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (46.0% of 25.0). Well above class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 25.0,
+          "max": 75.0,
+          "pct": 33.3,
+          "band": "Critical",
+          "feedback": "Critical (33.3% of 75.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 36.5/100. Strongest domain: DBMS (46.0%). Focus area: Coding (33.3%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS039",
+      "name": "Rasindra Venkatachalam",
+      "email": "e23cs039@shanmugha.edu.in",
+      "grade": 36.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 11.0,
+          "max": 25.0,
+          "pct": 44.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (44.0% of 25.0). Well above class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 25.0,
+          "max": 75.0,
+          "pct": 33.3,
+          "band": "Critical",
+          "feedback": "Critical (33.3% of 75.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 36.0/100. Strongest domain: DBMS (44.0%). Focus area: Coding (33.3%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS016",
+      "name": "Aiswaraya M T",
+      "email": "e23cs016@shanmugha.edu.in",
+      "grade": 35.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 10.5,
+          "max": 25.0,
+          "pct": 42.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (42.0% of 25.0). Well above class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 25.0,
+          "max": 75.0,
+          "pct": 33.3,
+          "band": "Critical",
+          "feedback": "Critical (33.3% of 75.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 35.5/100. Strongest domain: DBMS (42.0%). Focus area: Coding (33.3%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT025",
+      "name": "Prakash p",
+      "email": "e23it025@shanmugha.edu.in",
+      "grade": 33.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 8.5,
+          "max": 25.0,
+          "pct": 34.0,
+          "band": "Critical",
+          "feedback": "Critical (34.0% of 25.0). At or above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 25.0,
+          "max": 75.0,
+          "pct": 33.3,
+          "band": "Critical",
+          "feedback": "Critical (33.3% of 75.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 33.5/100. Strongest domain: DBMS (34.0%). Focus area: Coding (33.3%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI020",
+      "name": "Dharunkumar S",
+      "email": "e23ai020@shanmugha.edu.in",
+      "grade": 33.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 8.5,
+          "max": 25.0,
+          "pct": 34.0,
+          "band": "Critical",
+          "feedback": "Critical (34.0% of 25.0). At or above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 25.0,
+          "max": 75.0,
+          "pct": 33.3,
+          "band": "Critical",
+          "feedback": "Critical (33.3% of 75.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 33.5/100. Strongest domain: DBMS (34.0%). Focus area: Coding (33.3%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI048",
+      "name": "Abinaya K",
+      "email": "e23ai048@shanmugha.edu.in",
+      "grade": 33.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 8.0,
+          "max": 25.0,
+          "pct": 32.0,
+          "band": "Critical",
+          "feedback": "Critical (32.0% of 25.0). At or above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 25.0,
+          "max": 75.0,
+          "pct": 33.3,
+          "band": "Critical",
+          "feedback": "Critical (33.3% of 75.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 33.0/100. Strongest domain: Coding (33.3%). Focus area: DBMS (32.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT055",
+      "name": "SHARMITHA BALAKUMAR",
+      "email": "e23it055@shanmugha.edu.in",
+      "grade": 33.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 10.5,
+          "max": 25.0,
+          "pct": 42.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (42.0% of 25.0). Well above class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 22.5,
+          "max": 75.0,
+          "pct": 30.0,
+          "band": "Critical",
+          "feedback": "Critical (30.0% of 75.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 33.0/100. Strongest domain: DBMS (42.0%). Focus area: Coding (30.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS051",
+      "name": "Muhammed Zidan vk",
+      "email": "e23cs051@shanmugha.edu.in",
+      "grade": 32.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 7.0,
+          "max": 25.0,
+          "pct": 28.0,
+          "band": "Critical",
+          "feedback": "Critical (28.0% of 25.0). Slightly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 25.0,
+          "max": 75.0,
+          "pct": 33.3,
+          "band": "Critical",
+          "feedback": "Critical (33.3% of 75.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 32.0/100. Strongest domain: Coding (33.3%). Focus area: DBMS (28.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS063",
+      "name": "Harshit K",
+      "email": "e23cs063@shanmugha.edu.in",
+      "grade": 31.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 6.0,
+          "max": 25.0,
+          "pct": 24.0,
+          "band": "Critical",
+          "feedback": "Critical (24.0% of 25.0). Slightly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 25.0,
+          "max": 75.0,
+          "pct": 33.3,
+          "band": "Critical",
+          "feedback": "Critical (33.3% of 75.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 31.0/100. Strongest domain: Coding (33.3%). Focus area: DBMS (24.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS044",
+      "name": "Pugazhenthi R",
+      "email": "e23cs044@shanmugha.edu.in",
+      "grade": 30.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 5.5,
+          "max": 25.0,
+          "pct": 22.0,
+          "band": "Critical",
+          "feedback": "Critical (22.0% of 25.0). Slightly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 25.0,
+          "max": 75.0,
+          "pct": 33.3,
+          "band": "Critical",
+          "feedback": "Critical (33.3% of 75.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 30.5/100. Strongest domain: Coding (33.3%). Focus area: DBMS (22.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS053",
+      "name": "Sulochanadevi A",
+      "email": "e23cs053@shanmugha.edu.in",
+      "grade": 28.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 3.5,
+          "max": 25.0,
+          "pct": 14.0,
+          "band": "Critical",
+          "feedback": "Critical (14.0% of 25.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 25.0,
+          "max": 75.0,
+          "pct": 33.3,
+          "band": "Critical",
+          "feedback": "Critical (33.3% of 75.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 28.5/100. Strongest domain: Coding (33.3%). Focus area: DBMS (14.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT027",
+      "name": "Dharshini Vasu",
+      "email": "e23it027@shanmugha.edu.in",
+      "grade": 27.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 4.5,
+          "max": 25.0,
+          "pct": 18.0,
+          "band": "Critical",
+          "feedback": "Critical (18.0% of 25.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 22.5,
+          "max": 75.0,
+          "pct": 30.0,
+          "band": "Critical",
+          "feedback": "Critical (30.0% of 75.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 27.0/100. Strongest domain: Coding (30.0%). Focus area: DBMS (18.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI046",
+      "name": "Dharani Sri R.K",
+      "email": "e23ai046@shanmugha.edu.in",
+      "grade": 27.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 4.5,
+          "max": 25.0,
+          "pct": 18.0,
+          "band": "Critical",
+          "feedback": "Critical (18.0% of 25.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 22.5,
+          "max": 75.0,
+          "pct": 30.0,
+          "band": "Critical",
+          "feedback": "Critical (30.0% of 75.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 27.0/100. Strongest domain: Coding (30.0%). Focus area: DBMS (18.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI031",
+      "name": "Priyadharshini Rangadurai",
+      "email": "e23ai031@shanmugha.edu.in",
+      "grade": 26.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 6.0,
+          "max": 25.0,
+          "pct": 24.0,
+          "band": "Critical",
+          "feedback": "Critical (24.0% of 25.0). Slightly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 20.0,
+          "max": 75.0,
+          "pct": 26.7,
+          "band": "Critical",
+          "feedback": "Critical (26.7% of 75.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 26.0/100. Strongest domain: Coding (26.7%). Focus area: DBMS (24.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT004",
+      "name": "Devasri A",
+      "email": "e23it004@shanmugha.edu.in",
+      "grade": 24.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 4.5,
+          "max": 25.0,
+          "pct": 18.0,
+          "band": "Critical",
+          "feedback": "Critical (18.0% of 25.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 20.0,
+          "max": 75.0,
+          "pct": 26.7,
+          "band": "Critical",
+          "feedback": "Critical (26.7% of 75.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 24.5/100. Strongest domain: Coding (26.7%). Focus area: DBMS (18.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI032",
+      "name": "Mounika Nagarajan",
+      "email": "e23ai032@shanmugha.edu.in",
+      "grade": 24.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 9.0,
+          "max": 25.0,
+          "pct": 36.0,
+          "band": "Critical",
+          "feedback": "Critical (36.0% of 25.0). At or above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 15.0,
+          "max": 75.0,
+          "pct": 20.0,
+          "band": "Critical",
+          "feedback": "Critical (20.0% of 75.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 24.0/100. Strongest domain: DBMS (36.0%). Focus area: Coding (20.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI007",
+      "name": "Priyanka Saktheeswaran",
+      "email": "e23ai007@shanmugha.edu.in",
+      "grade": 22.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 7.5,
+          "max": 25.0,
+          "pct": 30.0,
+          "band": "Critical",
+          "feedback": "Critical (30.0% of 25.0). Slightly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 15.0,
+          "max": 75.0,
+          "pct": 20.0,
+          "band": "Critical",
+          "feedback": "Critical (20.0% of 75.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 22.5/100. Strongest domain: DBMS (30.0%). Focus area: Coding (20.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI033",
+      "name": "Pravin K",
+      "email": "e23ai033@shanmugha.edu.in",
+      "grade": 11.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 6.0,
+          "max": 25.0,
+          "pct": 24.0,
+          "band": "Critical",
+          "feedback": "Critical (24.0% of 25.0). Slightly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 5.0,
+          "max": 75.0,
+          "pct": 6.7,
+          "band": "Critical",
+          "feedback": "Critical (6.7% of 75.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 11.0/100. Strongest domain: DBMS (24.0%). Focus area: Coding (6.7%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI010",
+      "name": "Vinothini S",
+      "email": "e23ai010@shanmugha.edu.in",
+      "grade": 9.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 9.0,
+          "max": 25.0,
+          "pct": 36.0,
+          "band": "Critical",
+          "feedback": "Critical (36.0% of 25.0). At or above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 0.0,
+          "max": 75.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 75.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 9.0/100. Strongest domain: DBMS (36.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI017",
+      "name": "Gowtham G",
+      "email": "e23ai017@shanmugha.edu.in",
+      "grade": 8.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 8.5,
+          "max": 25.0,
+          "pct": 34.0,
+          "band": "Critical",
+          "feedback": "Critical (34.0% of 25.0). At or above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 0.0,
+          "max": 75.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 75.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 8.5/100. Strongest domain: DBMS (34.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS019",
+      "name": "Janani R S",
+      "email": "e23cs019@shanmugha.edu.in",
+      "grade": 8.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 8.5,
+          "max": 25.0,
+          "pct": 34.0,
+          "band": "Critical",
+          "feedback": "Critical (34.0% of 25.0). At or above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 0.0,
+          "max": 75.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 75.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 8.5/100. Strongest domain: DBMS (34.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT030",
+      "name": "Meenakshi N",
+      "email": "e23it030@shanmugha.edu.in",
+      "grade": 7.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 7.5,
+          "max": 25.0,
+          "pct": 30.0,
+          "band": "Critical",
+          "feedback": "Critical (30.0% of 25.0). Slightly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 0.0,
+          "max": 75.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 75.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 7.5/100. Strongest domain: DBMS (30.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS040",
+      "name": "Maickelraj S",
+      "email": "e23cs040@shanmugha.edu.in",
+      "grade": 7.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 7.0,
+          "max": 25.0,
+          "pct": 28.0,
+          "band": "Critical",
+          "feedback": "Critical (28.0% of 25.0). Slightly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 0.0,
+          "max": 75.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 75.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 7.0/100. Strongest domain: DBMS (28.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI064",
+      "name": "Thavin G P",
+      "email": "e23ai064@shanmugha.edu.in",
+      "grade": 6.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 6.5,
+          "max": 25.0,
+          "pct": 26.0,
+          "band": "Critical",
+          "feedback": "Critical (26.0% of 25.0). Slightly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 0.0,
+          "max": 75.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 75.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 6.5/100. Strongest domain: DBMS (26.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI012",
+      "name": "Dharshana Ganesan",
+      "email": "e23ai012@shanmugha.edu.in",
+      "grade": 6.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 6.0,
+          "max": 25.0,
+          "pct": 24.0,
+          "band": "Critical",
+          "feedback": "Critical (24.0% of 25.0). Slightly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 0.0,
+          "max": 75.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 75.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 6.0/100. Strongest domain: DBMS (24.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS003",
+      "name": "Nivetha Somu",
+      "email": "e23cs003@shanmugha.edu.in",
+      "grade": 6.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 6.0,
+          "max": 25.0,
+          "pct": 24.0,
+          "band": "Critical",
+          "feedback": "Critical (24.0% of 25.0). Slightly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 0.0,
+          "max": 75.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 75.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 6.0/100. Strongest domain: DBMS (24.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS013",
+      "name": "Padmadharshini K",
+      "email": "e23cs013@shanmugha.edu.in",
+      "grade": 6.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 6.0,
+          "max": 25.0,
+          "pct": 24.0,
+          "band": "Critical",
+          "feedback": "Critical (24.0% of 25.0). Slightly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 0.0,
+          "max": 75.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 75.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 6.0/100. Strongest domain: DBMS (24.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT034",
+      "name": "Divya Dharshini J",
+      "email": "e23it034@shanmugha.edu.in",
+      "grade": 6.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 6.0,
+          "max": 25.0,
+          "pct": 24.0,
+          "band": "Critical",
+          "feedback": "Critical (24.0% of 25.0). Slightly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 0.0,
+          "max": 75.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 75.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 6.0/100. Strongest domain: DBMS (24.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT056",
+      "name": "Manjula R",
+      "email": "e23it056@shanmugha.edu.in",
+      "grade": 6.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 6.0,
+          "max": 25.0,
+          "pct": 24.0,
+          "band": "Critical",
+          "feedback": "Critical (24.0% of 25.0). Slightly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 0.0,
+          "max": 75.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 75.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 6.0/100. Strongest domain: DBMS (24.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI025",
+      "name": "Hari E",
+      "email": "e23ai025@shanmugha.edu.in",
+      "grade": 5.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 5.0,
+          "max": 25.0,
+          "pct": 20.0,
+          "band": "Critical",
+          "feedback": "Critical (20.0% of 25.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 0.0,
+          "max": 75.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 75.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 5.0/100. Strongest domain: DBMS (20.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT001",
+      "name": "Varshini M",
+      "email": "e23it001@shanmugha.edu.in",
+      "grade": 4.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 4.5,
+          "max": 25.0,
+          "pct": 18.0,
+          "band": "Critical",
+          "feedback": "Critical (18.0% of 25.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 0.0,
+          "max": 75.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 75.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 4.5/100. Strongest domain: DBMS (18.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI008",
+      "name": "Karishni M",
+      "email": "e23ai008@shanmugha.edu.in",
+      "grade": 3.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS - MCQ",
+          "score": 3.0,
+          "max": 25.0,
+          "pct": 12.0,
+          "band": "Critical",
+          "feedback": "Critical (12.0% of 25.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Programming Challenges",
+          "score": 0.0,
+          "max": 75.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 75.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 3.0/100. Strongest domain: DBMS (12.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    }
+  ],
+  "all_students": [
+    {
+      "id": "E23IT059",
+      "name": "Deepa J",
+      "email": "e23it059@shanmugha.edu.in",
+      "grade": 89.0,
+      "scores": {
+        "dbms_mcq": 14.0,
+        "programming_challenges": 75.0
+      }
+    },
+    {
+      "id": "E23IT052",
+      "name": "Venkatesan K",
+      "email": "e23it052@shanmugha.edu.in",
+      "grade": 88.0,
+      "scores": {
+        "dbms_mcq": 13.0,
+        "programming_challenges": 75.0
+      }
+    },
+    {
+      "id": "Abhiman Kumar Jha",
+      "name": "Abhiman Kumar Jha G",
+      "email": "abhimankumarg@gmail.com",
+      "grade": 87.5,
+      "scores": {
+        "dbms_mcq": 12.5,
+        "programming_challenges": 75.0
+      }
+    },
+    {
+      "id": "E23AI045",
+      "name": "Vishal Murugavel",
+      "email": "e23ai045@shanmugha.edu.in",
+      "grade": 84.0,
+      "scores": {
+        "dbms_mcq": 11.5,
+        "programming_challenges": 72.5
+      }
+    },
+    {
+      "id": "E23IT020",
+      "name": "Ariprakash N",
+      "email": "e23it020@shanmugha.edu.in",
+      "grade": 84.0,
+      "scores": {
+        "dbms_mcq": 9.0,
+        "programming_challenges": 75.0
+      }
+    },
+    {
+      "id": "E23CS026",
+      "name": "Vinothika M",
+      "email": "e23cs026@shanmugha.edu.in",
+      "grade": 84.0,
+      "scores": {
+        "dbms_mcq": 9.0,
+        "programming_challenges": 75.0
+      }
+    },
+    {
+      "id": "E23IT038",
+      "name": "Pragadeeshwaran S",
+      "email": "e23it038@shanmugha.edu.in",
+      "grade": 83.5,
+      "scores": {
+        "dbms_mcq": 8.5,
+        "programming_challenges": 75.0
+      }
+    },
+    {
+      "id": "E23CS035",
+      "name": "Meghasri S",
+      "email": "e23cs035@shanmugha.edu.in",
+      "grade": 82.5,
+      "scores": {
+        "dbms_mcq": 10.0,
+        "programming_challenges": 72.5
+      }
+    },
+    {
+      "id": "E23CS041",
+      "name": "Rathnasri M",
+      "email": "e23cs041@shanmugha.edu.in",
+      "grade": 81.0,
+      "scores": {
+        "dbms_mcq": 6.0,
+        "programming_challenges": 75.0
+      }
+    },
+    {
+      "id": "E23AI073",
+      "name": "Pachiyammal D",
+      "email": "e23ai073@shanmugha.edu.in",
+      "grade": 81.0,
+      "scores": {
+        "dbms_mcq": 11.0,
+        "programming_challenges": 70.0
+      }
+    },
+    {
+      "id": "E23IT048",
+      "name": "Boomika Nallasivam",
+      "email": "e23it048@shanmugha.edu.in",
+      "grade": 79.0,
+      "scores": {
+        "dbms_mcq": 6.5,
+        "programming_challenges": 72.5
+      }
+    },
+    {
+      "id": "E23AI036",
+      "name": "fathima jinan",
+      "email": "e23ai036@shanmugha.edu.in",
+      "grade": 60.5,
+      "scores": {
+        "dbms_mcq": 10.5,
+        "programming_challenges": 50.0
+      }
+    },
+    {
+      "id": "E23CS001",
+      "name": "Pirravina DR",
+      "email": "e23cs001@shanmugha.edu.in",
+      "grade": 59.5,
+      "scores": {
+        "dbms_mcq": 9.5,
+        "programming_challenges": 50.0
+      }
+    },
+    {
+      "id": "E23IT010",
+      "name": "Thavimathi JP",
+      "email": "e23it010@shanmugha.edu.in",
+      "grade": 58.0,
+      "scores": {
+        "dbms_mcq": 10.5,
+        "programming_challenges": 47.5
+      }
+    },
+    {
+      "id": "Kalaiarasu",
+      "name": "Kalaiarasu Murugesan",
+      "email": "e23cso48@shanmugha.edu.in",
+      "grade": 57.5,
+      "scores": {
+        "dbms_mcq": 7.5,
+        "programming_challenges": 50.0
+      }
+    },
+    {
+      "id": "mohammed",
+      "name": "mohammed farshin",
+      "email": "farshinmangalath@gmail.com",
+      "grade": 57.5,
+      "scores": {
+        "dbms_mcq": 7.5,
+        "programming_challenges": 50.0
+      }
+    },
+    {
+      "id": "E23CS015",
+      "name": "Haridevi J",
+      "email": "e23cs015@shanmugha.edu.in",
+      "grade": 57.0,
+      "scores": {
+        "dbms_mcq": 7.0,
+        "programming_challenges": 50.0
+      }
+    },
+    {
+      "id": "E23IT023",
+      "name": "Kaarthi S",
+      "email": "e23it023@shanmugha.edu.in",
+      "grade": 56.5,
+      "scores": {
+        "dbms_mcq": 6.5,
+        "programming_challenges": 50.0
+      }
+    },
+    {
+      "id": "E23AI030",
+      "name": "Durga G",
+      "email": "e23ai030@shanmugha.edu.in",
+      "grade": 56.0,
+      "scores": {
+        "dbms_mcq": 8.5,
+        "programming_challenges": 47.5
+      }
+    },
+    {
+      "id": "E23CS027",
+      "name": "Dhanushya M",
+      "email": "e23cs027@shanmugha.edu.in",
+      "grade": 55.0,
+      "scores": {
+        "dbms_mcq": 5.0,
+        "programming_challenges": 50.0
+      }
+    },
+    {
+      "id": "E23CS021",
+      "name": "sanjay v",
+      "email": "e23cs021@shanmugha.edu.in",
+      "grade": 55.0,
+      "scores": {
+        "dbms_mcq": 5.0,
+        "programming_challenges": 50.0
+      }
+    },
+    {
+      "id": "E23IT024",
+      "name": "Cibiarasi Ramesh",
+      "email": "e23it024@shanmugha.edu.in",
+      "grade": 53.5,
+      "scores": {
+        "dbms_mcq": 6.0,
+        "programming_challenges": 47.5
+      }
+    },
+    {
+      "id": "E23CS010",
+      "name": "Aswinraj D",
+      "email": "e23cs010@shanmugha.edu.in",
+      "grade": 53.5,
+      "scores": {
+        "dbms_mcq": 8.5,
+        "programming_challenges": 45.0
+      }
+    },
+    {
+      "id": "E23CS032",
+      "name": "Gokulnath K",
+      "email": "e23cs032@shanmugha.edu.in",
+      "grade": 52.5,
+      "scores": {
+        "dbms_mcq": 7.5,
+        "programming_challenges": 45.0
+      }
+    },
+    {
+      "id": "E23AI072",
+      "name": "Santhi Subramanian",
+      "email": "e23ai072@shanmugha.edu.in",
+      "grade": 52.5,
+      "scores": {
+        "dbms_mcq": 5.0,
+        "programming_challenges": 47.5
+      }
+    },
+    {
+      "id": "E23IT032",
+      "name": "Madhumitha D",
+      "email": "e23it032@shanmugha.edu.in",
+      "grade": 52.0,
+      "scores": {
+        "dbms_mcq": 7.0,
+        "programming_challenges": 45.0
+      }
+    },
+    {
+      "id": "E23CS042",
+      "name": "Ajmal P",
+      "email": "e23cs042@shanmugha.edu.in",
+      "grade": 50.0,
+      "scores": {
+        "dbms_mcq": 0.0,
+        "programming_challenges": 50.0
+      }
+    },
+    {
+      "id": "E23IT028",
+      "name": "Nandhak kishore D",
+      "email": "e23it028@shanmugha.edu.in",
+      "grade": 36.5,
+      "scores": {
+        "dbms_mcq": 11.5,
+        "programming_challenges": 25.0
+      }
+    },
+    {
+      "id": "E23CS039",
+      "name": "Rasindra Venkatachalam",
+      "email": "e23cs039@shanmugha.edu.in",
+      "grade": 36.0,
+      "scores": {
+        "dbms_mcq": 11.0,
+        "programming_challenges": 25.0
+      }
+    },
+    {
+      "id": "E23CS016",
+      "name": "Aiswaraya M T",
+      "email": "e23cs016@shanmugha.edu.in",
+      "grade": 35.5,
+      "scores": {
+        "dbms_mcq": 10.5,
+        "programming_challenges": 25.0
+      }
+    },
+    {
+      "id": "E23IT025",
+      "name": "Prakash p",
+      "email": "e23it025@shanmugha.edu.in",
+      "grade": 33.5,
+      "scores": {
+        "dbms_mcq": 8.5,
+        "programming_challenges": 25.0
+      }
+    },
+    {
+      "id": "E23AI020",
+      "name": "Dharunkumar S",
+      "email": "e23ai020@shanmugha.edu.in",
+      "grade": 33.5,
+      "scores": {
+        "dbms_mcq": 8.5,
+        "programming_challenges": 25.0
+      }
+    },
+    {
+      "id": "E23AI048",
+      "name": "Abinaya K",
+      "email": "e23ai048@shanmugha.edu.in",
+      "grade": 33.0,
+      "scores": {
+        "dbms_mcq": 8.0,
+        "programming_challenges": 25.0
+      }
+    },
+    {
+      "id": "E23IT055",
+      "name": "SHARMITHA BALAKUMAR",
+      "email": "e23it055@shanmugha.edu.in",
+      "grade": 33.0,
+      "scores": {
+        "dbms_mcq": 10.5,
+        "programming_challenges": 22.5
+      }
+    },
+    {
+      "id": "E23CS051",
+      "name": "Muhammed Zidan vk",
+      "email": "e23cs051@shanmugha.edu.in",
+      "grade": 32.0,
+      "scores": {
+        "dbms_mcq": 7.0,
+        "programming_challenges": 25.0
+      }
+    },
+    {
+      "id": "E23CS063",
+      "name": "Harshit K",
+      "email": "e23cs063@shanmugha.edu.in",
+      "grade": 31.0,
+      "scores": {
+        "dbms_mcq": 6.0,
+        "programming_challenges": 25.0
+      }
+    },
+    {
+      "id": "E23CS044",
+      "name": "Pugazhenthi R",
+      "email": "e23cs044@shanmugha.edu.in",
+      "grade": 30.5,
+      "scores": {
+        "dbms_mcq": 5.5,
+        "programming_challenges": 25.0
+      }
+    },
+    {
+      "id": "E23CS053",
+      "name": "Sulochanadevi A",
+      "email": "e23cs053@shanmugha.edu.in",
+      "grade": 28.5,
+      "scores": {
+        "dbms_mcq": 3.5,
+        "programming_challenges": 25.0
+      }
+    },
+    {
+      "id": "E23IT027",
+      "name": "Dharshini Vasu",
+      "email": "e23it027@shanmugha.edu.in",
+      "grade": 27.0,
+      "scores": {
+        "dbms_mcq": 4.5,
+        "programming_challenges": 22.5
+      }
+    },
+    {
+      "id": "E23AI046",
+      "name": "Dharani Sri R.K",
+      "email": "e23ai046@shanmugha.edu.in",
+      "grade": 27.0,
+      "scores": {
+        "dbms_mcq": 4.5,
+        "programming_challenges": 22.5
+      }
+    },
+    {
+      "id": "E23AI031",
+      "name": "Priyadharshini Rangadurai",
+      "email": "e23ai031@shanmugha.edu.in",
+      "grade": 26.0,
+      "scores": {
+        "dbms_mcq": 6.0,
+        "programming_challenges": 20.0
+      }
+    },
+    {
+      "id": "E23IT004",
+      "name": "Devasri A",
+      "email": "e23it004@shanmugha.edu.in",
+      "grade": 24.5,
+      "scores": {
+        "dbms_mcq": 4.5,
+        "programming_challenges": 20.0
+      }
+    },
+    {
+      "id": "E23AI032",
+      "name": "Mounika Nagarajan",
+      "email": "e23ai032@shanmugha.edu.in",
+      "grade": 24.0,
+      "scores": {
+        "dbms_mcq": 9.0,
+        "programming_challenges": 15.0
+      }
+    },
+    {
+      "id": "E23AI007",
+      "name": "Priyanka Saktheeswaran",
+      "email": "e23ai007@shanmugha.edu.in",
+      "grade": 22.5,
+      "scores": {
+        "dbms_mcq": 7.5,
+        "programming_challenges": 15.0
+      }
+    },
+    {
+      "id": "E23AI033",
+      "name": "Pravin K",
+      "email": "e23ai033@shanmugha.edu.in",
+      "grade": 11.0,
+      "scores": {
+        "dbms_mcq": 6.0,
+        "programming_challenges": 5.0
+      }
+    },
+    {
+      "id": "E23AI010",
+      "name": "Vinothini S",
+      "email": "e23ai010@shanmugha.edu.in",
+      "grade": 9.0,
+      "scores": {
+        "dbms_mcq": 9.0,
+        "programming_challenges": 0.0
+      }
+    },
+    {
+      "id": "E23AI017",
+      "name": "Gowtham G",
+      "email": "e23ai017@shanmugha.edu.in",
+      "grade": 8.5,
+      "scores": {
+        "dbms_mcq": 8.5,
+        "programming_challenges": 0.0
+      }
+    },
+    {
+      "id": "E23CS019",
+      "name": "Janani R S",
+      "email": "e23cs019@shanmugha.edu.in",
+      "grade": 8.5,
+      "scores": {
+        "dbms_mcq": 8.5,
+        "programming_challenges": 0.0
+      }
+    },
+    {
+      "id": "E23IT030",
+      "name": "Meenakshi N",
+      "email": "e23it030@shanmugha.edu.in",
+      "grade": 7.5,
+      "scores": {
+        "dbms_mcq": 7.5,
+        "programming_challenges": 0.0
+      }
+    },
+    {
+      "id": "E23CS040",
+      "name": "Maickelraj S",
+      "email": "e23cs040@shanmugha.edu.in",
+      "grade": 7.0,
+      "scores": {
+        "dbms_mcq": 7.0,
+        "programming_challenges": 0.0
+      }
+    },
+    {
+      "id": "E23AI064",
+      "name": "Thavin G P",
+      "email": "e23ai064@shanmugha.edu.in",
+      "grade": 6.5,
+      "scores": {
+        "dbms_mcq": 6.5,
+        "programming_challenges": 0.0
+      }
+    },
+    {
+      "id": "E23AI012",
+      "name": "Dharshana Ganesan",
+      "email": "e23ai012@shanmugha.edu.in",
+      "grade": 6.0,
+      "scores": {
+        "dbms_mcq": 6.0,
+        "programming_challenges": 0.0
+      }
+    },
+    {
+      "id": "E23CS003",
+      "name": "Nivetha Somu",
+      "email": "e23cs003@shanmugha.edu.in",
+      "grade": 6.0,
+      "scores": {
+        "dbms_mcq": 6.0,
+        "programming_challenges": 0.0
+      }
+    },
+    {
+      "id": "E23CS013",
+      "name": "Padmadharshini K",
+      "email": "e23cs013@shanmugha.edu.in",
+      "grade": 6.0,
+      "scores": {
+        "dbms_mcq": 6.0,
+        "programming_challenges": 0.0
+      }
+    },
+    {
+      "id": "E23IT034",
+      "name": "Divya Dharshini J",
+      "email": "e23it034@shanmugha.edu.in",
+      "grade": 6.0,
+      "scores": {
+        "dbms_mcq": 6.0,
+        "programming_challenges": 0.0
+      }
+    },
+    {
+      "id": "E23IT056",
+      "name": "Manjula R",
+      "email": "e23it056@shanmugha.edu.in",
+      "grade": 6.0,
+      "scores": {
+        "dbms_mcq": 6.0,
+        "programming_challenges": 0.0
+      }
+    },
+    {
+      "id": "E23AI025",
+      "name": "Hari E",
+      "email": "e23ai025@shanmugha.edu.in",
+      "grade": 5.0,
+      "scores": {
+        "dbms_mcq": 5.0,
+        "programming_challenges": 0.0
+      }
+    },
+    {
+      "id": "E23IT001",
+      "name": "Varshini M",
+      "email": "e23it001@shanmugha.edu.in",
+      "grade": 4.5,
+      "scores": {
+        "dbms_mcq": 4.5,
+        "programming_challenges": 0.0
+      }
+    },
+    {
+      "id": "E23AI008",
+      "name": "Karishni M",
+      "email": "e23ai008@shanmugha.edu.in",
+      "grade": 3.0,
+      "scores": {
+        "dbms_mcq": 3.0,
+        "programming_challenges": 0.0
+      }
+    }
+  ]
+}

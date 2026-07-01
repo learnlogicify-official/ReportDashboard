@@ -1,0 +1,1064 @@
+{
+  "meta": {
+    "day": 1,
+    "date": "1 June 2026",
+    "topic1_name": "Time, Speed & Distance",
+    "topic2_name": "Clocks & Calendar",
+    "topic1_short": "TSD",
+    "topic2_short": "CC",
+    "topics_line": "Time, Speed & Distance (15) \u00b7 Clocks & Calendar (15)",
+    "source_file": "KPRCAS - Day 1 - Assessment Report.xlsx",
+    "topic_count": 2,
+    "topic_max": 15
+  },
+  "summary": {
+    "total": 126,
+    "finished": 94,
+    "not_attempted": 32,
+    "completion_rate": 74.6,
+    "grade_mean": 21.77,
+    "grade_median": 23.0,
+    "grade_std": 5.44,
+    "grade_max": 27.0,
+    "tsd_mean": 10.59,
+    "cc_mean": 11.18,
+    "tsd_pct": 70.6,
+    "cc_pct": 74.5,
+    "duration_mean": 23.0,
+    "duration_median": 19.7,
+    "corr_grade_dur": 0.013,
+    "corr_tsd_cc": 0.631,
+    "q25": 21.0,
+    "q75": 25.0,
+    "pass_50": 83,
+    "pass_80": 43
+  },
+  "bands": {
+    "Good": 36,
+    "Average": 33,
+    "Critical": 11,
+    "Excellent": 7,
+    "Below Average": 7
+  },
+  "band_order": [
+    "Excellent",
+    "Good",
+    "Average",
+    "Below Average",
+    "Critical"
+  ],
+  "band_colors": {
+    "Excellent": "#22c55e",
+    "Good": "#3b82f6",
+    "Average": "#94a3b8",
+    "Below Average": "#f59e0b",
+    "Critical": "#ef4444"
+  },
+  "thresholds": [
+    {
+      "threshold": 15,
+      "count": 83,
+      "pct": 88.3
+    },
+    {
+      "threshold": 18,
+      "count": 82,
+      "pct": 87.2
+    },
+    {
+      "threshold": 21,
+      "count": 75,
+      "pct": 79.8
+    },
+    {
+      "threshold": 24,
+      "count": 43,
+      "pct": 45.7
+    },
+    {
+      "threshold": 27,
+      "count": 7,
+      "pct": 7.4
+    }
+  ],
+  "status": [
+    {
+      "label": "Completed",
+      "value": 94
+    },
+    {
+      "label": "Not Attempted",
+      "value": 32
+    }
+  ],
+  "grade_hist": {
+    "27": 7,
+    "26": 12,
+    "25": 9,
+    "24": 15,
+    "23": 15,
+    "22": 11,
+    "21": 6,
+    "20": 1,
+    "19": 4,
+    "18": 2,
+    "15": 1,
+    "14": 4,
+    "13": 1,
+    "11": 1,
+    "8": 1,
+    "6": 1,
+    "3": 1,
+    "2": 1,
+    "1": 1
+  },
+  "tsd_dist": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 2,
+    "7": 2,
+    "8": 1,
+    "9": 10,
+    "10": 10,
+    "11": 21,
+    "12": 23,
+    "13": 19,
+    "14": 0,
+    "15": 0
+  },
+  "cc_dist": {
+    "0": 4,
+    "1": 0,
+    "2": 1,
+    "3": 0,
+    "4": 2,
+    "5": 0,
+    "6": 1,
+    "7": 2,
+    "8": 3,
+    "9": 8,
+    "10": 2,
+    "11": 13,
+    "12": 13,
+    "13": 25,
+    "14": 19,
+    "15": 1
+  },
+  "br_dist": null,
+  "topic_compare": {
+    "tsd_stronger": 21,
+    "cc_stronger": 53,
+    "equal": 20
+  },
+  "dur_performance": [
+    {
+      "dur_bucket": "10-20 min",
+      "avg_grade": 22.66,
+      "count": 41
+    },
+    {
+      "dur_bucket": "20-30 min",
+      "avg_grade": 22.13,
+      "count": 15
+    },
+    {
+      "dur_bucket": "30-40 min",
+      "avg_grade": 21.47,
+      "count": 17
+    },
+    {
+      "dur_bucket": "40+ min",
+      "avg_grade": 20.83,
+      "count": 12
+    },
+    {
+      "dur_bucket": "<10 min",
+      "avg_grade": 18.89,
+      "count": 9
+    }
+  ],
+  "hour_performance": [
+    {
+      "hour": 19,
+      "count": 59,
+      "avg": 22.85
+    },
+    {
+      "hour": 20,
+      "count": 35,
+      "avg": 19.94
+    }
+  ],
+  "programs": [
+    {
+      "program": "AA",
+      "enrolled": 44,
+      "finished": 39,
+      "not_attempted": 5,
+      "attempt_rate": 88.6,
+      "avg_grade": 20.46,
+      "avg_tsd": 10.08,
+      "avg_cc": 10.38,
+      "median_dur": 28.1
+    },
+    {
+      "program": "AB",
+      "enrolled": 29,
+      "finished": 26,
+      "not_attempted": 3,
+      "attempt_rate": 89.7,
+      "avg_grade": 22.27,
+      "avg_tsd": 10.27,
+      "avg_cc": 12.0,
+      "median_dur": 19.9
+    },
+    {
+      "program": "AD",
+      "enrolled": 19,
+      "finished": 4,
+      "not_attempted": 15,
+      "attempt_rate": 21.1,
+      "avg_grade": 26.25,
+      "avg_tsd": 12.75,
+      "avg_cc": 13.5,
+      "median_dur": 13.0
+    },
+    {
+      "program": "AJ",
+      "enrolled": 34,
+      "finished": 25,
+      "not_attempted": 9,
+      "attempt_rate": 73.5,
+      "avg_grade": 22.56,
+      "avg_tsd": 11.36,
+      "avg_cc": 11.2,
+      "median_dur": 17.5
+    }
+  ],
+  "top15": [
+    [
+      "242AJ0448",
+      "BRINDHA P",
+      27.0,
+      13.0,
+      14.0,
+      "28 mins 22 secs",
+      "AJ"
+    ],
+    [
+      "242AJ0468",
+      "KAVYASRI S",
+      27.0,
+      13.0,
+      14.0,
+      "17 mins",
+      "AJ"
+    ],
+    [
+      "242AA2373",
+      "MANOJ K S",
+      27.0,
+      13.0,
+      14.0,
+      "11 mins 21 secs",
+      "AA"
+    ],
+    [
+      "242AD0075",
+      "SIVASAKTHI K",
+      27.0,
+      13.0,
+      14.0,
+      "14 mins 36 secs",
+      "AD"
+    ],
+    [
+      "242AJ0499",
+      "SRIDHAR S",
+      27.0,
+      13.0,
+      14.0,
+      "14 mins 41 secs",
+      "AJ"
+    ],
+    [
+      "242AB0244",
+      "VAISHNAVI C",
+      27.0,
+      13.0,
+      14.0,
+      "8 mins 3 secs",
+      "AB"
+    ],
+    [
+      "242AJ0505",
+      "VINITHA M",
+      27.0,
+      13.0,
+      14.0,
+      "11 mins 44 secs",
+      "AJ"
+    ],
+    [
+      "242AJ0446",
+      "BALA GAYATHRI S",
+      26.0,
+      13.0,
+      13.0,
+      "22 mins 16 secs",
+      "AJ"
+    ],
+    [
+      "242AD0038",
+      "GOWSIK A K",
+      26.0,
+      13.0,
+      13.0,
+      "8 mins 24 secs",
+      "AD"
+    ],
+    [
+      "242AB0206",
+      "KALAIVANI K",
+      26.0,
+      13.0,
+      13.0,
+      "16 mins 54 secs",
+      "AB"
+    ],
+    [
+      "242AA2356",
+      "KATHIR M S",
+      26.0,
+      12.0,
+      14.0,
+      "6 mins 38 secs",
+      "AA"
+    ],
+    [
+      "242AJ0469",
+      "KISHORE KUMAR R",
+      26.0,
+      13.0,
+      13.0,
+      "13 mins 6 secs",
+      "AJ"
+    ],
+    [
+      "242AJ0485",
+      "NITHARSHANA B",
+      26.0,
+      12.0,
+      14.0,
+      "17 mins 28 secs",
+      "AJ"
+    ],
+    [
+      "242AJ0489",
+      "PREMA M",
+      26.0,
+      11.0,
+      15.0,
+      "9 mins 57 secs",
+      "AJ"
+    ],
+    [
+      "242AD0060",
+      "RAGUL H",
+      26.0,
+      13.0,
+      13.0,
+      "21 mins 41 secs",
+      "AD"
+    ]
+  ],
+  "bottom15": [
+    [
+      "242AA2350",
+      "JAYAGANESH R",
+      1.0,
+      1.0,
+      0.0,
+      "10 mins 32 secs",
+      "AA"
+    ],
+    [
+      "242AA2382",
+      "NAVEENA B",
+      2.0,
+      2.0,
+      0.0,
+      "2 mins 55 secs",
+      "AA"
+    ],
+    [
+      "242AJ0494",
+      "SHUBHAKARINI R",
+      3.0,
+      3.0,
+      0.0,
+      "1 min 46 secs",
+      "AJ"
+    ],
+    [
+      "242AA2358",
+      "KAVIN T",
+      6.0,
+      2.0,
+      4.0,
+      "29 mins 4 secs",
+      "AA"
+    ],
+    [
+      "242AB0221",
+      "MOHANA RAMAN A",
+      8.0,
+      4.0,
+      4.0,
+      "10 mins 41 secs",
+      "AB"
+    ],
+    [
+      "242AA2387",
+      "OM PRANAVI S",
+      11.0,
+      5.0,
+      6.0,
+      "34 mins 31 secs",
+      "AA"
+    ],
+    [
+      "242AJ0503",
+      "VIDHYA J",
+      13.0,
+      13.0,
+      0.0,
+      "45 mins",
+      "AJ"
+    ],
+    [
+      "242AA2381",
+      "NAREN V",
+      14.0,
+      6.0,
+      8.0,
+      "19 mins 39 secs",
+      "AA"
+    ],
+    [
+      "242AB0224",
+      "NAVEEN KUMAR M",
+      14.0,
+      6.0,
+      8.0,
+      "12 mins 15 secs",
+      "AB"
+    ],
+    [
+      "242AA2396",
+      "PRIYADHARSHINI M",
+      14.0,
+      7.0,
+      7.0,
+      "42 mins 46 secs",
+      "AA"
+    ],
+    [
+      "242AA2443",
+      "VISHNUPRASATH S",
+      14.0,
+      12.0,
+      2.0,
+      "7 mins 3 secs",
+      "AA"
+    ],
+    [
+      "242AJ0454",
+      "DHARATHI G",
+      15.0,
+      7.0,
+      8.0,
+      "38 mins 42 secs",
+      "AJ"
+    ],
+    [
+      "242AB0219",
+      "MADHUMITHA G",
+      18.0,
+      9.0,
+      9.0,
+      "33 mins 48 secs",
+      "AB"
+    ],
+    [
+      "242AA2379",
+      "MIRUTHULAA K",
+      18.0,
+      9.0,
+      9.0,
+      "30 mins 59 secs",
+      "AA"
+    ],
+    [
+      "242AJ0442",
+      "ABIKSHA K",
+      19.0,
+      12.0,
+      7.0,
+      "42 mins 16 secs",
+      "AJ"
+    ]
+  ],
+  "scatter": [
+    {
+      "x": 28.4,
+      "y": 27.0,
+      "gap": 1.0
+    },
+    {
+      "x": 17.0,
+      "y": 27.0,
+      "gap": 1.0
+    },
+    {
+      "x": 11.3,
+      "y": 27.0,
+      "gap": 1.0
+    },
+    {
+      "x": 14.6,
+      "y": 27.0,
+      "gap": 1.0
+    },
+    {
+      "x": 14.7,
+      "y": 27.0,
+      "gap": 1.0
+    },
+    {
+      "x": 8.1,
+      "y": 27.0,
+      "gap": 1.0
+    },
+    {
+      "x": 11.7,
+      "y": 27.0,
+      "gap": 1.0
+    },
+    {
+      "x": 22.3,
+      "y": 26.0,
+      "gap": 0.0
+    },
+    {
+      "x": 8.4,
+      "y": 26.0,
+      "gap": 0.0
+    },
+    {
+      "x": 16.9,
+      "y": 26.0,
+      "gap": 0.0
+    },
+    {
+      "x": 6.6,
+      "y": 26.0,
+      "gap": 2.0
+    },
+    {
+      "x": 13.1,
+      "y": 26.0,
+      "gap": 0.0
+    },
+    {
+      "x": 17.5,
+      "y": 26.0,
+      "gap": 2.0
+    },
+    {
+      "x": 9.9,
+      "y": 26.0,
+      "gap": 4.0
+    },
+    {
+      "x": 21.7,
+      "y": 26.0,
+      "gap": 0.0
+    },
+    {
+      "x": 13.8,
+      "y": 26.0,
+      "gap": 0.0
+    },
+    {
+      "x": 11.4,
+      "y": 26.0,
+      "gap": 2.0
+    },
+    {
+      "x": 34.7,
+      "y": 26.0,
+      "gap": 2.0
+    },
+    {
+      "x": 11.0,
+      "y": 26.0,
+      "gap": 2.0
+    },
+    {
+      "x": 18.7,
+      "y": 25.0,
+      "gap": 1.0
+    },
+    {
+      "x": 11.0,
+      "y": 25.0,
+      "gap": 1.0
+    },
+    {
+      "x": 30.6,
+      "y": 25.0,
+      "gap": 3.0
+    },
+    {
+      "x": 19.8,
+      "y": 25.0,
+      "gap": 1.0
+    },
+    {
+      "x": 40.1,
+      "y": 25.0,
+      "gap": 1.0
+    },
+    {
+      "x": 19.9,
+      "y": 25.0,
+      "gap": 1.0
+    },
+    {
+      "x": 36.4,
+      "y": 25.0,
+      "gap": -1.0
+    },
+    {
+      "x": 15.0,
+      "y": 25.0,
+      "gap": 1.0
+    },
+    {
+      "x": 42.7,
+      "y": 25.0,
+      "gap": 3.0
+    },
+    {
+      "x": 12.1,
+      "y": 24.0,
+      "gap": -2.0
+    },
+    {
+      "x": 20.0,
+      "y": 24.0,
+      "gap": 2.0
+    },
+    {
+      "x": 19.5,
+      "y": 24.0,
+      "gap": -2.0
+    },
+    {
+      "x": 12.6,
+      "y": 24.0,
+      "gap": 0.0
+    },
+    {
+      "x": 32.0,
+      "y": 24.0,
+      "gap": 4.0
+    },
+    {
+      "x": 14.9,
+      "y": 24.0,
+      "gap": -2.0
+    },
+    {
+      "x": 28.1,
+      "y": 24.0,
+      "gap": 4.0
+    },
+    {
+      "x": 13.1,
+      "y": 24.0,
+      "gap": 0.0
+    },
+    {
+      "x": 45.0,
+      "y": 24.0,
+      "gap": 0.0
+    },
+    {
+      "x": 37.9,
+      "y": 24.0,
+      "gap": 2.0
+    },
+    {
+      "x": 43.9,
+      "y": 24.0,
+      "gap": 2.0
+    },
+    {
+      "x": 37.3,
+      "y": 24.0,
+      "gap": 2.0
+    },
+    {
+      "x": 9.4,
+      "y": 24.0,
+      "gap": 0.0
+    },
+    {
+      "x": 18.8,
+      "y": 24.0,
+      "gap": -2.0
+    },
+    {
+      "x": 45.0,
+      "y": 24.0,
+      "gap": 0.0
+    },
+    {
+      "x": 18.0,
+      "y": 23.0,
+      "gap": 5.0
+    },
+    {
+      "x": 12.2,
+      "y": 23.0,
+      "gap": 3.0
+    },
+    {
+      "x": 23.8,
+      "y": 23.0,
+      "gap": 5.0
+    },
+    {
+      "x": 24.4,
+      "y": 23.0,
+      "gap": 1.0
+    },
+    {
+      "x": 24.6,
+      "y": 23.0,
+      "gap": 1.0
+    },
+    {
+      "x": 14.0,
+      "y": 23.0,
+      "gap": -1.0
+    },
+    {
+      "x": 26.3,
+      "y": 23.0,
+      "gap": 3.0
+    },
+    {
+      "x": 10.0,
+      "y": 23.0,
+      "gap": 1.0
+    },
+    {
+      "x": 37.0,
+      "y": 23.0,
+      "gap": 1.0
+    },
+    {
+      "x": 25.3,
+      "y": 23.0,
+      "gap": -1.0
+    },
+    {
+      "x": 10.8,
+      "y": 23.0,
+      "gap": 1.0
+    },
+    {
+      "x": 42.2,
+      "y": 23.0,
+      "gap": 1.0
+    },
+    {
+      "x": 25.7,
+      "y": 23.0,
+      "gap": 1.0
+    },
+    {
+      "x": 14.8,
+      "y": 23.0,
+      "gap": 5.0
+    },
+    {
+      "x": 36.8,
+      "y": 23.0,
+      "gap": 3.0
+    },
+    {
+      "x": 30.2,
+      "y": 22.0,
+      "gap": 4.0
+    },
+    {
+      "x": 8.5,
+      "y": 22.0,
+      "gap": 0.0
+    },
+    {
+      "x": 24.1,
+      "y": 22.0,
+      "gap": 4.0
+    },
+    {
+      "x": 31.4,
+      "y": 22.0,
+      "gap": 0.0
+    },
+    {
+      "x": 15.7,
+      "y": 22.0,
+      "gap": 4.0
+    },
+    {
+      "x": 16.1,
+      "y": 22.0,
+      "gap": 0.0
+    },
+    {
+      "x": 16.2,
+      "y": 22.0,
+      "gap": 0.0
+    },
+    {
+      "x": 38.7,
+      "y": 22.0,
+      "gap": 4.0
+    },
+    {
+      "x": 38.7,
+      "y": 22.0,
+      "gap": -2.0
+    },
+    {
+      "x": 17.7,
+      "y": 22.0,
+      "gap": 4.0
+    },
+    {
+      "x": 22.4,
+      "y": 22.0,
+      "gap": 0.0
+    },
+    {
+      "x": 12.9,
+      "y": 21.0,
+      "gap": -3.0
+    },
+    {
+      "x": 19.0,
+      "y": 21.0,
+      "gap": 1.0
+    },
+    {
+      "x": 41.5,
+      "y": 21.0,
+      "gap": -1.0
+    },
+    {
+      "x": 25.5,
+      "y": 21.0,
+      "gap": 1.0
+    },
+    {
+      "x": 32.0,
+      "y": 21.0,
+      "gap": 5.0
+    },
+    {
+      "x": 19.4,
+      "y": 21.0,
+      "gap": -3.0
+    },
+    {
+      "x": 27.9,
+      "y": 20.0,
+      "gap": -2.0
+    },
+    {
+      "x": 42.3,
+      "y": 19.0,
+      "gap": -5.0
+    },
+    {
+      "x": 43.1,
+      "y": 19.0,
+      "gap": -1.0
+    },
+    {
+      "x": 41.1,
+      "y": 19.0,
+      "gap": -1.0
+    },
+    {
+      "x": 17.6,
+      "y": 19.0,
+      "gap": -1.0
+    },
+    {
+      "x": 33.8,
+      "y": 18.0,
+      "gap": 0.0
+    },
+    {
+      "x": 31.0,
+      "y": 18.0,
+      "gap": 0.0
+    },
+    {
+      "x": 38.7,
+      "y": 15.0,
+      "gap": 1.0
+    },
+    {
+      "x": 19.6,
+      "y": 14.0,
+      "gap": 2.0
+    },
+    {
+      "x": 12.2,
+      "y": 14.0,
+      "gap": 2.0
+    },
+    {
+      "x": 42.8,
+      "y": 14.0,
+      "gap": 0.0
+    },
+    {
+      "x": 7.0,
+      "y": 14.0,
+      "gap": -10.0
+    },
+    {
+      "x": 45.0,
+      "y": 13.0,
+      "gap": -13.0
+    },
+    {
+      "x": 34.5,
+      "y": 11.0,
+      "gap": 1.0
+    },
+    {
+      "x": 10.7,
+      "y": 8.0,
+      "gap": 0.0
+    },
+    {
+      "x": 29.1,
+      "y": 6.0,
+      "gap": 2.0
+    },
+    {
+      "x": 1.8,
+      "y": 3.0,
+      "gap": -3.0
+    },
+    {
+      "x": 2.9,
+      "y": 2.0,
+      "gap": -2.0
+    },
+    {
+      "x": 10.5,
+      "y": 1.0,
+      "gap": -1.0
+    }
+  ],
+  "watch_list": [
+    {
+      "reg": "242AJ0503",
+      "name": "VIDHYA J",
+      "grade": 13.0,
+      "tsd": 13.0,
+      "cc": 0.0,
+      "issue": "TSD >> CC \u2014 focus Clocks & Calendar"
+    },
+    {
+      "reg": "242AA2443",
+      "name": "VISHNUPRASATH S",
+      "grade": 14.0,
+      "tsd": 12.0,
+      "cc": 2.0,
+      "issue": "TSD >> CC \u2014 focus Clocks & Calendar"
+    },
+    {
+      "reg": "242AJ0442",
+      "name": "ABIKSHA K",
+      "grade": 19.0,
+      "tsd": 12.0,
+      "cc": 7.0,
+      "issue": "TSD >> CC \u2014 focus Clocks & Calendar"
+    },
+    {
+      "reg": "242AB0242",
+      "name": "SWETHA V",
+      "grade": 21.0,
+      "tsd": 8.0,
+      "cc": 13.0,
+      "issue": "CC >> TSD \u2014 focus Time, Speed & Distance"
+    },
+    {
+      "reg": "242AA2319",
+      "name": "AKSHAYA R",
+      "grade": 23.0,
+      "tsd": 9.0,
+      "cc": 14.0,
+      "issue": "CC >> TSD \u2014 focus Time, Speed & Distance"
+    },
+    {
+      "reg": "242AB0194",
+      "name": "DHARANEESWARAN P",
+      "grade": 23.0,
+      "tsd": 9.0,
+      "cc": 14.0,
+      "issue": "CC >> TSD \u2014 focus Time, Speed & Distance"
+    },
+    {
+      "reg": "242AB0241",
+      "name": "SURYA PRANESH T",
+      "grade": 23.0,
+      "tsd": 9.0,
+      "cc": 14.0,
+      "issue": "CC >> TSD \u2014 focus Time, Speed & Distance"
+    }
+  ],
+  "flags": {
+    "cc_zero": 4,
+    "zero_topic_short": "CC",
+    "rush_attempts": 2,
+    "rush_low": 2,
+    "critical": 11,
+    "topic_imbalance": 7
+  },
+  "insights": {
+    "stronger_topic": "Clocks & Calendar",
+    "stronger_count": 53,
+    "weaker_topic": "Time, Speed & Distance",
+    "weaker_mean": 10.59,
+    "weaker_count": 21,
+    "topic_gap_pts": 0.59,
+    "ad_attempt_rate": 21.1,
+    "ad_not_attempted": 15
+  }
+}

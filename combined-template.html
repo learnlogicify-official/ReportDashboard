@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>KPRCAS 6-Day Series — Combined Analysis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+:root{--bg:#f4f6fb;--surface:#fff;--surface2:#f8fafc;--border:#e2e8f0;--text:#0f172a;--muted:#64748b;--accent:#4f46e5;--accent-soft:#eef2ff;--green:#059669;--green-soft:#ecfdf5;--amber:#d97706;--amber-soft:#fffbeb;--red:#dc2626;--red-soft:#fef2f2;--radius:12px;--shadow:0 1px 3px rgba(15,23,42,.06),0 4px 16px rgba(15,23,42,.04)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.55;min-height:100vh}
+.mono{font-family:'JetBrains Mono',monospace;font-size:.85em}
+.header{background:linear-gradient(135deg,#1e1b4b 0%,#4f46e5 50%,#6366f1 100%);color:#fff;padding:28px 32px 0}
+.header-inner{max-width:1280px;margin:0 auto}
+.header h1{font-size:1.65rem;font-weight:700}
+.header .meta{opacity:.85;font-size:.9rem;margin-top:6px}
+.header .meta span{margin-right:16px}
+.day-switch{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+.day-switch a{color:#fff;opacity:.9;text-decoration:none;font-size:.85rem;padding:6px 12px;border-radius:6px;background:rgba(255,255,255,.15)}
+.day-switch a.active{background:#fff;color:var(--accent);opacity:1;font-weight:600}
+.nav{max-width:1280px;margin:20px auto 0;display:flex;gap:4px;flex-wrap:wrap;background:rgba(255,255,255,.12);border-radius:10px;padding:4px;width:fit-content}
+.nav button{background:transparent;border:none;color:rgba(255,255,255,.75);padding:10px 18px;border-radius:8px;cursor:pointer;font-family:inherit;font-size:.875rem;font-weight:500}
+.nav button.active{background:#fff;color:var(--accent)}
+.main{max-width:1280px;margin:0 auto;padding:24px 32px 48px}
+.panel{display:none}.panel.active{display:block}
+.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-bottom:24px}
+.kpi{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.kpi .val{font-size:1.65rem;font-weight:700;color:var(--accent)}
+.kpi .val.green{color:var(--green)}.kpi .val.amber{color:var(--amber)}.kpi .val.red{color:var(--red)}
+.kpi .lbl{font-size:.78rem;color:var(--muted);margin-top:4px;font-weight:500}
+.kpi .sub{font-size:.72rem;color:var(--muted);margin-top:2px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:22px 24px;box-shadow:var(--shadow);margin-bottom:20px}
+.card h2{font-size:1rem;font-weight:600;margin-bottom:4px}
+.card .desc{font-size:.8rem;color:var(--muted);margin-bottom:16px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:900px){.grid2{grid-template-columns:1fr}}
+.insight-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-bottom:24px}
+.insight{border-radius:var(--radius);padding:16px 18px;border:1px solid var(--border);font-size:.875rem}
+.insight.info{background:var(--accent-soft);border-color:#c7d2fe}
+.insight.warn{background:var(--amber-soft);border-color:#fde68a}
+.insight.danger{background:var(--red-soft);border-color:#fecaca}
+.insight.success{background:var(--green-soft);border-color:#a7f3d0}
+.insight strong{display:block;margin-bottom:4px;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.82rem}
+th{text-align:left;padding:10px 12px;color:var(--muted);font-weight:600;font-size:.72rem;text-transform:uppercase;border-bottom:2px solid var(--border);background:var(--surface2)}
+td{padding:10px 12px;border-bottom:1px solid var(--border)}
+tr:hover td{background:var(--surface2)}
+.badge-pill{display:inline-block;padding:2px 8px;border-radius:99px;font-size:.7rem;font-weight:600;background:var(--accent-soft);color:var(--accent)}
+.score-high{color:var(--green);font-weight:700}
+.score-low{color:var(--red);font-weight:700}
+.score-miss{color:var(--muted)}
+.search{width:100%;max-width:320px;padding:10px 14px;border:1px solid var(--border);border-radius:8px;font-family:inherit;margin-bottom:14px;font-size:.875rem}
+.chart-box{position:relative;height:280px}
+.chart-box.sm{height:220px}
+.chart-box.lg{height:340px}
+.day-link{color:var(--accent);text-decoration:none;font-weight:600}
+.day-link:hover{text-decoration:underline}
+footer{text-align:center;padding:24px;color:var(--muted);font-size:.75rem}
+footer a{color:inherit}
+</style>
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <h1>KPRCAS 6-Day Series — Combined Analysis</h1>
+    <p class="meta"><span>126 students · 6 assessments</span><span>1–6 June 2026</span><span>30 marks per day</span></p>
+    <p class="day-switch">
+      <a href="/combined/" class="active">Combined</a>
+      <a href="/day1/">Day 1</a><a href="/day2/">Day 2</a><a href="/day3/">Day 3</a>
+      <a href="/day4/">Day 4</a><a href="/day5/">Day 5</a><a href="/day6/">Day 6</a>
+      <a href="/">Home</a>
+    </p>
+    <nav class="nav" id="nav">
+      <button class="active" data-panel="overview">Overview</button>
+      <button data-panel="days">Day Comparison</button>
+      <button data-panel="programs">Programs</button>
+      <button data-panel="students">Student Journey</button>
+      <button data-panel="insights">Insights</button>
+    </nav>
+  </div>
+</header>
+<main class="main">
+<section class="panel active" id="overview">
+  <div class="kpi-grid" id="kpi-overview"></div>
+  <div class="insight-grid" id="insight-cards"></div>
+  <div class="grid2">
+    <div class="card"><h2>Mean score by day</h2><p class="desc">Class average out of 30 across the series</p><div class="chart-box"><canvas id="chartDayMean"></canvas></div></div>
+    <div class="card"><h2>Completion rate by day</h2><p class="desc">% of enrolled cohort who finished each assessment</p><div class="chart-box"><canvas id="chartDayCompletion"></canvas></div></div>
+  </div>
+  <div class="card"><h2>Participation depth</h2><p class="desc">How many assessments each student completed (out of 6)</p><div class="chart-box sm"><canvas id="chartParticipation"></canvas></div></div>
+</section>
+
+<section class="panel" id="days">
+  <div class="card"><h2>Day-by-day summary</h2><p class="desc">Click day to open individual dashboard</p><div class="table-wrap"><table id="days-table"><thead><tr>
+    <th>Day</th><th>Date</th><th>Topics</th><th>Completed</th><th>Rate</th><th>Mean</th><th>Median</th><th>≥50%</th><th>≥80%</th><th></th>
+  </tr></thead><tbody></tbody></table></div></div>
+  <div class="grid2">
+    <div class="card"><h2>Score trend</h2><p class="desc">Mean vs median per day</p><div class="chart-box"><canvas id="chartTrend"></canvas></div></div>
+    <div class="card"><h2>Finisher count trend</h2><p class="desc">Absolute participation per day</p><div class="chart-box"><canvas id="chartFinishers"></canvas></div></div>
+  </div>
+</section>
+
+<section class="panel" id="programs">
+  <div class="card"><h2>Program attempt rate across series</h2><p class="desc">Completion % by batch (AA, AB, AD, AJ) for each day</p><div class="chart-box lg"><canvas id="chartProgAttempt"></canvas></div></div>
+  <div class="card"><h2>Program average score across series</h2><p class="desc">Mean score /30 by batch for each day</p><div class="chart-box lg"><canvas id="chartProgScore"></canvas></div></div>
+  <div class="card"><h2>Program series summary</h2><div class="table-wrap"><table id="prog-table"><thead><tr>
+    <th>Batch</th><th>Students</th><th>All 6 days</th><th>Series avg</th><th>D1</th><th>D2</th><th>D3</th><th>D4</th><th>D5</th><th>D6</th>
+  </tr></thead><tbody></tbody></table></div></div>
+</section>
+
+<section class="panel" id="students">
+  <div class="grid2">
+    <div class="card"><h2>Top performers (all 6 days)</h2><p class="desc">Students who completed every assessment, ranked by series average</p><div class="table-wrap"><table id="tableAllSix"><thead><tr>
+      <th>#</th><th>Register</th><th>Name</th><th>Batch</th><th>Avg</th><th>D1</th><th>D2</th><th>D3</th><th>D4</th><th>D5</th><th>D6</th>
+    </tr></thead><tbody></tbody></table></div></div>
+    <div class="card"><h2>Top overall (≥3 days)</h2><p class="desc">Best series averages among students with 3+ completions</p><div class="table-wrap"><table id="tableTop"><thead><tr>
+      <th>#</th><th>Register</th><th>Name</th><th>Days</th><th>Avg</th><th>Total</th>
+    </tr></thead><tbody></tbody></table></div></div>
+  </div>
+  <div class="grid2">
+    <div class="card"><h2>Improving trajectory</h2><p class="desc">Second half of attempts avg ≥3 pts above first half</p><div class="table-wrap"><table id="tableImproving"><thead><tr><th>Register</th><th>Name</th><th>Days</th><th>Avg</th><th>Gain</th></tr></thead><tbody></tbody></table></div></div>
+    <div class="card"><h2>Declining trajectory</h2><p class="desc">Second half avg ≥3 pts below first half</p><div class="table-wrap"><table id="tableDeclining"><thead><tr><th>Register</th><th>Name</th><th>Days</th><th>Avg</th><th>Drop</th></tr></thead><tbody></tbody></table></div></div>
+  </div>
+  <div class="card">
+    <h2>Low participation — needs follow-up</h2>
+    <input type="text" class="search" id="searchMissing" placeholder="Search register or name…"/>
+    <div class="table-wrap"><table id="tableMissing"><thead><tr><th>Register</th><th>Name</th><th>Batch</th><th>Days done</th><th>Missing days</th><th>Avg (attempted)</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<section class="panel" id="insights">
+  <div class="insight-grid" id="action-insights"></div>
+  <div class="card"><h2>Key metrics</h2><div class="table-wrap"><table id="stats-table"><tbody></tbody></table></div></div>
+</section>
+</main>
+<footer>KPRCAS 6-Day Combined Analysis · <a href="/">Home</a> · <a href="/day1/">Day 1</a> · <a href="/day6/">Day 6</a></footer>
+
+<script>
+const D = {{DATA_JSON}};
+const S = D.series;
+const days = D.days;
+const ins = D.insights;
+
+Chart.defaults.font.family = "'DM Sans', system-ui, sans-serif";
+Chart.defaults.color = '#64748b';
+const accent = '#4f46e5';
+
+document.querySelectorAll('.nav button').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.nav button').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById(btn.dataset.panel).classList.add('active');
+  });
+});
+
+function mkChart(id, cfg) { const el = document.getElementById(id); return el ? new Chart(el, cfg) : null; }
+
+document.getElementById('kpi-overview').innerHTML = [
+  [S.cohort_size, 'Cohort size', 'Enrolled across all days', ''],
+  [S.students_all_six, 'Completed all 6', S.all_six_pct + '% of cohort · avg ' + S.all_six_avg + '/30', 'green'],
+  [S.series_mean, 'Series mean', 'Avg class score across days', ''],
+  [S.series_completion_avg + '%', 'Avg completion', 'Mean daily attempt rate', ''],
+  [S.total_assessments, 'Total finishes', 'Across 6 assessments', ''],
+  [S.students_attempted, 'Unique attempters', 'At least 1 day', ''],
+  [days[0].finished - days[days.length-1].finished, 'Participation drop', 'Day 1 → Day 6 finishers', 'amber'],
+  [S.cohort_size - S.students_all_six, 'Incomplete series', 'Missed ≥1 day', 'red']
+].map(([v,l,sub,cls]) => `<div class="kpi"><div class="val ${cls}">${v}</div><div class="lbl">${l}</div><div class="sub">${sub}</div></div>`).join('');
+
+document.getElementById('insight-cards').innerHTML = `
+  <div class="insight success"><strong>Best scoring day</strong>Day ${ins.best_day} — mean ${ins.best_day_mean}/30. Weakest: Day ${ins.worst_day} (${ins.worst_day_mean}/30).</div>
+  <div class="insight warn"><strong>Participation</strong>Best completion Day ${ins.best_completion_day} (${ins.best_completion_rate}%). Lowest Day ${ins.worst_completion_day} (${ins.worst_completion_rate}%). Drop of ${ins.participation_drop} finishers from Day 1 to Day 6.</div>
+  <div class="insight info"><strong>All-6 completers</strong>${S.students_all_six} students (${S.all_six_pct}%) finished every assessment. Their series average is ${S.all_six_avg}/30.</div>
+  <div class="insight danger"><strong>Follow-up needed</strong>${S.cohort_size - S.students_all_six} students missed at least one day. ${D.missing.length}+ with sparse attendance need outreach.</div>
+`;
+
+const dayLabels = days.map(d => 'Day ' + d.day);
+mkChart('chartDayMean', { type: 'line', data: { labels: dayLabels, datasets: [{ label: 'Mean /30', data: days.map(d=>d.mean), borderColor: accent, backgroundColor: 'rgba(79,70,229,.1)', fill: true, tension: .3, pointRadius: 6 }] }, options: { scales: { y: { min: 15, max: 30 } }, plugins: { legend: { display: false } } } });
+mkChart('chartDayCompletion', { type: 'bar', data: { labels: dayLabels, datasets: [{ label: 'Completion %', data: days.map(d=>d.completion_rate), backgroundColor: '#6366f1', borderRadius: 6 }] }, options: { scales: { y: { max: 100 } }, plugins: { legend: { display: false } } } });
+
+const funnel = D.participation_funnel.filter(f => f.days > 0);
+mkChart('chartParticipation', { type: 'bar', data: { labels: funnel.map(f=>f.days + ' days'), datasets: [{ data: funnel.map(f=>f.count), backgroundColor: funnel.map(f=>f.days===6?'#059669':f.days>=4?'#6366f1':'#f59e0b'), borderRadius: 6 }] }, options: { indexAxis: 'y', plugins: { legend: { display: false } } } });
+
+document.querySelector('#days-table tbody').innerHTML = days.map(d => `<tr>
+  <td><strong>Day ${d.day}</strong></td><td>${d.date}</td><td style="max-width:220px">${d.topics}</td>
+  <td>${d.finished}/126</td><td>${d.completion_rate}%</td><td>${d.mean}</td><td>${d.median}</td>
+  <td>${d.pass_50}</td><td>${d.pass_80}</td>
+  <td><a class="day-link" href="${d.link}">Open →</a></td>
+</tr>`).join('');
+
+mkChart('chartTrend', { type: 'line', data: { labels: dayLabels, datasets: [
+  { label: 'Mean', data: days.map(d=>d.mean), borderColor: accent, tension: .3 },
+  { label: 'Median', data: days.map(d=>d.median), borderColor: '#059669', tension: .3 }
+]}, options: { scales: { y: { min: 15, max: 30 } } } });
+mkChart('chartFinishers', { type: 'bar', data: { labels: dayLabels, datasets: [{ data: days.map(d=>d.finished), backgroundColor: '#818cf8', borderRadius: 6 }] }, options: { plugins: { legend: { display: false } } } });
+
+const progs = D.programs;
+const progColors = { AA: '#4f46e5', AB: '#059669', AD: '#d97706', AJ: '#dc2626' };
+const dayNums = [1,2,3,4,5,6];
+mkChart('chartProgAttempt', { type: 'line', data: { labels: dayLabels, datasets: progs.map(p => ({ label: 'Batch '+p.program, data: p.days.map(d=>d.attempt_rate), borderColor: progColors[p.program]||accent, tension: .3 })) } });
+mkChart('chartProgScore', { type: 'line', data: { labels: dayLabels, datasets: progs.map(p => ({ label: 'Batch '+p.program, data: p.days.map(d=>d.avg_grade), borderColor: progColors[p.program]||accent, tension: .3 })) }, options: { scales: { y: { min: 10, max: 30 } } } });
+
+document.querySelector('#prog-table tbody').innerHTML = progs.map(p => `<tr>
+  <td><span class="badge-pill">${p.program}</span></td><td>${p.students}</td><td>${p.all_six}</td><td>${p.series_avg}</td>
+  ${p.days.map(d => `<td>${d.avg_grade||'—'}</td>`).join('')}
+</tr>`).join('');
+
+function gradeCell(g) { return g != null ? `<td>${g}</td>` : `<td class="score-miss">—</td>`; }
+document.querySelector('#tableAllSix tbody').innerHTML = D.all_six_top.map((s,i) => `<tr>
+  <td>${i+1}</td><td class="mono">${s.reg}</td><td>${s.name}</td><td><span class="badge-pill">${s.program}</span></td>
+  <td class="score-high">${s.avg}</td>
+  ${dayNums.map(d => gradeCell(s.grades[d])).join('')}
+</tr>`).join('');
+
+document.querySelector('#tableTop tbody').innerHTML = D.top_series.map((s,i) => `<tr>
+  <td>${i+1}</td><td class="mono">${s.reg}</td><td>${s.name}</td><td>${s.days_done}/6</td>
+  <td class="score-high">${s.avg}</td><td>${s.total}</td>
+</tr>`).join('');
+
+document.querySelector('#tableImproving tbody').innerHTML = D.improving.map(s => `<tr><td class="mono">${s.reg}</td><td>${s.name}</td><td>${s.days_done}</td><td>${s.avg}</td><td class="score-high">+${s.gain}</td></tr>`).join('') || '<tr><td colspan="5">No strong improvers detected</td></tr>';
+document.querySelector('#tableDeclining tbody').innerHTML = D.declining.map(s => `<tr><td class="mono">${s.reg}</td><td>${s.name}</td><td>${s.days_done}</td><td>${s.avg}</td><td class="score-low">−${s.drop}</td></tr>`).join('') || '<tr><td colspan="5">No strong declines detected</td></tr>';
+
+document.querySelector('#tableMissing tbody').innerHTML = D.missing.map(s => `<tr data-search="${(s.reg+s.name).toLowerCase()}">
+  <td class="mono">${s.reg}</td><td>${s.name}</td><td><span class="badge-pill">${s.program}</span></td>
+  <td>${s.days_done}/6</td><td>${s.missing_days.map(d=>'D'+d).join(', ')}</td>
+  <td>${s.avg||'—'}</td>
+</tr>`).join('');
+
+document.getElementById('searchMissing').addEventListener('input', e => {
+  const q = e.target.value.toLowerCase();
+  document.querySelectorAll('#tableMissing tbody tr').forEach(tr => { tr.style.display = tr.dataset.search.includes(q) ? '' : 'none'; });
+});
+
+document.getElementById('action-insights').innerHTML = `
+  <div class="insight danger"><strong>Priority 1 — Attendance decay</strong>Finishers dropped from ${days[0].finished} (Day 1) to ${days[days.length-1].finished} (Day 6). Re-engage ${S.cohort_size - S.students_all_six} students who didn't complete the full series.</div>
+  <div class="insight warn"><strong>Priority 2 — Day ${ins.worst_day} performance</strong>Lowest mean score (${ins.worst_day_mean}/30). Review question difficulty and conduct revision for that day's topics.</div>
+  <div class="insight info"><strong>Priority 3 — Consistent performers</strong>${S.students_all_six} students completed all 6 days. Use them as peer mentors; series avg ${S.all_six_avg}/30.</div>
+  <div class="insight success"><strong>Priority 4 — Day ${ins.best_day} benchmark</strong>Highest mean (${ins.best_day_mean}/30). Analyse what worked — timing, topic mix, or student readiness.</div>
+`;
+
+document.querySelector('#stats-table tbody').innerHTML = [
+  ['Cohort size', S.cohort_size],
+  ['Students with ≥1 attempt', S.students_attempted],
+  ['Completed all 6 days', `${S.students_all_six} (${S.all_six_pct}%)`],
+  ['All-6 completers avg', `${S.all_six_avg}/30`],
+  ['Series mean (daily avg)', `${S.series_mean}/30`],
+  ['Series completion avg', `${S.series_completion_avg}%`],
+  ['Total assessment finishes', S.total_assessments],
+  ['Best day (mean)', `Day ${ins.best_day} — ${ins.best_day_mean}/30`],
+  ['Worst day (mean)', `Day ${ins.worst_day} — ${ins.worst_day_mean}/30`],
+  ['Participation drop D1→D6', ins.participation_drop + ' students'],
+  ['Improving trajectories', D.improving.length],
+  ['Declining trajectories', D.declining.length],
+].map(([k,v]) => `<tr><td style="font-weight:600;width:45%">${k}</td><td>${v}</td></tr>`).join('');
+</script>
+</body>
+</html>

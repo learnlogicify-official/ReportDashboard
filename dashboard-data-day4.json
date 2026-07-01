@@ -1,0 +1,1857 @@
+{
+  "meta": {
+    "day": 4,
+    "date": "4 June 2026",
+    "topic1_name": "Probability",
+    "topic2_name": "Order and Ranking",
+    "topic1_short": "PROB",
+    "topic2_short": "OR",
+    "topics_line": "Probability (10) \u00b7 Order and Ranking (10) \u00b7 Data Sufficiency (10)",
+    "source_file": "KPRCAS - Day 4 - Assessment Report.xlsx",
+    "topic_count": 3,
+    "topic_max": 10,
+    "topic3_name": "Data Sufficiency",
+    "topic3_short": "DS"
+  },
+  "summary": {
+    "total": 126,
+    "finished": 102,
+    "not_attempted": 24,
+    "completion_rate": 81.0,
+    "grade_mean": 23.53,
+    "grade_median": 25.0,
+    "grade_std": 4.27,
+    "grade_max": 29.0,
+    "tsd_mean": 9.23,
+    "cc_mean": 8.93,
+    "tsd_pct": 92.3,
+    "cc_pct": 89.3,
+    "duration_mean": 21.6,
+    "duration_median": 17.5,
+    "corr_grade_dur": 0.12,
+    "corr_tsd_cc": 0.701,
+    "q25": 22.0,
+    "q75": 26.0,
+    "pass_50": 98,
+    "pass_80": 67,
+    "br_mean": 5.37,
+    "br_pct": 53.7
+  },
+  "bands": {
+    "Good": 48,
+    "Average": 22,
+    "Excellent": 19,
+    "Below Average": 9,
+    "Critical": 4
+  },
+  "band_order": [
+    "Excellent",
+    "Good",
+    "Average",
+    "Below Average",
+    "Critical"
+  ],
+  "band_colors": {
+    "Excellent": "#22c55e",
+    "Good": "#3b82f6",
+    "Average": "#94a3b8",
+    "Below Average": "#f59e0b",
+    "Critical": "#ef4444"
+  },
+  "thresholds": [
+    {
+      "threshold": 15,
+      "count": 98,
+      "pct": 96.1
+    },
+    {
+      "threshold": 18,
+      "count": 95,
+      "pct": 93.1
+    },
+    {
+      "threshold": 21,
+      "count": 84,
+      "pct": 82.4
+    },
+    {
+      "threshold": 24,
+      "count": 67,
+      "pct": 65.7
+    },
+    {
+      "threshold": 27,
+      "count": 19,
+      "pct": 18.6
+    }
+  ],
+  "status": [
+    {
+      "label": "Completed",
+      "value": 102
+    },
+    {
+      "label": "Not Attempted",
+      "value": 24
+    }
+  ],
+  "grade_hist": {
+    "29": 2,
+    "28": 4,
+    "27": 13,
+    "26": 19,
+    "25": 17,
+    "24": 12,
+    "23": 8,
+    "22": 6,
+    "21": 3,
+    "20": 5,
+    "19": 4,
+    "18": 2,
+    "16": 1,
+    "15": 2,
+    "14": 1,
+    "10": 1,
+    "9": 1,
+    "2": 1
+  },
+  "tsd_dist": {
+    "0": 0,
+    "1": 0,
+    "2": 1,
+    "3": 0,
+    "4": 1,
+    "5": 1,
+    "6": 2,
+    "7": 5,
+    "8": 11,
+    "9": 15,
+    "10": 66
+  },
+  "cc_dist": {
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "3": 2,
+    "4": 2,
+    "5": 0,
+    "6": 4,
+    "7": 3,
+    "8": 9,
+    "9": 30,
+    "10": 51
+  },
+  "br_dist": {
+    "0": 4,
+    "1": 1,
+    "2": 2,
+    "3": 10,
+    "4": 9,
+    "5": 22,
+    "6": 24,
+    "7": 19,
+    "8": 9,
+    "9": 2,
+    "10": 0
+  },
+  "topic_compare": {
+    "tsd_stronger": 81,
+    "cc_stronger": 21,
+    "br_stronger": 0
+  },
+  "dur_performance": [
+    {
+      "dur_bucket": "10-20 min",
+      "avg_grade": 24.49,
+      "count": 51
+    },
+    {
+      "dur_bucket": "20-30 min",
+      "avg_grade": 24.19,
+      "count": 16
+    },
+    {
+      "dur_bucket": "30-40 min",
+      "avg_grade": 24.28,
+      "count": 18
+    },
+    {
+      "dur_bucket": "40+ min",
+      "avg_grade": 22.4,
+      "count": 10
+    },
+    {
+      "dur_bucket": "<10 min",
+      "avg_grade": 14.71,
+      "count": 7
+    }
+  ],
+  "hour_performance": [
+    {
+      "hour": 19,
+      "count": 60,
+      "avg": 24.4
+    },
+    {
+      "hour": 20,
+      "count": 39,
+      "avg": 22.18
+    },
+    {
+      "hour": 21,
+      "count": 3,
+      "avg": 23.67
+    }
+  ],
+  "programs": [
+    {
+      "program": "AA",
+      "enrolled": 44,
+      "finished": 39,
+      "not_attempted": 5,
+      "attempt_rate": 88.6,
+      "avg_grade": 23.23,
+      "avg_tsd": 9.26,
+      "avg_cc": 8.82,
+      "median_dur": 20.1,
+      "avg_br": 5.15
+    },
+    {
+      "program": "AB",
+      "enrolled": 29,
+      "finished": 26,
+      "not_attempted": 3,
+      "attempt_rate": 89.7,
+      "avg_grade": 23.85,
+      "avg_tsd": 9.04,
+      "avg_cc": 9.04,
+      "median_dur": 20.0,
+      "avg_br": 5.77
+    },
+    {
+      "program": "AD",
+      "enrolled": 19,
+      "finished": 11,
+      "not_attempted": 8,
+      "attempt_rate": 57.9,
+      "avg_grade": 22.64,
+      "avg_tsd": 9.45,
+      "avg_cc": 8.45,
+      "median_dur": 16.6,
+      "avg_br": 4.73
+    },
+    {
+      "program": "AJ",
+      "enrolled": 34,
+      "finished": 26,
+      "not_attempted": 8,
+      "attempt_rate": 76.5,
+      "avg_grade": 24.04,
+      "avg_tsd": 9.27,
+      "avg_cc": 9.19,
+      "median_dur": 14.9,
+      "avg_br": 5.58
+    }
+  ],
+  "top15": [
+    [
+      "242AA2372",
+      "MANJU BHARGAVI P",
+      29.0,
+      10.0,
+      10.0,
+      9.0,
+      "13 mins 54 secs",
+      "AA"
+    ],
+    [
+      "242AD0051",
+      "MOHAMED AJMAL M",
+      29.0,
+      10.0,
+      10.0,
+      9.0,
+      "10 mins 48 secs",
+      "AD"
+    ],
+    [
+      "242AB0186",
+      "ANUKIRUTHIKA J",
+      28.0,
+      10.0,
+      10.0,
+      8.0,
+      "15 mins 21 secs",
+      "AB"
+    ],
+    [
+      "242AJ0464",
+      "JANARTHANAN K",
+      28.0,
+      10.0,
+      10.0,
+      8.0,
+      "16 mins 59 secs",
+      "AJ"
+    ],
+    [
+      "242AA2354",
+      "KARISHMA N",
+      28.0,
+      10.0,
+      10.0,
+      8.0,
+      "25 mins 21 secs",
+      "AA"
+    ],
+    [
+      "242AA2417",
+      "SHOBIKA A",
+      28.0,
+      10.0,
+      10.0,
+      8.0,
+      "41 mins 54 secs",
+      "AA"
+    ],
+    [
+      "242AA2319",
+      "AKSHAYA R",
+      27.0,
+      10.0,
+      10.0,
+      7.0,
+      "17 mins 30 secs",
+      "AA"
+    ],
+    [
+      "242AJ0452",
+      "DHANUSH K",
+      27.0,
+      10.0,
+      10.0,
+      7.0,
+      "11 mins 44 secs",
+      "AJ"
+    ],
+    [
+      "242AB0200",
+      "ESHWARAN G R",
+      27.0,
+      10.0,
+      10.0,
+      7.0,
+      "21 mins 30 secs",
+      "AB"
+    ],
+    [
+      "242AA2356",
+      "KATHIR M S",
+      27.0,
+      10.0,
+      9.0,
+      8.0,
+      "13 mins 34 secs",
+      "AA"
+    ],
+    [
+      "242AA2362",
+      "KEERTHIVASAN T",
+      27.0,
+      9.0,
+      10.0,
+      8.0,
+      "17 mins 35 secs",
+      "AA"
+    ],
+    [
+      "242AD0047",
+      "KIRUBA S K",
+      27.0,
+      10.0,
+      10.0,
+      7.0,
+      "22 mins 58 secs",
+      "AD"
+    ],
+    [
+      "242AJ0484",
+      "NIKHIL K",
+      27.0,
+      10.0,
+      10.0,
+      7.0,
+      "13 mins 59 secs",
+      "AJ"
+    ],
+    [
+      "242AA2413",
+      "SARANYAN K",
+      27.0,
+      10.0,
+      9.0,
+      8.0,
+      "26 mins 13 secs",
+      "AA"
+    ],
+    [
+      "242AD0075",
+      "SIVASAKTHI K",
+      27.0,
+      10.0,
+      10.0,
+      7.0,
+      "45 mins",
+      "AD"
+    ]
+  ],
+  "bottom15": [
+    [
+      "242AJ0494",
+      "SHUBHAKARINI R",
+      2.0,
+      2.0,
+      0.0,
+      0.0,
+      "4 mins 38 secs",
+      "AJ"
+    ],
+    [
+      "242AB0221",
+      "MOHANA RAMAN A",
+      9.0,
+      4.0,
+      3.0,
+      2.0,
+      "5 mins 4 secs",
+      "AB"
+    ],
+    [
+      "242AD0036",
+      "ELAMARAN S S",
+      10.0,
+      7.0,
+      3.0,
+      0.0,
+      "8 mins 4 secs",
+      "AD"
+    ],
+    [
+      "242AD0027",
+      "ANAKHA SANTHOSH S",
+      14.0,
+      10.0,
+      4.0,
+      0.0,
+      "4 mins 43 secs",
+      "AD"
+    ],
+    [
+      "242AA2343",
+      "HARINI V",
+      15.0,
+      8.0,
+      4.0,
+      3.0,
+      "20 mins 5 secs",
+      "AA"
+    ],
+    [
+      "242AA2377",
+      "MOHAMED IRFAN S",
+      15.0,
+      6.0,
+      6.0,
+      3.0,
+      "14 mins 50 secs",
+      "AA"
+    ],
+    [
+      "242AA2386",
+      "NIVETHA A",
+      16.0,
+      5.0,
+      7.0,
+      4.0,
+      "41 mins 20 secs",
+      "AA"
+    ],
+    [
+      "242AA2391",
+      "PRAJNA P",
+      18.0,
+      7.0,
+      8.0,
+      3.0,
+      "45 mins 1 sec",
+      "AA"
+    ],
+    [
+      "242AA2405",
+      "RUBYSWEETLIN V",
+      18.0,
+      9.0,
+      6.0,
+      3.0,
+      "15 mins 27 secs",
+      "AA"
+    ],
+    [
+      "242AA2331",
+      "DEVAKI L",
+      19.0,
+      9.0,
+      6.0,
+      4.0,
+      "44 mins 59 secs",
+      "AA"
+    ],
+    [
+      "242AB0198",
+      "DINESHKUMAR K",
+      19.0,
+      6.0,
+      8.0,
+      5.0,
+      "16 mins 16 secs",
+      "AB"
+    ],
+    [
+      "242AA2387",
+      "OM PRANAVI S",
+      19.0,
+      10.0,
+      9.0,
+      0.0,
+      "8 mins 51 secs",
+      "AA"
+    ],
+    [
+      "242AD0078",
+      "SRINIDHI S",
+      19.0,
+      8.0,
+      7.0,
+      4.0,
+      "16 mins 39 secs",
+      "AD"
+    ],
+    [
+      "242AJ0454",
+      "DHARATHI G",
+      20.0,
+      8.0,
+      6.0,
+      6.0,
+      "34 mins 8 secs",
+      "AJ"
+    ],
+    [
+      "242AB0219",
+      "MADHUMITHA G",
+      20.0,
+      9.0,
+      7.0,
+      4.0,
+      "35 mins 55 secs",
+      "AB"
+    ]
+  ],
+  "scatter": [
+    {
+      "x": 13.9,
+      "y": 29.0,
+      "gap": 1.0
+    },
+    {
+      "x": 10.8,
+      "y": 29.0,
+      "gap": 1.0
+    },
+    {
+      "x": 15.3,
+      "y": 28.0,
+      "gap": 2.0
+    },
+    {
+      "x": 17.0,
+      "y": 28.0,
+      "gap": 2.0
+    },
+    {
+      "x": 25.4,
+      "y": 28.0,
+      "gap": 2.0
+    },
+    {
+      "x": 41.9,
+      "y": 28.0,
+      "gap": 2.0
+    },
+    {
+      "x": 17.5,
+      "y": 27.0,
+      "gap": 3.0
+    },
+    {
+      "x": 11.7,
+      "y": 27.0,
+      "gap": 3.0
+    },
+    {
+      "x": 21.5,
+      "y": 27.0,
+      "gap": 3.0
+    },
+    {
+      "x": 13.6,
+      "y": 27.0,
+      "gap": 2.0
+    },
+    {
+      "x": 17.6,
+      "y": 27.0,
+      "gap": 2.0
+    },
+    {
+      "x": 23.0,
+      "y": 27.0,
+      "gap": 3.0
+    },
+    {
+      "x": 14.0,
+      "y": 27.0,
+      "gap": 3.0
+    },
+    {
+      "x": 26.2,
+      "y": 27.0,
+      "gap": 2.0
+    },
+    {
+      "x": 45.0,
+      "y": 27.0,
+      "gap": 3.0
+    },
+    {
+      "x": 14.1,
+      "y": 27.0,
+      "gap": 3.0
+    },
+    {
+      "x": 33.6,
+      "y": 27.0,
+      "gap": 2.0
+    },
+    {
+      "x": 14.6,
+      "y": 27.0,
+      "gap": 3.0
+    },
+    {
+      "x": 36.1,
+      "y": 27.0,
+      "gap": 3.0
+    },
+    {
+      "x": 30.8,
+      "y": 26.0,
+      "gap": 4.0
+    },
+    {
+      "x": 9.9,
+      "y": 26.0,
+      "gap": 3.0
+    },
+    {
+      "x": 15.7,
+      "y": 26.0,
+      "gap": 4.0
+    },
+    {
+      "x": 11.4,
+      "y": 26.0,
+      "gap": 4.0
+    },
+    {
+      "x": 10.8,
+      "y": 26.0,
+      "gap": 3.0
+    },
+    {
+      "x": 23.3,
+      "y": 26.0,
+      "gap": 4.0
+    },
+    {
+      "x": 13.7,
+      "y": 26.0,
+      "gap": 4.0
+    },
+    {
+      "x": 17.2,
+      "y": 26.0,
+      "gap": 4.0
+    },
+    {
+      "x": 36.7,
+      "y": 26.0,
+      "gap": 4.0
+    },
+    {
+      "x": 27.8,
+      "y": 26.0,
+      "gap": 4.0
+    },
+    {
+      "x": 12.8,
+      "y": 26.0,
+      "gap": 3.0
+    },
+    {
+      "x": 18.5,
+      "y": 26.0,
+      "gap": 4.0
+    },
+    {
+      "x": 12.5,
+      "y": 26.0,
+      "gap": 3.0
+    },
+    {
+      "x": 13.1,
+      "y": 26.0,
+      "gap": 3.0
+    },
+    {
+      "x": 30.5,
+      "y": 26.0,
+      "gap": 4.0
+    },
+    {
+      "x": 19.2,
+      "y": 26.0,
+      "gap": 3.0
+    },
+    {
+      "x": 11.4,
+      "y": 26.0,
+      "gap": 4.0
+    },
+    {
+      "x": 32.4,
+      "y": 26.0,
+      "gap": 3.0
+    },
+    {
+      "x": 31.0,
+      "y": 26.0,
+      "gap": 4.0
+    },
+    {
+      "x": 24.0,
+      "y": 25.0,
+      "gap": 4.0
+    },
+    {
+      "x": 12.7,
+      "y": 25.0,
+      "gap": 5.0
+    },
+    {
+      "x": 15.2,
+      "y": 25.0,
+      "gap": 5.0
+    },
+    {
+      "x": 30.8,
+      "y": 25.0,
+      "gap": 4.0
+    },
+    {
+      "x": 27.5,
+      "y": 25.0,
+      "gap": 5.0
+    },
+    {
+      "x": 13.2,
+      "y": 25.0,
+      "gap": 5.0
+    },
+    {
+      "x": 34.8,
+      "y": 25.0,
+      "gap": 5.0
+    },
+    {
+      "x": 19.5,
+      "y": 25.0,
+      "gap": 4.0
+    },
+    {
+      "x": 11.4,
+      "y": 25.0,
+      "gap": 4.0
+    },
+    {
+      "x": 12.0,
+      "y": 25.0,
+      "gap": 4.0
+    },
+    {
+      "x": 22.2,
+      "y": 25.0,
+      "gap": 4.0
+    },
+    {
+      "x": 11.1,
+      "y": 25.0,
+      "gap": 5.0
+    },
+    {
+      "x": 17.0,
+      "y": 25.0,
+      "gap": 4.0
+    },
+    {
+      "x": 45.0,
+      "y": 25.0,
+      "gap": 5.0
+    },
+    {
+      "x": 43.7,
+      "y": 25.0,
+      "gap": 2.0
+    },
+    {
+      "x": 25.9,
+      "y": 25.0,
+      "gap": 4.0
+    },
+    {
+      "x": 12.2,
+      "y": 25.0,
+      "gap": 5.0
+    },
+    {
+      "x": 30.4,
+      "y": 24.0,
+      "gap": 5.0
+    },
+    {
+      "x": 22.1,
+      "y": 24.0,
+      "gap": 2.0
+    },
+    {
+      "x": 36.9,
+      "y": 24.0,
+      "gap": 5.0
+    },
+    {
+      "x": 12.8,
+      "y": 24.0,
+      "gap": 5.0
+    },
+    {
+      "x": 24.6,
+      "y": 24.0,
+      "gap": 6.0
+    },
+    {
+      "x": 11.2,
+      "y": 24.0,
+      "gap": 6.0
+    },
+    {
+      "x": 34.2,
+      "y": 24.0,
+      "gap": 2.0
+    },
+    {
+      "x": 13.1,
+      "y": 24.0,
+      "gap": 5.0
+    },
+    {
+      "x": 17.5,
+      "y": 24.0,
+      "gap": 6.0
+    },
+    {
+      "x": 34.5,
+      "y": 24.0,
+      "gap": 5.0
+    },
+    {
+      "x": 31.0,
+      "y": 24.0,
+      "gap": 3.0
+    },
+    {
+      "x": 16.8,
+      "y": 24.0,
+      "gap": 5.0
+    },
+    {
+      "x": 12.5,
+      "y": 23.0,
+      "gap": 7.0
+    },
+    {
+      "x": 17.1,
+      "y": 23.0,
+      "gap": 5.0
+    },
+    {
+      "x": 40.1,
+      "y": 23.0,
+      "gap": 1.0
+    },
+    {
+      "x": 17.9,
+      "y": 23.0,
+      "gap": 3.0
+    },
+    {
+      "x": 6.4,
+      "y": 23.0,
+      "gap": 7.0
+    },
+    {
+      "x": 13.7,
+      "y": 23.0,
+      "gap": 5.0
+    },
+    {
+      "x": 44.8,
+      "y": 23.0,
+      "gap": 5.0
+    },
+    {
+      "x": 35.9,
+      "y": 23.0,
+      "gap": 5.0
+    },
+    {
+      "x": 18.2,
+      "y": 22.0,
+      "gap": 3.0
+    },
+    {
+      "x": 27.2,
+      "y": 22.0,
+      "gap": 7.0
+    },
+    {
+      "x": 11.1,
+      "y": 22.0,
+      "gap": 7.0
+    },
+    {
+      "x": 10.8,
+      "y": 22.0,
+      "gap": 7.0
+    },
+    {
+      "x": 12.5,
+      "y": 22.0,
+      "gap": 6.0
+    },
+    {
+      "x": 11.4,
+      "y": 22.0,
+      "gap": 4.0
+    },
+    {
+      "x": 15.3,
+      "y": 21.0,
+      "gap": 5.0
+    },
+    {
+      "x": 11.1,
+      "y": 21.0,
+      "gap": 9.0
+    },
+    {
+      "x": 28.5,
+      "y": 21.0,
+      "gap": 3.0
+    },
+    {
+      "x": 34.1,
+      "y": 20.0,
+      "gap": 2.0
+    },
+    {
+      "x": 35.9,
+      "y": 20.0,
+      "gap": 5.0
+    },
+    {
+      "x": 22.1,
+      "y": 20.0,
+      "gap": 6.0
+    },
+    {
+      "x": 44.7,
+      "y": 20.0,
+      "gap": 7.0
+    },
+    {
+      "x": 30.9,
+      "y": 20.0,
+      "gap": 3.0
+    },
+    {
+      "x": 45.0,
+      "y": 19.0,
+      "gap": 5.0
+    },
+    {
+      "x": 16.3,
+      "y": 19.0,
+      "gap": 3.0
+    },
+    {
+      "x": 8.8,
+      "y": 19.0,
+      "gap": 10.0
+    },
+    {
+      "x": 16.6,
+      "y": 19.0,
+      "gap": 4.0
+    },
+    {
+      "x": 45.0,
+      "y": 18.0,
+      "gap": 5.0
+    },
+    {
+      "x": 15.4,
+      "y": 18.0,
+      "gap": 6.0
+    },
+    {
+      "x": 41.3,
+      "y": 16.0,
+      "gap": 3.0
+    },
+    {
+      "x": 20.1,
+      "y": 15.0,
+      "gap": 5.0
+    },
+    {
+      "x": 14.8,
+      "y": 15.0,
+      "gap": 3.0
+    },
+    {
+      "x": 4.7,
+      "y": 14.0,
+      "gap": 10.0
+    },
+    {
+      "x": 8.1,
+      "y": 10.0,
+      "gap": 7.0
+    },
+    {
+      "x": 5.1,
+      "y": 9.0,
+      "gap": 2.0
+    },
+    {
+      "x": 4.6,
+      "y": 2.0,
+      "gap": 2.0
+    }
+  ],
+  "watch_list": [
+    {
+      "reg": "242AD0036",
+      "name": "ELAMARAN S S",
+      "grade": 10.0,
+      "tsd": 7.0,
+      "cc": 3.0,
+      "br": 0.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AD0027",
+      "name": "ANAKHA SANTHOSH S",
+      "grade": 14.0,
+      "tsd": 10.0,
+      "cc": 4.0,
+      "br": 0.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2343",
+      "name": "HARINI V",
+      "grade": 15.0,
+      "tsd": 8.0,
+      "cc": 4.0,
+      "br": 3.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2377",
+      "name": "MOHAMED IRFAN S",
+      "grade": 15.0,
+      "tsd": 6.0,
+      "cc": 6.0,
+      "br": 3.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2386",
+      "name": "NIVETHA A",
+      "grade": 16.0,
+      "tsd": 5.0,
+      "cc": 7.0,
+      "br": 4.0,
+      "issue": "OR >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2405",
+      "name": "RUBYSWEETLIN V",
+      "grade": 18.0,
+      "tsd": 9.0,
+      "cc": 6.0,
+      "br": 3.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2391",
+      "name": "PRAJNA P",
+      "grade": 18.0,
+      "tsd": 7.0,
+      "cc": 8.0,
+      "br": 3.0,
+      "issue": "OR >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AD0078",
+      "name": "SRINIDHI S",
+      "grade": 19.0,
+      "tsd": 8.0,
+      "cc": 7.0,
+      "br": 4.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2387",
+      "name": "OM PRANAVI S",
+      "grade": 19.0,
+      "tsd": 10.0,
+      "cc": 9.0,
+      "br": 0.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AB0198",
+      "name": "DINESHKUMAR K",
+      "grade": 19.0,
+      "tsd": 6.0,
+      "cc": 8.0,
+      "br": 5.0,
+      "issue": "OR >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2331",
+      "name": "DEVAKI L",
+      "grade": 19.0,
+      "tsd": 9.0,
+      "cc": 6.0,
+      "br": 4.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2396",
+      "name": "PRIYADHARSHINI M",
+      "grade": 20.0,
+      "tsd": 9.0,
+      "cc": 9.0,
+      "br": 2.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2379",
+      "name": "MIRUTHULAA K",
+      "grade": 20.0,
+      "tsd": 8.0,
+      "cc": 9.0,
+      "br": 3.0,
+      "issue": "OR >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AB0219",
+      "name": "MADHUMITHA G",
+      "grade": 20.0,
+      "tsd": 9.0,
+      "cc": 7.0,
+      "br": 4.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2437",
+      "name": "VIJAYADHARSHINI S",
+      "grade": 20.0,
+      "tsd": 7.0,
+      "cc": 8.0,
+      "br": 5.0,
+      "issue": "OR >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2383",
+      "name": "NAVEENA B",
+      "grade": 21.0,
+      "tsd": 8.0,
+      "cc": 8.0,
+      "br": 5.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AJ0461",
+      "name": "HARIPRASATH N",
+      "grade": 21.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 1.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AJ0442",
+      "name": "ABIKSHA K",
+      "grade": 21.0,
+      "tsd": 8.0,
+      "cc": 9.0,
+      "br": 4.0,
+      "issue": "OR >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AB0194",
+      "name": "DHARANEESWARAN P",
+      "grade": 22.0,
+      "tsd": 7.0,
+      "cc": 9.0,
+      "br": 6.0,
+      "issue": "OR >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2339",
+      "name": "GOKUL S S",
+      "grade": 22.0,
+      "tsd": 10.0,
+      "cc": 9.0,
+      "br": 3.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AB0224",
+      "name": "NAVEEN KUMAR V",
+      "grade": 22.0,
+      "tsd": 10.0,
+      "cc": 9.0,
+      "br": 3.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2414",
+      "name": "SARADA DEVI S",
+      "grade": 22.0,
+      "tsd": 10.0,
+      "cc": 8.0,
+      "br": 4.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2438",
+      "name": "VIJAYA DHARSINI M",
+      "grade": 22.0,
+      "tsd": 8.0,
+      "cc": 9.0,
+      "br": 5.0,
+      "issue": "OR >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2382",
+      "name": "NAVEENA K",
+      "grade": 22.0,
+      "tsd": 10.0,
+      "cc": 9.0,
+      "br": 3.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AJ0505",
+      "name": "VINITHA M",
+      "grade": 23.0,
+      "tsd": 8.0,
+      "cc": 10.0,
+      "br": 5.0,
+      "issue": "OR >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AB0244",
+      "name": "VAISHNAVI V",
+      "grade": 23.0,
+      "tsd": 8.0,
+      "cc": 10.0,
+      "br": 5.0,
+      "issue": "OR >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AJ0497",
+      "name": "SOWMIYA M",
+      "grade": 23.0,
+      "tsd": 10.0,
+      "cc": 8.0,
+      "br": 5.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2381",
+      "name": "NAREN V",
+      "grade": 23.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 3.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AJ0470",
+      "name": "KOWSIKA K",
+      "grade": 23.0,
+      "tsd": 8.0,
+      "cc": 9.0,
+      "br": 6.0,
+      "issue": "OR >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2341",
+      "name": "GOWTHAM S",
+      "grade": 23.0,
+      "tsd": 10.0,
+      "cc": 8.0,
+      "br": 5.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AD0038",
+      "name": "GOWSIK A K",
+      "grade": 23.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 3.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AJ0446",
+      "name": "BALA GAYATHRI S",
+      "grade": 24.0,
+      "tsd": 10.0,
+      "cc": 9.0,
+      "br": 5.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AB0205",
+      "name": "INDHUMATHI P",
+      "grade": 24.0,
+      "tsd": 10.0,
+      "cc": 9.0,
+      "br": 5.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2359",
+      "name": "KAVINAYA J",
+      "grade": 24.0,
+      "tsd": 10.0,
+      "cc": 9.0,
+      "br": 5.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AB0214",
+      "name": "KOWSALYA T",
+      "grade": 24.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 4.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2443",
+      "name": "VISHNUPRASATH S",
+      "grade": 24.0,
+      "tsd": 10.0,
+      "cc": 9.0,
+      "br": 5.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AB0231",
+      "name": "RAKSHAYA C",
+      "grade": 24.0,
+      "tsd": 10.0,
+      "cc": 9.0,
+      "br": 5.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AD0065",
+      "name": "SAMEERA H",
+      "grade": 24.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 4.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2416",
+      "name": "SIVADHARSHINI S",
+      "grade": 24.0,
+      "tsd": 10.0,
+      "cc": 9.0,
+      "br": 5.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AB0241",
+      "name": "SURYA PRANESH T",
+      "grade": 24.0,
+      "tsd": 9.0,
+      "cc": 9.0,
+      "br": 6.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AB0228",
+      "name": "PRATHAP D",
+      "grade": 24.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 4.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AJ0506",
+      "name": "VISHNU PRASAD V",
+      "grade": 25.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 5.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2431",
+      "name": "VAISHNAVI C",
+      "grade": 25.0,
+      "tsd": 10.0,
+      "cc": 9.0,
+      "br": 6.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AD0060",
+      "name": "RAGUL H",
+      "grade": 25.0,
+      "tsd": 10.0,
+      "cc": 9.0,
+      "br": 6.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2400",
+      "name": "REVATHI T",
+      "grade": 25.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 5.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2345",
+      "name": "HARISHMITHA K",
+      "grade": 25.0,
+      "tsd": 10.0,
+      "cc": 9.0,
+      "br": 6.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AJ0468",
+      "name": "KAVYASRI S",
+      "grade": 25.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 5.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AD0045",
+      "name": "KEERTHIKA N",
+      "grade": 25.0,
+      "tsd": 9.0,
+      "cc": 10.0,
+      "br": 6.0,
+      "issue": "OR >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AB0212",
+      "name": "KIRUTHICKRAJ S",
+      "grade": 25.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 5.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AJ0469",
+      "name": "KISHORE KUMAR R",
+      "grade": 25.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 5.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2355",
+      "name": "KARTHIKEYAN K",
+      "grade": 25.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 5.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2380",
+      "name": "NANTHAKISHOORE K",
+      "grade": 25.0,
+      "tsd": 10.0,
+      "cc": 9.0,
+      "br": 6.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AB0225",
+      "name": "NAVEEN KUMAR M",
+      "grade": 25.0,
+      "tsd": 10.0,
+      "cc": 9.0,
+      "br": 6.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AJ0486",
+      "name": "NITHISH T",
+      "grade": 25.0,
+      "tsd": 9.0,
+      "cc": 10.0,
+      "br": 6.0,
+      "issue": "OR >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AB0226",
+      "name": "PAVYA K",
+      "grade": 25.0,
+      "tsd": 10.0,
+      "cc": 9.0,
+      "br": 6.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2393",
+      "name": "PRANESH M",
+      "grade": 25.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 5.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AJ0475",
+      "name": "MALARVIZHI K",
+      "grade": 25.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 5.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AJ0485",
+      "name": "NITHARSHANA B",
+      "grade": 26.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 6.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AJ0448",
+      "name": "BRINDHA P",
+      "grade": 26.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 6.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AB0196",
+      "name": "DHARSHINI V",
+      "grade": 26.0,
+      "tsd": 9.0,
+      "cc": 10.0,
+      "br": 7.0,
+      "issue": "OR >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AB0199",
+      "name": "EBINEZER C",
+      "grade": 26.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 6.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AD0037",
+      "name": "GOPALAKRISHNAN P",
+      "grade": 26.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 6.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AB0204",
+      "name": "HARIPRASANTH S",
+      "grade": 26.0,
+      "tsd": 9.0,
+      "cc": 10.0,
+      "br": 7.0,
+      "issue": "OR >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AB0206",
+      "name": "KALAIVANI K",
+      "grade": 26.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 6.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AJ0477",
+      "name": "MIDUN SHANKAR K",
+      "grade": 26.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 6.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2389",
+      "name": "PAVITHRA A",
+      "grade": 26.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 6.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AB0233",
+      "name": "RITHIKA M",
+      "grade": 26.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 6.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2402",
+      "name": "RITHANYA S J",
+      "grade": 26.0,
+      "tsd": 9.0,
+      "cc": 10.0,
+      "br": 7.0,
+      "issue": "OR >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AB0234",
+      "name": "SABARISH V",
+      "grade": 26.0,
+      "tsd": 10.0,
+      "cc": 9.0,
+      "br": 7.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AJ0498",
+      "name": "SOWNDARYA J R",
+      "grade": 26.0,
+      "tsd": 9.0,
+      "cc": 10.0,
+      "br": 7.0,
+      "issue": "OR >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2428",
+      "name": "THARRIKA K",
+      "grade": 26.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 6.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2433",
+      "name": "VEERA KUMAR N",
+      "grade": 26.0,
+      "tsd": 10.0,
+      "cc": 9.0,
+      "br": 7.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AJ0503",
+      "name": "VIDHYA J",
+      "grade": 26.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 6.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2439",
+      "name": "VIJAYALATHA S",
+      "grade": 26.0,
+      "tsd": 9.0,
+      "cc": 10.0,
+      "br": 7.0,
+      "issue": "OR >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2441",
+      "name": "VISALI K",
+      "grade": 26.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 6.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AJ0491",
+      "name": "REVATHI P",
+      "grade": 26.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 6.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AJ0452",
+      "name": "DHANUSH K",
+      "grade": 27.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 7.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AB0200",
+      "name": "ESHWARAN G R",
+      "grade": 27.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 7.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AD0047",
+      "name": "KIRUBA S K",
+      "grade": 27.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 7.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AJ0502",
+      "name": "UDAYAKEERTHI K",
+      "grade": 27.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 7.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AD0075",
+      "name": "SIVASAKTHI K",
+      "grade": 27.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 7.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AJ0499",
+      "name": "SRIDHAR S",
+      "grade": 27.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 7.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AJ0501",
+      "name": "THARNIKA SRI V",
+      "grade": 27.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 7.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AJ0484",
+      "name": "NIKHIL K",
+      "grade": 27.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 7.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    },
+    {
+      "reg": "242AA2319",
+      "name": "AKSHAYA R",
+      "grade": 27.0,
+      "tsd": 10.0,
+      "cc": 10.0,
+      "br": 7.0,
+      "issue": "PROB >> DS \u2014 focus Data Sufficiency"
+    }
+  ],
+  "flags": {
+    "cc_zero": 4,
+    "zero_topic_short": "DS",
+    "rush_attempts": 2,
+    "rush_low": 2,
+    "critical": 4,
+    "topic_imbalance": 85
+  },
+  "insights": {
+    "stronger_topic": "Probability",
+    "stronger_count": 81,
+    "weaker_topic": "Data Sufficiency",
+    "weaker_mean": 5.37,
+    "weaker_count": 0,
+    "topic_gap_pts": 3.86,
+    "ad_attempt_rate": 57.9,
+    "ad_not_attempted": 8
+  }
+}

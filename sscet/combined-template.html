@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>SSCET Combined Assessment Analysis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+:root{--bg:#f0f4fa;--surface:#fff;--surface2:#f8fafc;--border:#e2e8f0;--text:#0f172a;--muted:#64748b;--accent:#0D47A1;--accent-soft:#E3F2FD;--green:#059669;--green-soft:#ecfdf5;--amber:#d97706;--amber-soft:#fffbeb;--red:#dc2626;--red-soft:#fef2f2;--radius:12px;--shadow:0 1px 3px rgba(15,23,42,.06),0 4px 16px rgba(15,23,42,.04)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.55;min-height:100vh}
+.mono{font-family:'JetBrains Mono',monospace;font-size:.85em}
+.header{background:linear-gradient(135deg,#002171 0%,#0D47A1 50%,#1976D2 100%);color:#fff;padding:28px 32px 0}
+.header-inner{max-width:1280px;margin:0 auto}
+.header h1{font-size:1.65rem;font-weight:700}
+.header .college{opacity:.92;font-size:.95rem;margin-top:4px}
+.header .meta{opacity:.85;font-size:.9rem;margin-top:6px}
+.header .meta span{margin-right:16px}
+.day-switch{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+.day-switch a{color:#fff;opacity:.9;text-decoration:none;font-size:.85rem;padding:6px 12px;border-radius:6px;background:rgba(255,255,255,.15)}
+.day-switch a.active{background:#fff;color:var(--accent);opacity:1;font-weight:600}
+.nav{max-width:1280px;margin:20px auto 0;display:flex;gap:4px;flex-wrap:wrap;background:rgba(255,255,255,.12);border-radius:10px;padding:4px;width:fit-content}
+.nav button{background:transparent;border:none;color:rgba(255,255,255,.75);padding:10px 18px;border-radius:8px;cursor:pointer;font-family:inherit;font-size:.875rem;font-weight:500}
+.nav button.active{background:#fff;color:var(--accent)}
+.main{max-width:1280px;margin:0 auto;padding:24px 32px 48px}
+.panel{display:none}.panel.active{display:block}
+.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-bottom:24px}
+.kpi{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.kpi .val{font-size:1.65rem;font-weight:700;color:var(--accent)}
+.kpi .val.green{color:var(--green)}.kpi .val.amber{color:var(--amber)}.kpi .val.red{color:var(--red)}
+.kpi .lbl{font-size:.78rem;color:var(--muted);margin-top:4px;font-weight:500}
+.kpi .sub{font-size:.72rem;color:var(--muted);margin-top:2px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:22px 24px;box-shadow:var(--shadow);margin-bottom:20px}
+.card h2{font-size:1rem;font-weight:600;margin-bottom:4px}
+.card .desc{font-size:.8rem;color:var(--muted);margin-bottom:16px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:900px){.grid2{grid-template-columns:1fr}}
+.insight-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-bottom:24px}
+.insight{border-radius:var(--radius);padding:16px 18px;border:1px solid var(--border);font-size:.875rem}
+.insight.info{background:var(--accent-soft);border-color:#90caf9}
+.insight.warn{background:var(--amber-soft);border-color:#fde68a}
+.insight.danger{background:var(--red-soft);border-color:#fecaca}
+.insight.success{background:var(--green-soft);border-color:#a7f3d0}
+.insight strong{display:block;margin-bottom:4px;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.82rem}
+th{text-align:left;padding:10px 12px;color:var(--muted);font-weight:600;font-size:.72rem;text-transform:uppercase;border-bottom:2px solid var(--border);background:var(--surface2)}
+td{padding:10px 12px;border-bottom:1px solid var(--border)}
+tr:hover td{background:var(--surface2)}
+.badge-pill{display:inline-block;padding:2px 8px;border-radius:99px;font-size:.7rem;font-weight:600;background:var(--accent-soft);color:var(--accent)}
+.badge-top{background:#ecfdf5;color:#059669}
+.score-high{color:var(--green);font-weight:700}
+.score-low{color:var(--red);font-weight:700}
+.score-miss{color:var(--muted)}
+.search{width:100%;max-width:360px;padding:10px 14px;border:1px solid var(--border);border-radius:8px;font-family:inherit;margin-bottom:14px;font-size:.875rem}
+.chart-box{position:relative;height:280px}
+.chart-box.sm{height:220px}
+.chart-box.lg{height:340px}
+.day-link{color:var(--accent);text-decoration:none;font-weight:600}
+.day-link:hover{text-decoration:underline}
+footer{text-align:center;padding:24px;color:var(--muted);font-size:.75rem}
+footer a{color:var(--accent);font-weight:600;text-decoration:none}
+footer a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <h1 id="page-title">SSCET Combined Assessment Analysis</h1>
+    <p class="college" id="college-name"></p>
+    <p class="meta" id="meta-line"></p>
+    <p class="day-switch" id="day-switch"></p>
+    <nav class="nav" id="nav">
+      <button class="active" data-panel="overview">Overview</button>
+      <button data-panel="assessments">Assessment Comparison</button>
+      <button data-panel="programs">Programs</button>
+      <button data-panel="students">Students & Top 60</button>
+      <button data-panel="insights">Insights</button>
+    </nav>
+  </div>
+</header>
+<main class="main">
+<section class="panel active" id="overview">
+  <div class="kpi-grid" id="kpi-overview"></div>
+  <div class="insight-grid" id="insight-cards"></div>
+  <div class="grid2">
+    <div class="card"><h2>Mean score by assessment</h2><p class="desc">Class average out of 75 per assessment</p><div class="chart-box"><canvas id="chartAssessMean"></canvas></div></div>
+    <div class="card"><h2>Completion rate by assessment</h2><p class="desc">% of enrolled cohort who finished each test</p><div class="chart-box"><canvas id="chartAssessCompletion"></canvas></div></div>
+  </div>
+  <div class="card"><h2>Participation depth</h2><p class="desc">How many assessments each student completed (out of 3)</p><div class="chart-box sm"><canvas id="chartParticipation"></canvas></div></div>
+</section>
+
+<section class="panel" id="assessments">
+  <div class="card"><h2>Assessment-by-assessment summary</h2><p class="desc">Click to open individual dashboard</p><div class="table-wrap"><table id="assess-table"><thead><tr>
+    <th>Assessment</th><th>Date</th><th>Topics</th><th>Completed</th><th>Rate</th><th>Mean</th><th>Median</th><th>≥60%</th><th>≥80%</th><th></th>
+  </tr></thead><tbody></tbody></table></div></div>
+  <div class="grid2">
+    <div class="card"><h2>Score trend</h2><p class="desc">Mean vs median per assessment</p><div class="chart-box"><canvas id="chartTrend"></canvas></div></div>
+    <div class="card"><h2>Finisher count trend</h2><p class="desc">Absolute participation per assessment</p><div class="chart-box"><canvas id="chartFinishers"></canvas></div></div>
+  </div>
+</section>
+
+<section class="panel" id="programs">
+  <div class="card"><h2>Program attempt rate across series</h2><p class="desc">Completion % by program for each assessment</p><div class="chart-box lg"><canvas id="chartProgAttempt"></canvas></div></div>
+  <div class="card"><h2>Program average score across series</h2><p class="desc">Mean score /75 by program for each assessment</p><div class="chart-box lg"><canvas id="chartProgScore"></canvas></div></div>
+  <div class="card"><h2>Program series summary</h2><div class="table-wrap"><table id="prog-table"><thead><tr>
+    <th>Program</th><th>Students</th><th>All 3</th><th>Series avg</th><th>A1</th><th>A2</th><th>A3</th>
+  </tr></thead><tbody></tbody></table></div></div>
+</section>
+
+<section class="panel" id="students">
+  <div class="card" style="border-color:#7c3aed;background:linear-gradient(135deg,#f5f3ff 0%,#fff 100%)">
+    <h2>Elite Batch — separate performance</h2>
+    <p class="desc" id="elite-batch-desc"></p>
+    <div class="kpi-grid" id="elite-kpi"></div>
+    <input type="text" class="search" id="searchElite" placeholder="Search register, name or email…"/>
+    <div class="table-wrap"><table id="tableElite"><thead><tr>
+      <th>#</th><th>Register</th><th>Name</th><th>Email</th><th>Program</th><th>Avg</th><th>Total</th><th>Done</th><th>A1</th><th>A2</th><th>A3</th>
+    </tr></thead><tbody></tbody></table></div>
+  </div>
+  <div class="card" style="border-color:#059669;background:linear-gradient(135deg,#ecfdf5 0%,#fff 100%)">
+    <h2>Top 60 students — selected</h2>
+    <p class="desc">Ranked by assessments completed, then series average, then total score. Elite Batch students (${D.meta.elite_batch_excluded || 0}) are excluded.</p>
+    <input type="text" class="search" id="searchTop60" placeholder="Search register, name or email…"/>
+    <div class="table-wrap"><table id="tableTop60"><thead><tr>
+      <th>#</th><th>Register</th><th>Name</th><th>Email</th><th>Program</th><th>Avg</th><th>Total</th><th>Done</th><th>A1</th><th>A2</th><th>A3</th>
+    </tr></thead><tbody></tbody></table></div>
+  </div>
+  <div class="card">
+    <h2>All students — complete roster</h2>
+    <p class="desc" id="all-roster-desc"></p>
+    <input type="text" class="search" id="searchAll" placeholder="Search register, name or email…"/>
+    <div class="table-wrap"><table id="tableAll"><thead><tr>
+      <th>#</th><th>Register</th><th>Name</th><th>Email</th><th>Program</th><th>Avg</th><th>Total</th><th>Done</th><th>A1</th><th>A2</th><th>A3</th>
+    </tr></thead><tbody></tbody></table></div>
+  </div>
+  <div class="grid2">
+    <div class="card"><h2>Improving trajectory</h2><p class="desc">Second half avg ≥5 pts above first half</p><div class="table-wrap"><table id="tableImproving"><thead><tr><th>Register</th><th>Name</th><th>Done</th><th>Avg</th><th>Gain</th></tr></thead><tbody></tbody></table></div></div>
+    <div class="card"><h2>Declining trajectory</h2><p class="desc">Second half avg ≥5 pts below first half</p><div class="table-wrap"><table id="tableDeclining"><thead><tr><th>Register</th><th>Name</th><th>Done</th><th>Avg</th><th>Drop</th></tr></thead><tbody></tbody></table></div></div>
+  </div>
+  <div class="card">
+    <h2>Incomplete series — needs follow-up</h2>
+    <input type="text" class="search" id="searchMissing" placeholder="Search register or name…"/>
+    <div class="table-wrap"><table id="tableMissing"><thead><tr><th>Register</th><th>Name</th><th>Program</th><th>Done</th><th>Missing</th><th>Avg</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<section class="panel" id="insights">
+  <div class="insight-grid" id="action-insights"></div>
+  <div class="card"><h2>Key metrics</h2><div class="table-wrap"><table id="stats-table"><tbody></tbody></table></div></div>
+</section>
+</main>
+<footer id="footer"></footer>
+
+<script>
+const D = {{DATA_JSON}};
+const S = D.series;
+const assessments = D.assessments;
+const ins = D.insights;
+const GMAX = D.meta.grade_max;
+const TOP_N = D.meta.top_n;
+
+document.getElementById('page-title').textContent = D.meta.title;
+document.getElementById('college-name').textContent = D.meta.college;
+const eliteNote = D.meta.elite_batch_count ? `<span>${D.meta.elite_batch_count} Elite Batch shown separately</span>` : '';
+document.getElementById('meta-line').innerHTML = `<span>${S.cohort_size} students</span><span>3 assessments</span><span>${D.meta.period}</span><span>${GMAX} marks each · ${D.meta.series_max} total</span>${eliteNote}`;
+document.getElementById('day-switch').innerHTML = `
+  <a href="/sscet/combined/" class="active">Combined</a>
+  <a href="/sscet/assessment1/">Assessment 1</a>
+  <a href="/sscet/assessment2/">Assessment 2</a>
+  <a href="/sscet/assessment3/">Assessment 3</a>
+  <a href="/sscet/">Home</a>`;
+document.getElementById('footer').innerHTML = `${D.meta.college} · Combined Analysis · <a href="/sscet/">SSCET Home</a>`;
+document.getElementById('all-roster-desc').textContent = `${D.all_students.length} unique students across the CSE cluster cohort`;
+
+Chart.defaults.font.family = "'DM Sans', system-ui, sans-serif";
+Chart.defaults.color = '#64748b';
+const accent = '#0D47A1';
+
+document.querySelectorAll('.nav button').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.nav button').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById(btn.dataset.panel).classList.add('active');
+  });
+});
+
+function mkChart(id, cfg) { const el = document.getElementById(id); return el ? new Chart(el, cfg) : null; }
+
+document.getElementById('kpi-overview').innerHTML = [
+  [S.cohort_size, 'Cohort size', 'Unique students across reports', ''],
+  [TOP_N, 'Top selected', 'Best performers by series avg', 'green'],
+  [S.students_all_three, 'Completed all 3', S.all_three_pct + '% · avg ' + S.all_three_avg + '/' + GMAX, 'green'],
+  [S.series_mean, 'Series mean', 'Avg class score per assessment', ''],
+  [S.series_completion_avg + '%', 'Avg completion', 'Mean daily attempt rate', ''],
+  [S.total_finishes, 'Total finishes', 'Across 3 assessments', ''],
+  [S.students_attempted, 'Unique attempters', 'At least 1 assessment', ''],
+  [S.cohort_size - S.students_all_three, 'Incomplete series', 'Missed ≥1 assessment', 'red']
+].map(([v,l,sub,cls]) => `<div class="kpi"><div class="val ${cls}">${v}</div><div class="lbl">${l}</div><div class="sub">${sub}</div></div>`).join('');
+
+document.getElementById('insight-cards').innerHTML = `
+  <div class="insight success"><strong>Best scoring assessment</strong>${ins.best_assessment} — mean ${ins.best_mean}/${GMAX}. Weakest: ${ins.worst_assessment} (${ins.worst_mean}/${GMAX}).</div>
+  <div class="insight warn"><strong>Participation</strong>Best completion ${ins.best_completion} (${ins.best_completion_rate}%). Lowest ${ins.worst_completion} (${ins.worst_completion_rate}%).</div>
+  <div class="insight info"><strong>All-3 completers</strong>${S.students_all_three} students (${S.all_three_pct}%) finished every assessment. Series avg ${S.all_three_avg}/${GMAX}.</div>
+  <div class="insight danger"><strong>Follow-up needed</strong>${S.cohort_size - S.students_all_three} students missed at least one assessment.</div>
+`;
+
+const assessLabels = assessments.map(a => a.title);
+mkChart('chartAssessMean', { type: 'line', data: { labels: assessLabels, datasets: [{ label: 'Mean /'+GMAX, data: assessments.map(a=>a.mean), borderColor: accent, backgroundColor: 'rgba(13,71,161,.1)', fill: true, tension: .3, pointRadius: 6 }] }, options: { scales: { y: { min: 20, max: GMAX } }, plugins: { legend: { display: false } } } });
+mkChart('chartAssessCompletion', { type: 'bar', data: { labels: assessLabels, datasets: [{ label: 'Completion %', data: assessments.map(a=>a.completion_rate), backgroundColor: '#1976D2', borderRadius: 6 }] }, options: { scales: { y: { max: 100 } }, plugins: { legend: { display: false } } } });
+
+const funnel = D.participation_funnel.filter(f => f.assessments > 0);
+mkChart('chartParticipation', { type: 'bar', data: { labels: funnel.map(f=>f.assessments + ' assessments'), datasets: [{ data: funnel.map(f=>f.count), backgroundColor: funnel.map(f=>f.assessments===3?'#059669':f.assessments>=2?'#1976D2':'#f59e0b'), borderRadius: 6 }] }, options: { indexAxis: 'y', plugins: { legend: { display: false } } } });
+
+document.querySelector('#assess-table tbody').innerHTML = assessments.map(a => `<tr>
+  <td><strong>${a.title}</strong></td><td>${a.date}</td><td style="max-width:240px;font-size:.78rem">${a.topics}</td>
+  <td>${a.finished}/${a.total}</td><td>${a.completion_rate}%</td><td>${a.mean}</td><td>${a.median}</td>
+  <td>${a.pass_60}</td><td>${a.pass_80}</td>
+  <td><a class="day-link" href="${a.link}">Open →</a></td>
+</tr>`).join('');
+
+mkChart('chartTrend', { type: 'line', data: { labels: assessLabels, datasets: [
+  { label: 'Mean', data: assessments.map(a=>a.mean), borderColor: accent, tension: .3 },
+  { label: 'Median', data: assessments.map(a=>a.median), borderColor: '#059669', tension: .3 }
+]}, options: { scales: { y: { min: 20, max: GMAX } } } });
+mkChart('chartFinishers', { type: 'bar', data: { labels: assessLabels, datasets: [{ data: assessments.map(a=>a.finished), backgroundColor: '#42A5F5', borderRadius: 6 }] }, options: { plugins: { legend: { display: false } } } });
+
+const progs = D.programs;
+const progColors = { 'CSE': '#0D47A1', 'AI-DS': '#059669', 'IT': '#d97706', 'CYBERSECURITY': '#7c3aed' };
+mkChart('chartProgAttempt', { type: 'line', data: { labels: assessLabels, datasets: progs.map(p => ({ label: p.label, data: p.assessments.map(d=>d.attempt_rate), borderColor: progColors[p.program]||accent, tension: .3 })) } });
+mkChart('chartProgScore', { type: 'line', data: { labels: assessLabels, datasets: progs.map(p => ({ label: p.label, data: p.assessments.map(d=>d.avg_grade), borderColor: progColors[p.program]||accent, tension: .3 })) }, options: { scales: { y: { min: 20, max: GMAX } } } });
+
+document.querySelector('#prog-table tbody').innerHTML = progs.map(p => `<tr>
+  <td><span class="badge-pill">${p.label}</span></td><td>${p.students}</td><td>${p.all_three}</td><td>${p.series_avg}</td>
+  ${p.assessments.map(d => `<td>${d.avg_grade||'—'}</td>`).join('')}
+</tr>`).join('');
+
+function gradeCell(g) { return g != null ? `<td class="score-high">${g}</td>` : `<td class="score-miss">—</td>`; }
+
+function studentRow(s, i, top=false) {
+  const badge = top ? 'badge-top' : '';
+  return `<tr data-search="${(s.id+s.name+s.email).toLowerCase()}">
+    <td>${i+1}</td><td class="mono">${s.id}</td><td>${s.name}</td><td style="font-size:.75rem">${s.email}</td>
+    <td><span class="badge-pill ${badge}">${s.program_label}</span></td>
+    <td class="score-high">${s.avg||'—'}</td><td>${s.total||'—'}</td><td>${s.assessments_done}/3</td>
+    ${[1,2,3].map(a => gradeCell(s.grades[a])).join('')}
+  </tr>`;
+}
+
+document.querySelector('#tableTop60 tbody').innerHTML = D.top60.map((s,i) => studentRow(s, i, true)).join('');
+document.querySelector('#tableAll tbody').innerHTML = D.all_students.map((s,i) => studentRow(s, i)).join('');
+
+const EB = D.elite_batch || { students: [], summary: {} };
+const EBS = EB.summary || {};
+document.getElementById('elite-batch-desc').textContent = `${EB.students.length} Elite Batch students tracked separately — not included in main cohort stats or Top ${TOP_N}`;
+document.getElementById('elite-kpi').innerHTML = [
+  [EBS.cohort_size || 0, 'Elite cohort', 'Registered across assessments', ''],
+  [EBS.students_all_three || 0, 'Completed all 3', (EBS.all_three_pct || 0) + '% · avg ' + (EBS.all_three_avg || 0) + '/' + GMAX, 'green'],
+  [EBS.series_mean || 0, 'Series avg', 'Mean score per assessment', ''],
+  [EBS.total_finishes || 0, 'Total finishes', 'Across 3 assessments', ''],
+].map(([v,l,sub,cls]) => `<div class="kpi"><div class="val ${cls}">${v}</div><div class="lbl">${l}</div><div class="sub">${sub}</div></div>`).join('');
+document.querySelector('#tableElite tbody').innerHTML = EB.students.map((s,i) => studentRow(s, i)).join('') || '<tr><td colspan="11">No Elite Batch students in this report</td></tr>';
+
+document.querySelector('#tableImproving tbody').innerHTML = D.improving.map(s => `<tr><td class="mono">${s.id}</td><td>${s.name}</td><td>${s.assessments_done}</td><td>${s.avg}</td><td class="score-high">+${s.gain}</td></tr>`).join('') || '<tr><td colspan="5">No strong improvers detected</td></tr>';
+document.querySelector('#tableDeclining tbody').innerHTML = D.declining.map(s => `<tr><td class="mono">${s.id}</td><td>${s.name}</td><td>${s.assessments_done}</td><td>${s.avg}</td><td class="score-low">−${s.drop}</td></tr>`).join('') || '<tr><td colspan="5">No strong declines detected</td></tr>';
+
+document.querySelector('#tableMissing tbody').innerHTML = D.missing.map(s => `<tr data-search="${(s.id+s.name).toLowerCase()}">
+  <td class="mono">${s.id}</td><td>${s.name}</td><td><span class="badge-pill">${s.program_label}</span></td>
+  <td>${s.assessments_done}/3</td><td>${s.missing_assessments.map(a=>'A'+a).join(', ')}</td>
+  <td>${s.avg||'—'}</td>
+</tr>`).join('');
+
+function bindSearch(id, sel) {
+  document.getElementById(id).addEventListener('input', e => {
+    const q = e.target.value.toLowerCase();
+    document.querySelectorAll(sel).forEach(tr => { tr.style.display = tr.dataset.search.includes(q) ? '' : 'none'; });
+  });
+}
+bindSearch('searchTop60', '#tableTop60 tbody tr');
+bindSearch('searchAll', '#tableAll tbody tr');
+bindSearch('searchElite', '#tableElite tbody tr');
+bindSearch('searchMissing', '#tableMissing tbody tr');
+
+document.getElementById('action-insights').innerHTML = `
+  <div class="insight success"><strong>Top ${TOP_N} selected</strong>Students ranked by completion depth, series average, and total score. Review the Top 60 table for shortlisted candidates.</div>
+  <div class="insight danger"><strong>Priority 1 — Attendance</strong>Finishers changed from ${assessments[0].finished} (${assessments[0].title}) to ${assessments[assessments.length-1].finished} (${assessments[assessments.length-1].title}). Re-engage ${S.cohort_size - S.students_all_three} incomplete students.</div>
+  <div class="insight warn"><strong>Priority 2 — ${ins.worst_assessment}</strong>Lowest mean (${ins.worst_mean}/${GMAX}). Review question difficulty and conduct revision.</div>
+  <div class="insight info"><strong>Priority 3 — Consistent performers</strong>${S.students_all_three} students completed all 3 assessments. Series avg ${S.all_three_avg}/${GMAX}.</div>
+`;
+
+document.querySelector('#stats-table tbody').innerHTML = [
+  ['Cohort size', S.cohort_size],
+  ['Top N selected', TOP_N],
+  ['Students with ≥1 attempt', S.students_attempted],
+  ['Completed all 3 assessments', `${S.students_all_three} (${S.all_three_pct}%)`],
+  ['All-3 completers avg', `${S.all_three_avg}/${GMAX}`],
+  ['Series mean (per assessment)', `${S.series_mean}/${GMAX}`],
+  ['Series completion avg', `${S.series_completion_avg}%`],
+  ['Total assessment finishes', S.total_finishes],
+  ['Best assessment (mean)', `${ins.best_assessment} — ${ins.best_mean}/${GMAX}`],
+  ['Worst assessment (mean)', `${ins.worst_assessment} — ${ins.worst_mean}/${GMAX}`],
+  ['Improving trajectories', D.improving.length],
+  ['Declining trajectories', D.declining.length],
+].map(([k,v]) => `<tr><td style="font-weight:600;width:45%">${k}</td><td>${v}</td></tr>`).join('');
+</script>
+</body>
+</html>

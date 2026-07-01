@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>SSCET 2027 Assessment</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+:root{--bg:#f0f4fa;--surface:#fff;--border:#e2e8f0;--text:#0f172a;--muted:#64748b;--accent:#0D47A1;--green:#059669;--amber:#d97706;--red:#dc2626;--radius:12px;--shadow:0 1px 3px rgba(15,23,42,.06)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+.mono{font-family:'JetBrains Mono',monospace;font-size:.85em}
+.header{background:linear-gradient(135deg,#002171,#0D47A1 50%,#1976D2);color:#fff;padding:24px 32px 0}
+.header-inner,.main{max-width:1280px;margin:0 auto}
+.header h1{font-size:1.55rem;font-weight:700}
+.header .meta{opacity:.88;font-size:.9rem;margin-top:8px}
+.header .meta span{margin-right:14px}
+.nav{margin:18px auto 0;display:flex;gap:4px;flex-wrap:wrap;background:rgba(255,255,255,.12);border-radius:10px;padding:4px;width:fit-content}
+.nav button{background:transparent;border:none;color:rgba(255,255,255,.8);padding:10px 16px;border-radius:8px;cursor:pointer;font:inherit;font-size:.875rem;font-weight:500}
+.nav button.active{background:#fff;color:var(--accent)}
+.main{padding:24px 32px 48px}
+.panel{display:none}.panel.active{display:block}
+.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-bottom:20px}
+.kpi{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow)}
+.kpi .val{font-size:1.5rem;font-weight:700;color:var(--accent)}
+.kpi .lbl{font-size:.75rem;color:var(--muted);margin-top:4px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px;margin-bottom:18px;box-shadow:var(--shadow)}
+.card h2{font-size:1rem;font-weight:600;margin-bottom:4px}
+.card .desc{font-size:.8rem;color:var(--muted);margin-bottom:14px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:900px){.grid2{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse;font-size:.82rem}
+th{text-align:left;padding:9px 10px;color:var(--muted);font-size:.7rem;text-transform:uppercase;border-bottom:2px solid var(--border);background:#f8fafc}
+td{padding:9px 10px;border-bottom:1px solid var(--border);vertical-align:top}
+tr:hover td{background:#f8fafc}
+.search{width:100%;max-width:360px;padding:10px 14px;border:1px solid var(--border);border-radius:8px;font:inherit;margin-bottom:12px}
+.chart-box{height:260px;position:relative}
+.badge{display:inline-block;padding:2px 8px;border-radius:99px;font-size:.68rem;font-weight:700}
+.b-Excellent{background:#ecfdf5;color:#059669}
+.b-Good{background:#eff6ff;color:#2563eb}
+.b-Average{background:#f1f5f9;color:#64748b}
+.b-Needs{background:#fffbeb;color:#d97706}
+.b-Critical{background:#fef2f2;color:#dc2626}
+.domain-card{border:1px solid var(--border);border-radius:10px;padding:14px;margin-bottom:10px;background:#fafbff}
+.domain-card h3{font-size:.9rem;margin-bottom:6px;color:var(--accent)}
+.fb{font-size:.78rem;color:var(--muted);margin-top:4px;line-height:1.45}
+.student-card{border:1px solid var(--border);border-radius:10px;margin-bottom:10px;overflow:hidden}
+.student-head{padding:12px 14px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;background:#f8fafc}
+.student-head:hover{background:#f1f5f9}
+.student-body{display:none;padding:14px;border-top:1px solid var(--border)}
+.student-card.open .student-body{display:block}
+.topic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin-top:10px}
+.topic-box{border:1px solid var(--border);border-radius:8px;padding:10px;background:#fff}
+.topic-box .sec{font-size:.72rem;color:var(--muted);text-transform:uppercase}
+.topic-box .score{font-weight:700;margin:4px 0}
+footer{text-align:center;padding:20px;color:var(--muted);font-size:.75rem}
+footer a{color:var(--accent);text-decoration:none;font-weight:600}
+</style>
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <h1 id="page-title"></h1>
+    <p class="meta" id="meta-line"></p>
+    <nav class="nav">
+      <button class="active" data-panel="overview">Overview</button>
+      <button data-panel="domains">Domain Analysis</button>
+      <button data-panel="feedback">Student Feedback</button>
+    </nav>
+  </div>
+</header>
+<main class="main">
+<section class="panel active" id="overview">
+  <div class="kpi-grid" id="kpi"></div>
+  <div class="grid2">
+    <div class="card"><h2>Domain averages</h2><p class="desc">Class mean % by topic domain (section titles)</p><div class="chart-box"><canvas id="chartDomains"></canvas></div></div>
+    <div class="card"><h2>Section score distribution</h2><p class="desc">Raw marks average per section</p><div class="chart-box"><canvas id="chartSections"></canvas></div></div>
+  </div>
+  <div class="card"><h2>Section breakdown</h2><div class="table-wrap"><table id="topic-table"><thead><tr><th>Section</th><th>Domain</th><th>Max</th><th>Class avg</th><th>Avg %</th><th>Zero scores</th></tr></thead><tbody></tbody></table></div></div>
+</section>
+<section class="panel" id="domains">
+  <div id="domain-cards"></div>
+</section>
+<section class="panel" id="feedback">
+  <div class="card">
+    <h2>Student feedback — every domain</h2>
+    <p class="desc">Expand each student for section-wise feedback and action points</p>
+    <input type="text" class="search" id="searchStudents" placeholder="Search register, name or email…"/>
+    <div id="student-list"></div>
+  </div>
+</section>
+</main>
+<footer id="footer"></footer>
+<script>
+const D = {{DATA_JSON}};
+const M = D.meta, s = D.summary;
+document.title = M.title + ' — SSCET 2027';
+document.getElementById('page-title').textContent = M.title + ' — ' + M.subtitle;
+document.getElementById('meta-line').innerHTML = `<span>${M.batch}</span><span>${M.date}</span><span>${M.topics_line}</span><span>${M.grade_max} marks</span>`;
+document.getElementById('footer').innerHTML = `${M.college} · <a href="/">Home</a> · <a href="/combined/">Combined</a>`;
+
+document.querySelectorAll('.nav button').forEach(btn => btn.addEventListener('click', () => {
+  document.querySelectorAll('.nav button').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById(btn.dataset.panel).classList.add('active');
+}));
+
+document.getElementById('kpi').innerHTML = [
+  [s.finished+'/'+s.total, 'Completed', s.completion_rate+'% rate'],
+  [s.grade_mean, 'Class mean', '/'+M.grade_max],
+  [s.grade_median, 'Median', ''],
+  [s.pass_60, '≥60%', 'students'],
+  [s.pass_80, '≥80%', 'students'],
+  [s.grade_max, 'Highest', ''],
+].map(([v,l,sub]) => `<div class="kpi"><div class="val">${v}</div><div class="lbl">${l}</div><div style="font-size:.7rem;color:var(--muted)">${sub||''}</div></div>`).join('');
+
+const stats = D.topic_stats;
+document.querySelector('#topic-table tbody').innerHTML = stats.map(t => `<tr>
+  <td><strong>${t.name}</strong></td><td>${t.domain}</td><td>${t.max}</td>
+  <td>${t.mean}</td><td>${t.mean_pct}%</td><td>${t.zero_count}</td>
+</tr>`).join('');
+
+Chart.defaults.font.family = "'DM Sans',system-ui,sans-serif";
+new Chart(document.getElementById('chartDomains'), {
+  type: 'bar',
+  data: {
+    labels: D.topic_domains.map(d => d.domain),
+    datasets: [{ label: 'Class avg %', data: D.topic_domains.map(d => {
+      const secs = d.sections; return Math.round(secs.reduce((a,t)=>a+t.mean_pct,0)/secs.length*10)/10;
+    }), backgroundColor: '#0D47A1', borderRadius: 6 }]
+  },
+  options: { scales: { y: { max: 100 } }, plugins: { legend: { display: false } } }
+});
+new Chart(document.getElementById('chartSections'), {
+  type: 'bar',
+  data: {
+    labels: stats.map(t => t.short + ' /'+t.max),
+    datasets: [{ label: 'Avg marks', data: stats.map(t => t.mean), backgroundColor: '#1976D2', borderRadius: 6 }]
+  },
+  options: { plugins: { legend: { display: false } } }
+});
+
+document.getElementById('domain-cards').innerHTML = D.topic_domains.map(d => {
+  const avg = Math.round(d.sections.reduce((a,t)=>a+t.mean_pct,0)/d.sections.length*10)/10;
+  return `<div class="card"><h2>${d.domain}</h2><p class="desc">Class average ${avg}% across ${d.sections.length} section(s)</p>
+  ${d.sections.map(t => `<div class="domain-card"><h3>${t.name} / ${t.max}</h3>
+    <div>Class avg: <strong>${t.mean}</strong> (${t.mean_pct}%) · Median: ${t.median} · Zeros: ${t.zero_count}</div>
+  </div>`).join('')}</div>`;
+}).join('');
+
+function bandClass(b) { return b.startsWith('Needs') ? 'b-Needs' : 'b-'+b.split(' ')[0]; }
+
+document.getElementById('student-list').innerHTML = D.student_feedback.map(st => `
+  <div class="student-card" data-search="${(st.id+st.name+st.email).toLowerCase()}">
+    <div class="student-head" onclick="this.parentElement.classList.toggle('open')">
+      <div><strong>${st.name}</strong> <span class="mono">${st.id}</span> · ${st.grade}/${M.grade_max}</div>
+      <span>▼</span>
+    </div>
+    <div class="student-body">
+      <p class="fb"><strong>Overall:</strong> ${st.overall_feedback}</p>
+      <div class="topic-grid">${st.topics.map(t => `
+        <div class="topic-box">
+          <div class="sec">${t.section} · ${t.domain}</div>
+          <div class="score">${t.score}/${t.max} (${t.pct}%) <span class="badge ${bandClass(t.band)}">${t.band}</span></div>
+          <div class="fb">${t.feedback}</div>
+        </div>`).join('')}</div>
+    </div>
+  </div>`).join('');
+
+document.getElementById('searchStudents').addEventListener('input', e => {
+  const q = e.target.value.toLowerCase();
+  document.querySelectorAll('.student-card').forEach(c => {
+    c.style.display = c.dataset.search.includes(q) ? '' : 'none';
+  });
+});
+</script>
+</body>
+</html>

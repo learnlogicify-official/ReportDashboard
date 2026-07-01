@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>SSCET Assessment — Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+:root {
+  --brand: #0D47A1;
+  --brand-dark: #002171;
+  --brand-mid: #1565C0;
+  --brand-light: #1976D2;
+  --brand-soft: #E3F2FD;
+  --bg: #f0f4fa;
+  --surface: #ffffff;
+  --surface2: #f8f9ff;
+  --border: #dde3ff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --accent: var(--brand);
+  --accent-soft: var(--brand-soft);
+  --green: #059669;
+  --green-soft: #ecfdf5;
+  --amber: #d97706;
+  --amber-soft: #fffbeb;
+  --red: #dc2626;
+  --red-soft: #fef2f2;
+  --radius: 12px;
+  --shadow: 0 1px 3px rgba(48,79,254,.06), 0 4px 16px rgba(48,79,254,.05);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'DM Sans', system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.55; min-height: 100vh; }
+.mono { font-family: 'JetBrains Mono', monospace; font-size: 0.85em; }
+.logo-bar { background: var(--brand); padding: 20px 32px; display: flex; align-items: center; justify-content: center; }
+.logo-bar a { display: flex; align-items: center; justify-content: center; text-decoration: none; }
+.logo-bar img { height: 72px; width: auto; display: block; max-width: min(520px, 90vw); object-fit: contain; }
+.header { background: linear-gradient(135deg, var(--brand-dark) 0%, var(--brand) 45%, var(--brand-light) 100%); color: #fff; padding: 24px 32px 0; }
+.header-inner { max-width: 1280px; margin: 0 auto; }
+.header h1 { font-size: 1.65rem; font-weight: 700; letter-spacing: -0.02em; }
+.header .college { opacity: .92; font-size: 0.95rem; margin-top: 4px; }
+.header .meta { opacity: .88; font-size: 0.9rem; margin-top: 10px; }
+.header .meta span { margin-right: 16px; }
+.day-switch{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+.day-switch a{color:#fff;opacity:.9;text-decoration:none;font-size:.85rem;padding:6px 12px;border-radius:6px;background:rgba(255,255,255,.15)}
+.day-switch a.active{background:#fff;color:var(--brand);opacity:1;font-weight:600}
+.nav { max-width: 1280px; margin: 20px auto 0; display: flex; gap: 4px; flex-wrap: wrap; background: rgba(255,255,255,.14); border-radius: 10px; padding: 4px; width: fit-content; }
+.nav button { background: transparent; border: none; color: rgba(255,255,255,.8); padding: 10px 18px; border-radius: 8px; cursor: pointer; font-family: inherit; font-size: 0.875rem; font-weight: 500; transition: all .2s; }
+.nav button:hover { color: #fff; background: rgba(255,255,255,.12); }
+.nav button.active { background: #fff; color: var(--brand); }
+.main { max-width: 1280px; margin: 0 auto; padding: 24px 32px 48px; }
+.panel { display: none; animation: fadeIn .3s ease; }
+.panel.active { display: block; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(155px, 1fr)); gap: 14px; margin-bottom: 24px; }
+.kpi { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 20px; box-shadow: var(--shadow); }
+.kpi .val { font-size: 1.75rem; font-weight: 700; letter-spacing: -0.03em; color: var(--accent); }
+.kpi .val.green { color: var(--green); }
+.kpi .val.amber { color: var(--amber); }
+.kpi .val.red { color: var(--red); }
+.kpi .lbl { font-size: 0.78rem; color: var(--muted); margin-top: 4px; font-weight: 500; }
+.kpi .sub { font-size: 0.72rem; color: var(--muted); margin-top: 2px; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px 24px; box-shadow: var(--shadow); margin-bottom: 20px; }
+.card h2 { font-size: 1rem; font-weight: 600; margin-bottom: 4px; }
+.card .desc { font-size: 0.8rem; color: var(--muted); margin-bottom: 16px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+@media (max-width: 900px) { .grid2, .grid3 { grid-template-columns: 1fr; } }
+.insight-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin-bottom: 24px; }
+.insight { border-radius: var(--radius); padding: 16px 18px; border: 1px solid var(--border); font-size: 0.875rem; }
+.insight.info { background: var(--accent-soft); border-color: #b8c4ff; }
+.insight.warn { background: var(--amber-soft); border-color: #fde68a; }
+.insight.danger { background: var(--red-soft); border-color: #fecaca; }
+.insight.success { background: var(--green-soft); border-color: #a7f3d0; }
+.insight strong { display: block; margin-bottom: 4px; font-size: 0.8rem; text-transform: uppercase; letter-spacing: .04em; }
+.dept-card { background: var(--surface2); border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
+.dept-card .badge { display: inline-block; background: var(--accent); color: #fff; font-weight: 700; font-size: 0.75rem; padding: 4px 10px; border-radius: 6px; margin-bottom: 10px; }
+.dept-card .row { display: flex; justify-content: space-between; font-size: 0.82rem; padding: 4px 0; border-bottom: 1px solid var(--border); }
+.dept-card .row:last-child { border: none; }
+.dept-card .row span:last-child { font-weight: 600; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
+th { text-align: left; padding: 10px 12px; color: var(--muted); font-weight: 600; font-size: 0.72rem; text-transform: uppercase; letter-spacing: .04em; border-bottom: 2px solid var(--border); background: var(--surface2); }
+td { padding: 10px 12px; border-bottom: 1px solid var(--border); }
+tr:hover td { background: var(--surface2); }
+.badge-pill { display: inline-block; padding: 2px 8px; border-radius: 99px; font-size: 0.7rem; font-weight: 600; background: var(--accent-soft); color: var(--accent); }
+.score-high { color: var(--green); font-weight: 700; }
+.score-low { color: var(--red); font-weight: 700; }
+.search { width: 100%; max-width: 320px; padding: 10px 14px; border: 1px solid var(--border); border-radius: 8px; font-family: inherit; margin-bottom: 14px; font-size: 0.875rem; }
+.chart-box { position: relative; height: 280px; }
+.chart-box.sm { height: 220px; }
+.chart-box.lg { height: 320px; }
+.funnel { display: flex; flex-direction: column; gap: 8px; }
+.funnel-row { display: flex; align-items: center; gap: 12px; }
+.funnel-label { width: 110px; font-size: 0.8rem; font-weight: 600; text-align: right; color: var(--muted); }
+.funnel-bar-wrap { flex: 1; height: 32px; background: var(--surface2); border-radius: 6px; overflow: hidden; }
+.funnel-bar { height: 100%; border-radius: 6px; display: flex; align-items: center; padding-left: 10px; font-size: 0.75rem; font-weight: 600; color: #fff; min-width: 40px; }
+.funnel-pct { width: 48px; font-size: 0.8rem; font-weight: 600; color: var(--muted); }
+footer { text-align: center; padding: 32px 24px; color: var(--muted); font-size: 0.8rem; background: var(--surface); border-top: 1px solid var(--border); }
+footer .footer-logo { height: 56px; width: auto; margin-bottom: 12px; display: inline-block; max-width: 320px; }
+footer a { color: var(--brand); font-weight: 600; text-decoration: none; }
+footer a:hover { text-decoration: underline; }
+@media (max-width: 600px) {
+  .logo-bar { padding: 16px 20px; }
+  .logo-bar img { height: 52px; }
+}
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="header-inner">
+    <h1 id="page-title">SSCET Assessment</h1>
+    <p class="college" id="college-name"></p>
+    <p class="meta" id="meta-line"></p>
+    <p class="day-switch" id="day-switch"></p>
+    <nav class="nav" id="nav">
+      <button class="active" data-panel="overview">Overview</button>
+      <button data-panel="topics">Topic Analysis</button>
+      <button data-panel="programs">Programs</button>
+      <button data-panel="students">Students</button>
+      <button data-panel="insights">Insights & Actions</button>
+    </nav>
+  </div>
+</header>
+
+<main class="main">
+<section class="panel active" id="overview">
+  <div class="kpi-grid" id="kpi-overview"></div>
+  <div class="insight-grid" id="insight-cards"></div>
+  <div class="grid2">
+    <div class="card"><h2>Participation</h2><p class="desc" id="participation-desc"></p><div class="chart-box sm"><canvas id="chartStatus"></canvas></div></div>
+    <div class="card"><h2>Performance bands</h2><p class="desc">Distribution among completed students</p><div class="chart-box sm"><canvas id="chartBands"></canvas></div></div>
+  </div>
+  <div class="card"><h2>Score distribution</h2><p class="desc" id="grade-desc"></p><div class="chart-box"><canvas id="chartGrades"></canvas></div></div>
+  <div class="grid2">
+    <div class="card"><h2>Score vs time spent</h2><p class="desc">Each dot = one student · color = topic spread %</p><div class="chart-box lg"><canvas id="chartScatter"></canvas></div></div>
+    <div class="card"><h2>Score threshold funnel</h2><p class="desc">% of finishers reaching each minimum score</p><div id="funnel"></div></div>
+  </div>
+</section>
+
+<section class="panel" id="topics">
+  <div class="kpi-grid" id="kpi-topics"></div>
+  <div class="grid2">
+    <div class="card"><h2>Topic mastery comparison</h2><p class="desc">Class average score per topic (scaled to each topic max)</p><div class="chart-box sm"><canvas id="chartTopicAvg"></canvas></div></div>
+    <div class="card"><h2>Strongest topic per student</h2><p class="desc">Count of students whose highest % score was in each topic</p><div class="chart-box sm"><canvas id="chartTopicWin"></canvas></div></div>
+  </div>
+  <div class="grid2" id="topic-dist-grid"></div>
+</section>
+
+<section class="panel" id="programs">
+  <div class="card"><h2>Program comparison</h2><p class="desc">Average scores by program (CSE · AI-DS · IT · Cybersecurity)</p><div class="chart-box lg"><canvas id="chartProgs"></canvas></div></div>
+  <div class="grid3" id="prog-cards"></div>
+  <div class="grid2">
+    <div class="card"><h2>Avg score by time bucket</h2><p class="desc">Does longer time = better score?</p><div class="chart-box sm"><canvas id="chartDurPerf"></canvas></div></div>
+    <div class="card"><h2>Performance by start hour</h2><p class="desc">Performance by hour of test start</p><div class="chart-box sm"><canvas id="chartHour"></canvas></div></div>
+  </div>
+</section>
+
+<section class="panel" id="students">
+  <div class="card" id="elite-batch-card" style="border-color:#7c3aed;background:linear-gradient(135deg,#f5f3ff 0%,#fff 100%)">
+    <h2>Elite Batch — separate performance</h2>
+    <p class="desc" id="elite-batch-desc"></p>
+    <div class="kpi-grid" id="elite-kpi"></div>
+    <input type="text" class="search" id="searchElite" placeholder="Search name, ID or email…"/>
+    <div class="table-wrap"><table id="tableElite"><thead><tr id="table-head-elite"></tr></thead><tbody></tbody></table></div>
+  </div>
+  <div class="card">
+    <h2>All students</h2>
+    <p class="desc" id="all-students-desc"></p>
+    <input type="text" class="search" id="searchAll" placeholder="Search name, ID or email…"/>
+    <div class="table-wrap"><table id="tableAll"><thead><tr id="table-head-all"></tr></thead><tbody></tbody></table></div>
+  </div>
+  <div class="card">
+    <h2>Top 15 performers</h2>
+    <input type="text" class="search" id="searchTop" placeholder="Search name or student ID…"/>
+    <div class="table-wrap"><table id="tableTop"><thead><tr id="table-head"></tr></thead><tbody></tbody></table></div>
+  </div>
+  <div class="card">
+    <h2>Students needing intervention (bottom 15)</h2>
+    <div class="table-wrap"><table id="tableBottom"><thead><tr id="table-head2"></tr></thead><tbody></tbody></table></div>
+  </div>
+  <div class="card" id="watch-card" style="display:none">
+    <h2>Topic imbalance alerts</h2>
+    <p class="desc">Large gap between strongest and weakest topic — needs targeted practice</p>
+    <div class="table-wrap"><table id="tableWatch"><thead><tr id="watch-head"></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<section class="panel" id="insights">
+  <div class="insight-grid" id="action-insights"></div>
+  <div class="card"><h2>Diagnostic flags</h2><div class="kpi-grid" id="flags-kpi"></div></div>
+  <div class="card"><h2>Statistical summary</h2><div class="table-wrap"><table id="stats-table"><tbody></tbody></table></div></div>
+</section>
+</main>
+<footer id="footer"></footer>
+
+<script>
+const D = {{DATA_JSON}};
+const M = D.meta;
+const T = M.topics;
+const GMAX = M.grade_max;
+const s = D.summary;
+const f = D.flags;
+const ins = D.insights;
+
+document.title = M.title + ' — Assessment Dashboard';
+document.getElementById('page-title').textContent = M.title + ' — Assessment Intelligence';
+document.getElementById('college-name').textContent = M.college;
+const eliteNote = M.elite_batch_count ? `<span>${M.elite_batch_count} Elite Batch shown separately</span>` : '';
+document.getElementById('meta-line').innerHTML = `<span>${GMAX} marks total</span><span>${M.topics_line}</span><span>${M.date}</span>${eliteNote}`;
+const assessLinks = {
+  assessment1: '/sscet/assessment1/',
+  assessment2: '/sscet/assessment2/',
+  assessment3: '/sscet/assessment3/',
+};
+const curKey = M.assessment_key || '';
+document.getElementById('day-switch').innerHTML = `
+  <a href="/sscet/combined/">Combined</a>
+  <a href="/sscet/assessment1/" ${curKey==='assessment1'?'class="active"':''}>Assessment 1</a>
+  <a href="/sscet/assessment2/" ${curKey==='assessment2'?'class="active"':''}>Assessment 2</a>
+  <a href="/sscet/assessment3/" ${curKey==='assessment3'?'class="active"':''}>Assessment 3</a>
+  <a href="/sscet/">Home</a>`;
+document.getElementById('footer').innerHTML = `${M.college} · ${M.source_file} · <a href="/sscet/">SSCET Home</a> · <a href="/sscet/combined/">Combined</a>`;
+document.getElementById('grade-desc').textContent = `Number of students at each total score (out of ${GMAX})`;
+document.getElementById('participation-desc').textContent = `${s.total} enrolled · completion vs non-attempt`;
+
+Chart.defaults.font.family = "'DM Sans', system-ui, sans-serif";
+Chart.defaults.color = '#64748b';
+const colors = ['#0D47A1', '#1976D2', '#42A5F5', '#1565C0'];
+
+document.querySelectorAll('.nav button').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.nav button').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById(btn.dataset.panel).classList.add('active');
+  });
+});
+
+function mkChart(id, cfg) { const ctx = document.getElementById(id); return ctx ? new Chart(ctx, cfg) : null; }
+
+const topicLine = T.map(t => `${t.short} ${s.topic_means[t.key]}/${t.max}`).join(' · ');
+const topicPctLine = T.map(t => `${s.topic_pcts[t.key]}%`).join(' · ');
+
+document.getElementById('kpi-overview').innerHTML = [
+  [s.completion_rate + '%', 'Completion rate', `${s.finished} of ${s.total}`, ''],
+  [s.grade_mean, 'Mean score', `/ ${GMAX} · σ ${s.grade_std}`, ''],
+  [s.grade_median, 'Median score', `Q1 ${s.q25} · Q3 ${s.q75}`, ''],
+  [topicLine, 'Topic averages', topicPctLine + ' mastery', 'green'],
+  [s.duration_median + ' min', 'Median time', 'Mean ' + s.duration_mean + ' min', ''],
+  [s.pass_80, `Scored ≥${GMAX*0.8}`, s.pass_60 + ` scored ≥${GMAX*0.6} (60%)`, 'green'],
+  [s.not_attempted, 'Not attempted', (100*s.not_attempted/s.total).toFixed(1) + '% of cohort', 'amber'],
+  [s.grade_max + '/' + GMAX, 'Highest score', 'Lowest ' + s.grade_min, '']
+].map(([v,l,sub,cls]) => `<div class="kpi"><div class="val ${cls}">${v}</div><div class="lbl">${l}</div><div class="sub">${sub}</div></div>`).join('');
+
+document.getElementById('insight-cards').innerHTML = `
+  <div class="insight success"><strong>Strength</strong>${ins.stronger_topic} leads (${ins.stronger_mean}/${ins.stronger_max}). Weakest: ${ins.weaker_topic} (${ins.weaker_mean}/${ins.weaker_max}).</div>
+  <div class="insight info"><strong>Time ≠ score</strong>Correlation between duration and grade is ${s.corr_grade_dur} — time spent does not strongly predict score.</div>
+  <div class="insight danger"><strong>At risk</strong>${f.critical} students below 60% (${GMAX*0.6}/${GMAX}). ${f.topic_zero} scored 0 on ${f.zero_topic_name}.</div>
+  <div class="insight warn"><strong>Topic spread</strong>${f.topic_imbalance} students with ≥35% gap between best and worst topic.</div>
+`;
+
+document.getElementById('kpi-topics').innerHTML = T.map(t => [
+  s.topic_pcts[t.key] + '%', t.short + ' mastery', `Avg ${s.topic_means[t.key]}/${t.max}`
+]).concat([[ins.stronger_topic, 'Strongest topic', 'Class avg leader']])
+.map(([v,l,sub]) => `<div class="kpi"><div class="val">${v}</div><div class="lbl">${l}</div><div class="sub">${sub}</div></div>`).join('');
+
+const funnelColors = ['#002171','#0D47A1','#1565C0','#1976D2','#42A5F5'];
+document.getElementById('funnel').innerHTML = '<div class="funnel">' + D.thresholds.map((t,i) => `
+  <div class="funnel-row">
+    <span class="funnel-label">≥ ${t.threshold} (${t.pct}%)</span>
+    <div class="funnel-bar-wrap"><div class="funnel-bar" style="width:${t.rate}%;background:${funnelColors[i]}">${t.count}</div></div>
+    <span class="funnel-pct">${t.rate}%</span>
+  </div>`).join('') + '</div>';
+
+mkChart('chartStatus', { type: 'doughnut', data: { labels: D.status.map(x=>x.label), datasets: [{ data: D.status.map(x=>x.value), backgroundColor: ['#059669','#cbd5e1'], borderWidth: 0 }] }, options: { plugins: { legend: { position: 'bottom' } }, cutout: '65%' } });
+
+const bandLabels = D.band_order.filter(b => D.bands[b]);
+mkChart('chartBands', { type: 'bar', data: { labels: bandLabels, datasets: [{ data: bandLabels.map(b=>D.bands[b]), backgroundColor: bandLabels.map(b=>D.band_colors[b]), borderRadius: 6 }] }, options: { indexAxis: 'y', plugins: { legend: { display: false } }, scales: { x: { beginAtZero: true } } } });
+
+const gh = D.grade_hist;
+const ghLabels = Object.keys(gh).sort((a,b)=>+b-+a);
+mkChart('chartGrades', { type: 'bar', data: { labels: ghLabels.map(g=>g+'/'+GMAX), datasets: [{ data: ghLabels.map(g=>gh[g]), backgroundColor: '#0D47A1', borderRadius: 4 }] }, options: { plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true } } } });
+
+const scatterColors = D.scatter.map(p => p.gap >= 35 ? 'rgba(220,38,38,0.65)' : p.gap <= 15 ? 'rgba(5,150,105,0.65)' : 'rgba(13,71,161,0.55)');
+mkChart('chartScatter', { type: 'scatter', data: { datasets: [{ data: D.scatter.map(p=>({x:p.x,y:p.y})), backgroundColor: scatterColors, pointRadius: 5 }] }, options: { scales: { x: { title: { display: true, text: 'Duration (minutes)' } }, y: { title: { display: true, text: 'Total score (/' + GMAX + ')' }, min: 0, max: GMAX } }, plugins: { legend: { display: false } } } });
+
+const topicChartMax = Math.max(...T.map(t => t.max));
+mkChart('chartTopicAvg', { type: 'bar', data: { labels: T.map(t=>t.name), datasets: [{ label: 'Avg score', data: T.map(t=>s.topic_means[t.key]), backgroundColor: colors, borderRadius: 8 }] }, options: { plugins: { legend: { display: false }, tooltip: { callbacks: { label: ctx => { const t=T[ctx.dataIndex]; return `${t.short}: ${ctx.raw}/${t.max} (${s.topic_pcts[t.key]}%)`; } } } }, scales: { y: { beginAtZero: true, suggestedMax: topicChartMax } } } });
+
+mkChart('chartTopicWin', { type: 'doughnut', data: { labels: T.map(t=>t.short+' highest'), datasets: [{ data: T.map(t=>D.topic_winners[t.key]), backgroundColor: colors, borderWidth: 0 }] }, options: { plugins: { legend: { position: 'bottom' } }, cutout: '55%' } });
+
+document.getElementById('topic-dist-grid').innerHTML = T.map((t,i) => `
+  <div class="card"><h2>${t.name} distribution</h2><p class="desc">Students at each score (0–${t.max})</p><div class="chart-box sm"><canvas id="dist-${t.key}"></canvas></div></div>
+`).join('');
+T.forEach((t,i) => {
+  const labels = Array.from({length: t.max+1}, (_,j)=>String(j));
+  const dist = D.topic_dists[t.key];
+  mkChart('dist-'+t.key, { type: 'bar', data: { labels, datasets: [{ data: labels.map(k=>dist[k]||0), backgroundColor: colors[i], borderRadius: 3 }] }, options: { plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true } } } });
+});
+
+const progs = D.programs;
+const progDatasets = [{ label: 'Avg /'+GMAX, data: progs.map(d=>d.avg_grade), backgroundColor: '#0D47A1', borderRadius: 4 }];
+T.forEach((t,i) => progDatasets.push({ label: t.short+' /'+t.max, data: progs.map(d=>d['avg_'+t.key]), backgroundColor: colors[i], borderRadius: 4 }));
+mkChart('chartProgs', { type: 'bar', data: { labels: progs.map(d=>d.label), datasets: progDatasets }, options: { scales: { y: { beginAtZero: true, suggestedMax: GMAX } } } });
+
+document.getElementById('prog-cards').innerHTML = progs.map(d => `
+  <div class="dept-card">
+    <span class="badge">${d.label}</span>
+    <div class="row"><span>Enrolled</span><span>${d.enrolled}</span></div>
+    <div class="row"><span>Completed</span><span>${d.finished}</span></div>
+    <div class="row"><span>Attempt rate</span><span style="color:${d.attempt_rate<80?'var(--red)':'var(--green)'}">${d.attempt_rate}%</span></div>
+    <div class="row"><span>Avg score</span><span>${d.avg_grade}/${GMAX}</span></div>
+    <div class="row"><span>${T.map(t=>t.short).join(' · ')}</span><span>${T.map(t=>d['avg_'+t.key]).join(' · ')}</span></div>
+    <div class="row"><span>Median time</span><span>${d.median_dur} min</span></div>
+  </div>
+`).join('');
+
+mkChart('chartDurPerf', { type: 'bar', data: { labels: D.dur_performance.map(x=>x.dur_bucket), datasets: [{ data: D.dur_performance.map(x=>x.avg_grade), backgroundColor: '#0D47A1', borderRadius: 6 }] }, options: { plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true } } } });
+
+if (D.hour_performance.length) {
+  mkChart('chartHour', { type: 'bar', data: { labels: D.hour_performance.map(h => { const hr=h.hour>12?h.hour-12:h.hour; return hr+':00 '+(h.hour>=12?'PM':'AM'); }), datasets: [
+    { label: 'Avg score', data: D.hour_performance.map(h=>h.avg), backgroundColor: '#0D47A1', borderRadius: 6, yAxisID: 'y' },
+    { label: 'Students', data: D.hour_performance.map(h=>h.count), backgroundColor: '#94a3b8', borderRadius: 6, yAxisID: 'y1' }
+  ] }, options: { scales: { y: { position: 'left' }, y1: { position: 'right', grid: { drawOnChartArea: false } } } } });
+}
+
+const headCols = ['#','Register No.','Name','Program','Score',...T.map(t=>t.short),'Duration'];
+document.getElementById('table-head-all').innerHTML = headCols.map(c=>`<th>${c}</th>`).join('');
+document.getElementById('table-head').innerHTML = headCols.map(c=>`<th>${c}</th>`).join('');
+document.getElementById('table-head2').innerHTML = headCols.map(c=>`<th>${c}</th>`).join('');
+document.getElementById('watch-head').innerHTML = ['Register No.','Name','Score',...T.map(t=>t.short),'<th>Alert</th>'].map(c=>`<th>${c}</th>`).join('');
+document.getElementById('all-students-desc').textContent = `${D.all_students.length} students who completed the assessment — full score breakdown`;
+
+function renderRows(id, rows, rank=true) {
+  document.querySelector(`#${id} tbody`).innerHTML = rows.map((r,i) => {
+    const cls = r.grade >= GMAX*0.8 ? 'score-high' : r.grade < GMAX*0.6 ? 'score-low' : '';
+    const topicCells = T.map(t=>`<td>${r.scores[t.key]}</td>`).join('');
+    return `<tr data-search="${(r.id+r.name+r.email||'').toLowerCase()}"><td>${rank ? i+1 : ''}</td><td class="mono">${r.id}</td><td>${r.name}</td><td><span class="badge-pill">${r.program}</span></td><td class="${cls}">${r.grade}</td>${topicCells}<td>${r.duration}</td></tr>`;
+  }).join('');
+}
+renderRows('tableAll', D.all_students);
+renderRows('tableTop', D.top15);
+renderRows('tableBottom', D.bottom15);
+
+const EB = D.elite_batch || { students: [], summary: {} };
+const EBS = EB.summary || {};
+document.getElementById('elite-batch-desc').textContent = `${EB.students.length} Elite Batch students — tracked separately, not included in main cohort analytics`;
+document.getElementById('elite-kpi').innerHTML = [
+  [EBS.total || 0, 'Enrolled', 'Elite Batch roster', ''],
+  [EBS.finished || 0, 'Completed', (EBS.completion_rate || 0) + '% completion', 'green'],
+  [EBS.grade_mean || 0, 'Class avg', 'Out of ' + GMAX, ''],
+  [EBS.pass_60 || 0, '≥60%', 'Students at pass threshold', ''],
+].map(([v,l,sub,cls]) => `<div class="kpi"><div class="val ${cls}">${v}</div><div class="lbl">${l}</div><div class="sub">${sub}</div></div>`).join('');
+document.getElementById('table-head-elite').innerHTML = headCols.map(c=>`<th>${c}</th>`).join('');
+renderRows('tableElite', EB.students);
+
+if (D.watch_list.length) {
+  document.getElementById('watch-card').style.display = 'block';
+  document.querySelector('#tableWatch tbody').innerHTML = D.watch_list.map(w => {
+    const topicCells = T.map(t=>`<td>${w.scores[t.key]}</td>`).join('');
+    return `<tr><td class="mono">${w.id}</td><td>${w.name}</td><td>${w.grade}</td>${topicCells}<td>${w.issue}</td></tr>`;
+  }).join('');
+}
+
+document.getElementById('searchTop').addEventListener('input', e => {
+  const q = e.target.value.toLowerCase();
+  document.querySelectorAll('#tableTop tbody tr').forEach(tr => { tr.style.display = tr.dataset.search.includes(q) ? '' : 'none'; });
+});
+document.getElementById('searchAll').addEventListener('input', e => {
+  const q = e.target.value.toLowerCase();
+  document.querySelectorAll('#tableAll tbody tr').forEach(tr => { tr.style.display = tr.dataset.search.includes(q) ? '' : 'none'; });
+});
+document.getElementById('searchElite').addEventListener('input', e => {
+  const q = e.target.value.toLowerCase();
+  document.querySelectorAll('#tableElite tbody tr').forEach(tr => { tr.style.display = tr.dataset.search.includes(q) ? '' : 'none'; });
+});
+
+const durBest = D.dur_performance.reduce((a,b)=>!a||b.avg_grade>a.avg_grade?b:a,null);
+const durWorst = D.dur_performance.reduce((a,b)=>!a||b.avg_grade<b.avg_grade?b:a,null);
+document.getElementById('action-insights').innerHTML = `
+  <div class="insight warn"><strong>Priority 1 — ${ins.weaker_topic}</strong>Class avg ${ins.weaker_mean}/${ins.weaker_max}. Schedule focused revision sessions.</div>
+  <div class="insight warn"><strong>Priority 2 — Zero scores</strong>${f.topic_zero} students scored 0 on ${f.zero_topic_name} despite finishing.</div>
+  <div class="insight info"><strong>Priority 3 — High performers</strong>${D.bands.Excellent||0} students in Excellent band (≥90%). Highest: ${s.grade_max}/${GMAX}.</div>
+  <div class="insight danger"><strong>Priority 4 — Below 60%</strong>${f.critical} students scored under ${GMAX*0.6}/${GMAX}.</div>
+  ${durBest?`<div class="insight info"><strong>Priority 5 — Duration</strong>Best avg in "${durBest.dur_bucket}" (${durBest.avg_grade}/${GMAX}). Worst: "${durWorst?.dur_bucket}" (${durWorst?.avg_grade}/${GMAX}).</div>`:''}
+`;
+
+document.getElementById('flags-kpi').innerHTML = [
+  [f.critical, 'Below 60%', 'red'],
+  [f.topic_zero, 'Zero on '+f.zero_topic_short, ''],
+  [f.topic_imbalance, 'Topic imbalance', ''],
+  [f.rush_attempts, 'Under 10 min', ''],
+  [s.not_attempted, 'Not attempted', 'amber'],
+].map(([v,l,cls]) => `<div class="kpi"><div class="val ${cls}">${v}</div><div class="lbl">${l}</div></div>`).join('');
+
+document.querySelector('#stats-table tbody').innerHTML = [
+  ['Cohort size', s.total],
+  ['Completion rate', s.completion_rate + '%'],
+  ['Mean · Median · Std Dev', `${s.grade_mean} · ${s.grade_median} · ${s.grade_std}`],
+  ['Interquartile range', `${s.q25} – ${s.q75}`],
+  ['Topic means', T.map(t=>`${t.short} ${s.topic_means[t.key]}/${t.max}`).join(' · ')],
+  ['Grade–Duration correlation', s.corr_grade_dur],
+  [`Students ≥80% (${GMAX*0.8}/${GMAX})`, `${s.pass_80} (${(100*s.pass_80/s.finished).toFixed(1)}%)`],
+  [`Students ≥60% (${GMAX*0.6}/${GMAX})`, `${s.pass_60} (${(100*s.pass_60/s.finished).toFixed(1)}%)`],
+  ['Excellent band (≥90%)', D.bands.Excellent || 0],
+  ['Programs', progs.map(p=>p.label).join(', ')],
+].map(([k,v]) => `<tr><td style="font-weight:600;width:40%">${k}</td><td>${v}</td></tr>`).join('');
+</script>
+</body>
+</html>

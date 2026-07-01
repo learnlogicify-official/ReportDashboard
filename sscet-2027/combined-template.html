@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>SSCET 2027 Combined Analysis</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+:root{--bg:#f0f4fa;--surface:#fff;--border:#e2e8f0;--text:#0f172a;--muted:#64748b;--accent:#0D47A1;--green:#059669;--radius:12px;--shadow:0 1px 3px rgba(15,23,42,.06)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+.mono{font-family:'JetBrains Mono',monospace;font-size:.85em}
+.header{background:linear-gradient(135deg,#002171,#0D47A1,#1976D2);color:#fff;padding:24px 32px 0}
+.header-inner,.main{max-width:1280px;margin:0 auto}
+.header h1{font-size:1.55rem;font-weight:700}
+.header .meta{opacity:.88;font-size:.9rem;margin-top:8px}
+.header .meta span{margin-right:14px}
+.nav{margin:18px auto 0;display:flex;gap:4px;flex-wrap:wrap;background:rgba(255,255,255,.12);border-radius:10px;padding:4px;width:fit-content}
+.nav button{background:transparent;border:none;color:rgba(255,255,255,.8);padding:10px 14px;border-radius:8px;cursor:pointer;font:inherit;font-size:.82rem;font-weight:500}
+.nav button.active{background:#fff;color:var(--accent)}
+.main{padding:24px 32px 48px}
+.panel{display:none}.panel.active{display:block}
+.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-bottom:20px}
+.kpi{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:14px;box-shadow:var(--shadow)}
+.kpi .val{font-size:1.4rem;font-weight:700;color:var(--accent)}
+.kpi .lbl{font-size:.72rem;color:var(--muted);margin-top:3px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px;margin-bottom:18px;box-shadow:var(--shadow)}
+.card h2{font-size:1rem;font-weight:600;margin-bottom:4px}
+.card .desc{font-size:.8rem;color:var(--muted);margin-bottom:14px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:900px){.grid2{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse;font-size:.8rem}
+th{text-align:left;padding:8px 10px;color:var(--muted);font-size:.68rem;text-transform:uppercase;border-bottom:2px solid var(--border);background:#f8fafc}
+td{padding:8px 10px;border-bottom:1px solid var(--border);vertical-align:top}
+tr:hover td{background:#f8fafc}
+.search{width:100%;max-width:400px;padding:10px 14px;border:1px solid var(--border);border-radius:8px;font:inherit;margin-bottom:12px}
+.chart-box{height:280px;position:relative}
+.chart-box.sm{height:220px}
+.badge{display:inline-block;padding:2px 8px;border-radius:99px;font-size:.65rem;font-weight:700}
+.b-Excellent{background:#ecfdf5;color:#059669}
+.b-Good{background:#eff6ff;color:#2563eb}
+.b-Average{background:#f1f5f9;color:#64748b}
+.b-Needs{background:#fffbeb;color:#d97706}
+.b-Critical{background:#fef2f2;color:#dc2626}
+.day-link{color:var(--accent);font-weight:600;text-decoration:none}
+.domain-block{border-left:4px solid var(--accent);padding-left:14px;margin-bottom:20px}
+.student-card{border:1px solid var(--border);border-radius:10px;margin-bottom:10px;overflow:hidden}
+.student-head{padding:12px 14px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;background:#f8fafc;gap:12px;flex-wrap:wrap}
+.student-head:hover{background:#f1f5f9}
+.student-body{display:none;padding:14px;border-top:1px solid var(--border)}
+.student-card.open .student-body{display:block}
+.domain-summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;margin:12px 0}
+.domain-box{border:1px solid var(--border);border-radius:8px;padding:10px;background:#fafbff}
+.assess-block{border:1px solid var(--border);border-radius:8px;padding:12px;margin-top:10px;background:#fff}
+.topic-row{font-size:.78rem;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.topic-row:last-child{border:none}
+footer{text-align:center;padding:20px;color:var(--muted);font-size:.75rem}
+footer a{color:var(--accent);text-decoration:none;font-weight:600}
+</style>
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <h1 id="page-title"></h1>
+    <p class="meta" id="meta-line"></p>
+    <nav class="nav">
+      <button class="active" data-panel="overview">Overview</button>
+      <button data-panel="assessments">18 Assessments</button>
+      <button data-panel="domains">Domain Trends</button>
+      <button data-panel="feedback">Student Feedback</button>
+    </nav>
+  </div>
+</header>
+<main class="main">
+<section class="panel active" id="overview">
+  <div class="kpi-grid" id="kpi"></div>
+  <div class="grid2">
+    <div class="card"><h2>Mean score trend</h2><p class="desc">Class average /100 across 18 assessments</p><div class="chart-box"><canvas id="chartMean"></canvas></div></div>
+    <div class="card"><h2>Domain performance</h2><p class="desc">Average class % by topic domain (all attempts)</p><div class="chart-box"><canvas id="chartDomainAvg"></canvas></div></div>
+  </div>
+</section>
+<section class="panel" id="assessments">
+  <div class="card"><h2>Assessment timeline</h2><p class="desc">All 18 assessments with dates and section titles</p>
+  <div class="table-wrap"><table id="assess-table"><thead><tr>
+    <th>#</th><th>Date</th><th>Title</th><th>Topics</th><th>Done</th><th>Mean</th><th>≥60%</th><th></th>
+  </tr></thead><tbody></tbody></table></div></div>
+</section>
+<section class="panel" id="domains">
+  <div id="domain-trends"></div>
+</section>
+<section class="panel" id="feedback">
+  <div class="card">
+    <h2>Student feedback — all domains across 18 assessments</h2>
+    <p class="desc">Domain summary + per-assessment section feedback for every student</p>
+    <input type="text" class="search" id="searchStudents" placeholder="Search register, name or email…"/>
+    <div id="student-list"></div>
+  </div>
+</section>
+</main>
+<footer id="footer"></footer>
+<script>
+const D = {{DATA_JSON}};
+const S = D.series, M = D.meta;
+document.title = M.title;
+document.getElementById('page-title').textContent = M.title;
+document.getElementById('meta-line').innerHTML = `<span>${M.batch}</span><span>${M.total_assessments} assessments</span><span>${M.period}</span><span>${M.grade_max} marks each</span>`;
+document.getElementById('footer').innerHTML = `${M.college} · <a href="/">Home</a>`;
+
+document.querySelectorAll('.nav button').forEach(btn => btn.addEventListener('click', () => {
+  document.querySelectorAll('.nav button').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById(btn.dataset.panel).classList.add('active');
+}));
+
+document.getElementById('kpi').innerHTML = [
+  [S.cohort_size, 'Cohort', 'unique students'],
+  [M.total_assessments, 'Assessments', M.period.split('–')[0].trim()+'…'],
+  [S.students_attempted, 'Attempters', '≥1 assessment'],
+  [S.students_all, 'All '+M.total_assessments, S.all_pct+'%'],
+  [S.series_mean, 'Series mean', '/'+M.grade_max+' per test'],
+  [S.series_completion_avg+'%', 'Avg completion', ''],
+].map(([v,l,sub]) => `<div class="kpi"><div class="val">${v}</div><div class="lbl">${l}</div><div style="font-size:.68rem;color:var(--muted)">${sub}</div></div>`).join('');
+
+Chart.defaults.font.family = "'DM Sans',system-ui,sans-serif";
+const assess = D.assessments;
+new Chart(document.getElementById('chartMean'), {
+  type: 'line',
+  data: {
+    labels: assess.map(a => 'A'+a.num),
+    datasets: [{ label: 'Mean /100', data: assess.map(a=>a.mean), borderColor: '#0D47A1', backgroundColor: 'rgba(13,71,161,.1)', fill: true, tension: .3 }]
+  },
+  options: { scales: { y: { min: 0, max: 100 } }, plugins: { legend: { display: false } } }
+});
+new Chart(document.getElementById('chartDomainAvg'), {
+  type: 'bar',
+  data: {
+    labels: D.domain_analysis.map(d => d.domain),
+    datasets: [{ label: 'Avg class %', data: D.domain_analysis.map(d => d.avg_class_pct), backgroundColor: '#1976D2', borderRadius: 6 }]
+  },
+  options: { scales: { y: { max: 100 } }, plugins: { legend: { display: false } } }
+});
+
+document.querySelector('#assess-table tbody').innerHTML = assess.map(a => `<tr>
+  <td><strong>A${a.num}</strong></td><td>${a.date}</td><td>${a.subtitle}</td>
+  <td style="font-size:.75rem;max-width:220px">${a.topics}</td>
+  <td>${a.finished}/${a.total}</td><td>${a.mean}</td><td>${a.pass_60}</td>
+  <td><a class="day-link" href="${a.link}">Open →</a></td>
+</tr>`).join('');
+
+document.getElementById('domain-trends').innerHTML = D.domain_analysis.map(d => `
+  <div class="card domain-block">
+    <h2>${d.domain}</h2>
+    <p class="desc">${d.attempts} assessment(s) · series avg ${d.avg_class_pct}%</p>
+    <div class="chart-box sm"><canvas id="chart-${d.short}"></canvas></div>
+    <table style="margin-top:12px"><thead><tr><th>Assessment</th><th>Date</th><th>Section</th><th>Class avg</th><th>Avg %</th></tr></thead><tbody>
+    ${d.timeline.map(t => `<tr><td>A${t.assessment_num}</td><td>${t.date}</td><td>${t.section}</td><td>${t.class_avg}/${t.max}</td><td>${t.class_avg_pct}%</td></tr>`).join('')}
+    </tbody></table>
+  </div>`).join('');
+
+D.domain_analysis.forEach(d => {
+  new Chart(document.getElementById('chart-'+d.short), {
+    type: 'line',
+    data: {
+      labels: d.timeline.map(t => 'A'+t.assessment_num),
+      datasets: [{ label: d.domain+' %', data: d.timeline.map(t=>t.class_avg_pct), borderColor: '#0D47A1', tension: .3 }]
+    },
+    options: { scales: { y: { max: 100 } }, plugins: { legend: { display: false } } }
+  });
+});
+
+function bandClass(b) { return b.startsWith('Needs') ? 'b-Needs' : 'b-'+b.split(' ')[0]; }
+
+document.getElementById('student-list').innerHTML = D.students.map(st => `
+  <div class="student-card" data-search="${(st.id+st.name+st.email).toLowerCase()}">
+    <div class="student-head" onclick="this.parentElement.classList.toggle('open')">
+      <div><strong>${st.name}</strong> <span class="mono">${st.id}</span></div>
+      <div>${st.assessments_done}/${M.total_assessments} done · avg ${st.series_avg}/${M.grade_max} <span style="opacity:.6">▼</span></div>
+    </div>
+    <div class="student-body">
+      <h3 style="font-size:.85rem;margin-bottom:8px">Domain summary</h3>
+      <div class="domain-summary">${st.domain_summary.map(d => `
+        <div class="domain-box">
+          <strong>${d.domain}</strong> · ${d.attempts} attempt(s) · avg ${d.avg_pct}%
+          <span class="badge ${bandClass(d.band)}">${d.band}</span>
+          <div style="font-size:.78rem;color:var(--muted);margin-top:6px">${d.feedback}</div>
+        </div>`).join('')}</div>
+      <h3 style="font-size:.85rem;margin:16px 0 8px">Assessment-by-assessment feedback</h3>
+      ${st.assessment_feedback.map(a => `
+        <div class="assess-block">
+          <div><strong>A${a.num}</strong> · ${a.date} · ${a.grade}/${M.grade_max}</div>
+          <div style="font-size:.78rem;color:var(--muted);margin:4px 0">${a.overall_feedback}</div>
+          ${a.topics.map(t => `<div class="topic-row">
+            <strong>${t.domain}</strong> (${t.section}): ${t.score}/${t.max} (${t.pct}%)
+            <span class="badge ${bandClass(t.band)}">${t.band}</span>
+            <div style="color:var(--muted);margin-top:2px">${t.feedback}</div>
+          </div>`).join('')}
+        </div>`).join('')}
+    </div>
+  </div>`).join('');
+
+document.getElementById('searchStudents').addEventListener('input', e => {
+  const q = e.target.value.toLowerCase();
+  document.querySelectorAll('.student-card').forEach(c => {
+    c.style.display = c.dataset.search.includes(q) ? '' : 'none';
+  });
+});
+</script>
+</body>
+</html>

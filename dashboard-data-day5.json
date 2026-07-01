@@ -1,0 +1,1868 @@
+{
+  "meta": {
+    "day": 5,
+    "date": "5 June 2026",
+    "topic1_name": "Mixtures & Alligations",
+    "topic2_name": "Directions",
+    "topic1_short": "M&A",
+    "topic2_short": "DIR",
+    "topics_line": "Mixtures & Alligations (10) \u00b7 Directions (10) \u00b7 Coding & Decoding (10)",
+    "source_file": "KPRCAS - Day 5 - Assessment Report.xlsx",
+    "topic_count": 3,
+    "topic_max": 10,
+    "topic3_name": "Coding & Decoding",
+    "topic3_short": "CD"
+  },
+  "summary": {
+    "total": 126,
+    "finished": 95,
+    "not_attempted": 31,
+    "completion_rate": 75.4,
+    "grade_mean": 21.25,
+    "grade_median": 22.0,
+    "grade_std": 3.87,
+    "grade_max": 26.0,
+    "tsd_mean": 4.57,
+    "cc_mean": 8.84,
+    "tsd_pct": 45.7,
+    "cc_pct": 88.4,
+    "duration_mean": 24.7,
+    "duration_median": 22.7,
+    "corr_grade_dur": -0.269,
+    "corr_tsd_cc": 0.299,
+    "q25": 20.0,
+    "q75": 23.5,
+    "pass_50": 91,
+    "pass_80": 24,
+    "br_mean": 7.84,
+    "br_pct": 78.4
+  },
+  "bands": {
+    "Average": 55,
+    "Good": 24,
+    "Below Average": 12,
+    "Critical": 4
+  },
+  "band_order": [
+    "Excellent",
+    "Good",
+    "Average",
+    "Below Average",
+    "Critical"
+  ],
+  "band_colors": {
+    "Excellent": "#22c55e",
+    "Good": "#3b82f6",
+    "Average": "#94a3b8",
+    "Below Average": "#f59e0b",
+    "Critical": "#ef4444"
+  },
+  "thresholds": [
+    {
+      "threshold": 15,
+      "count": 91,
+      "pct": 95.8
+    },
+    {
+      "threshold": 18,
+      "count": 85,
+      "pct": 89.5
+    },
+    {
+      "threshold": 21,
+      "count": 69,
+      "pct": 72.6
+    },
+    {
+      "threshold": 24,
+      "count": 24,
+      "pct": 25.3
+    },
+    {
+      "threshold": 27,
+      "count": 0,
+      "pct": 0.0
+    }
+  ],
+  "status": [
+    {
+      "label": "Completed",
+      "value": 95
+    },
+    {
+      "label": "Not Attempted",
+      "value": 31
+    }
+  ],
+  "grade_hist": {
+    "26": 1,
+    "25": 10,
+    "24": 13,
+    "23": 17,
+    "22": 14,
+    "21": 14,
+    "20": 10,
+    "19": 4,
+    "18": 2,
+    "17": 1,
+    "16": 2,
+    "15": 3,
+    "14": 1,
+    "13": 1,
+    "5": 1,
+    "0": 1
+  },
+  "tsd_dist": {
+    "0": 1,
+    "1": 0,
+    "2": 4,
+    "3": 6,
+    "4": 25,
+    "5": 46,
+    "6": 13,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0
+  },
+  "cc_dist": {
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 0,
+    "6": 0,
+    "7": 10,
+    "8": 9,
+    "9": 36,
+    "10": 37
+  },
+  "br_dist": {
+    "0": 3,
+    "1": 0,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 4,
+    "6": 5,
+    "7": 8,
+    "8": 33,
+    "9": 24,
+    "10": 15
+  },
+  "topic_compare": {
+    "tsd_stronger": 3,
+    "cc_stronger": 78,
+    "br_stronger": 14
+  },
+  "dur_performance": [
+    {
+      "dur_bucket": "10-20 min",
+      "avg_grade": 21.74,
+      "count": 38
+    },
+    {
+      "dur_bucket": "20-30 min",
+      "avg_grade": 22.04,
+      "count": 24
+    },
+    {
+      "dur_bucket": "30-40 min",
+      "avg_grade": 21.06,
+      "count": 17
+    },
+    {
+      "dur_bucket": "40+ min",
+      "avg_grade": 18.23,
+      "count": 13
+    },
+    {
+      "dur_bucket": "<10 min",
+      "avg_grade": 23.0,
+      "count": 3
+    }
+  ],
+  "hour_performance": [
+    {
+      "hour": 19,
+      "count": 62,
+      "avg": 21.63
+    },
+    {
+      "hour": 20,
+      "count": 33,
+      "avg": 20.55
+    }
+  ],
+  "programs": [
+    {
+      "program": "AA",
+      "enrolled": 44,
+      "finished": 38,
+      "not_attempted": 6,
+      "attempt_rate": 86.4,
+      "avg_grade": 21.68,
+      "avg_tsd": 4.71,
+      "avg_cc": 9.08,
+      "median_dur": 24.2,
+      "avg_br": 7.89
+    },
+    {
+      "program": "AB",
+      "enrolled": 29,
+      "finished": 20,
+      "not_attempted": 9,
+      "attempt_rate": 69.0,
+      "avg_grade": 19.9,
+      "avg_tsd": 4.25,
+      "avg_cc": 8.15,
+      "median_dur": 17.8,
+      "avg_br": 7.5
+    },
+    {
+      "program": "AD",
+      "enrolled": 19,
+      "finished": 11,
+      "not_attempted": 8,
+      "attempt_rate": 57.9,
+      "avg_grade": 22.0,
+      "avg_tsd": 4.91,
+      "avg_cc": 9.0,
+      "median_dur": 19.7,
+      "avg_br": 8.09
+    },
+    {
+      "program": "AJ",
+      "enrolled": 34,
+      "finished": 26,
+      "not_attempted": 8,
+      "attempt_rate": 76.5,
+      "avg_grade": 21.35,
+      "avg_tsd": 4.46,
+      "avg_cc": 8.96,
+      "median_dur": 23.7,
+      "avg_br": 7.92
+    }
+  ],
+  "top15": [
+    [
+      "242AA2358",
+      "UDAYAKEERTHI K",
+      26.0,
+      6.0,
+      10.0,
+      10.0,
+      "33 mins 14 secs",
+      "AA"
+    ],
+    [
+      "242AD0051",
+      "AKSHAYA R",
+      25.0,
+      5.0,
+      10.0,
+      10.0,
+      "19 mins 14 secs",
+      "AD"
+    ],
+    [
+      "242AA2319",
+      "BOOPATHI P",
+      25.0,
+      5.0,
+      10.0,
+      10.0,
+      "20 mins 3 secs",
+      "AA"
+    ],
+    [
+      "242AA2413",
+      "DHARATHI G",
+      25.0,
+      6.0,
+      9.0,
+      10.0,
+      "41 mins 34 secs",
+      "AA"
+    ],
+    [
+      "242AD0037",
+      "GOKUL S S",
+      25.0,
+      5.0,
+      10.0,
+      10.0,
+      "7 mins 34 secs",
+      "AD"
+    ],
+    [
+      "242AB0189",
+      "MANJU BHARGAVI P",
+      25.0,
+      5.0,
+      10.0,
+      10.0,
+      "17 mins 35 secs",
+      "AB"
+    ],
+    [
+      "242AA2396",
+      "RITHIKA M",
+      25.0,
+      6.0,
+      10.0,
+      9.0,
+      "14 mins 46 secs",
+      "AA"
+    ],
+    [
+      "242AA2331",
+      "SABARISH V",
+      25.0,
+      5.0,
+      10.0,
+      10.0,
+      "12 mins 16 secs",
+      "AA"
+    ],
+    [
+      "242AJ0494",
+      "SOWMIYA M",
+      25.0,
+      5.0,
+      10.0,
+      10.0,
+      "21 mins",
+      "AJ"
+    ],
+    [
+      "242AB0192",
+      "SRIDHAR S",
+      25.0,
+      5.0,
+      10.0,
+      10.0,
+      "16 mins 20 secs",
+      "AB"
+    ],
+    [
+      "242AD0081",
+      "VISALI K",
+      25.0,
+      6.0,
+      10.0,
+      9.0,
+      "24 mins 46 secs",
+      "AD"
+    ],
+    [
+      "242AJ0464",
+      "ANUKIRUTHIKA J",
+      24.0,
+      5.0,
+      10.0,
+      9.0,
+      "22 mins 18 secs",
+      "AJ"
+    ],
+    [
+      "242AJ0502",
+      "DINESHKUMAR K",
+      24.0,
+      5.0,
+      9.0,
+      10.0,
+      "24 mins 23 secs",
+      "AJ"
+    ],
+    [
+      "242AJ0503",
+      "KALAIVANI K",
+      24.0,
+      5.0,
+      10.0,
+      9.0,
+      "28 mins 16 secs",
+      "AJ"
+    ],
+    [
+      "242AJ0468",
+      "KAVINAYA J",
+      24.0,
+      6.0,
+      10.0,
+      8.0,
+      "10 mins 18 secs",
+      "AJ"
+    ]
+  ],
+  "bottom15": [
+    [
+      "242AB0199",
+      "ESHWARAN G R",
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      "45 mins",
+      "AB"
+    ],
+    [
+      "242AJ0469",
+      "KAVYASRI S",
+      5.0,
+      5.0,
+      0.0,
+      0.0,
+      "34 mins 27 secs",
+      "AJ"
+    ],
+    [
+      "242AA2356",
+      "DEVAKI L",
+      13.0,
+      3.0,
+      7.0,
+      3.0,
+      "45 mins 43 secs",
+      "AA"
+    ],
+    [
+      "242AB0198",
+      "SAMEERA H",
+      14.0,
+      5.0,
+      4.0,
+      5.0,
+      "11 mins 21 secs",
+      "AB"
+    ],
+    [
+      "242AJ0506",
+      "MADHUMITHA G",
+      15.0,
+      2.0,
+      9.0,
+      4.0,
+      "44 mins 57 secs",
+      "AJ"
+    ],
+    [
+      "242AA2416",
+      "NANTHAKISHOORE K",
+      15.0,
+      2.0,
+      7.0,
+      6.0,
+      "16 mins 52 secs",
+      "AA"
+    ],
+    [
+      "242AD0089",
+      "VISHNUPRASATH S",
+      15.0,
+      6.0,
+      9.0,
+      0.0,
+      "40 mins 8 secs",
+      "AD"
+    ],
+    [
+      "242AB0234",
+      "HARISHMITHA K",
+      16.0,
+      2.0,
+      7.0,
+      7.0,
+      "17 mins 59 secs",
+      "AB"
+    ],
+    [
+      "242AA2382",
+      "PRANESH M",
+      16.0,
+      5.0,
+      9.0,
+      2.0,
+      "28 mins 25 secs",
+      "AA"
+    ],
+    [
+      "242AA2372",
+      "ABIKSHA K",
+      17.0,
+      4.0,
+      8.0,
+      5.0,
+      "25 mins 34 secs",
+      "AA"
+    ],
+    [
+      "242AB0210",
+      "NAVEENA B",
+      18.0,
+      6.0,
+      7.0,
+      5.0,
+      "45 mins 1 sec",
+      "AB"
+    ],
+    [
+      "242AB0197",
+      "SURYA PRANESH T",
+      18.0,
+      3.0,
+      7.0,
+      8.0,
+      "34 mins 31 secs",
+      "AB"
+    ],
+    [
+      "242AB0228",
+      "MIRUTHULAA K",
+      19.0,
+      4.0,
+      7.0,
+      8.0,
+      "15 mins 16 secs",
+      "AB"
+    ],
+    [
+      "242AJ0454",
+      "REVATHI T",
+      19.0,
+      4.0,
+      9.0,
+      6.0,
+      "45 mins 2 secs",
+      "AJ"
+    ],
+    [
+      "242AD0077",
+      "VINITHA M",
+      19.0,
+      4.0,
+      7.0,
+      8.0,
+      "28 mins 9 secs",
+      "AD"
+    ]
+  ],
+  "scatter": [
+    {
+      "x": 33.2,
+      "y": 26.0,
+      "gap": 4.0
+    },
+    {
+      "x": 19.2,
+      "y": 25.0,
+      "gap": 5.0
+    },
+    {
+      "x": 20.1,
+      "y": 25.0,
+      "gap": 5.0
+    },
+    {
+      "x": 41.6,
+      "y": 25.0,
+      "gap": 4.0
+    },
+    {
+      "x": 7.6,
+      "y": 25.0,
+      "gap": 5.0
+    },
+    {
+      "x": 17.6,
+      "y": 25.0,
+      "gap": 5.0
+    },
+    {
+      "x": 14.8,
+      "y": 25.0,
+      "gap": 4.0
+    },
+    {
+      "x": 12.3,
+      "y": 25.0,
+      "gap": 5.0
+    },
+    {
+      "x": 21.0,
+      "y": 25.0,
+      "gap": 5.0
+    },
+    {
+      "x": 16.3,
+      "y": 25.0,
+      "gap": 5.0
+    },
+    {
+      "x": 24.8,
+      "y": 25.0,
+      "gap": 4.0
+    },
+    {
+      "x": 22.3,
+      "y": 24.0,
+      "gap": 5.0
+    },
+    {
+      "x": 24.4,
+      "y": 24.0,
+      "gap": 5.0
+    },
+    {
+      "x": 28.3,
+      "y": 24.0,
+      "gap": 5.0
+    },
+    {
+      "x": 10.3,
+      "y": 24.0,
+      "gap": 4.0
+    },
+    {
+      "x": 19.7,
+      "y": 24.0,
+      "gap": 6.0
+    },
+    {
+      "x": 11.8,
+      "y": 24.0,
+      "gap": 5.0
+    },
+    {
+      "x": 17.5,
+      "y": 24.0,
+      "gap": 5.0
+    },
+    {
+      "x": 32.4,
+      "y": 24.0,
+      "gap": 6.0
+    },
+    {
+      "x": 34.6,
+      "y": 24.0,
+      "gap": 6.0
+    },
+    {
+      "x": 19.9,
+      "y": 24.0,
+      "gap": 3.0
+    },
+    {
+      "x": 40.4,
+      "y": 24.0,
+      "gap": 4.0
+    },
+    {
+      "x": 30.0,
+      "y": 24.0,
+      "gap": 5.0
+    },
+    {
+      "x": 11.8,
+      "y": 24.0,
+      "gap": 3.0
+    },
+    {
+      "x": 28.3,
+      "y": 23.0,
+      "gap": 6.0
+    },
+    {
+      "x": 13.3,
+      "y": 23.0,
+      "gap": 6.0
+    },
+    {
+      "x": 25.8,
+      "y": 23.0,
+      "gap": 4.0
+    },
+    {
+      "x": 29.0,
+      "y": 23.0,
+      "gap": 4.0
+    },
+    {
+      "x": 36.7,
+      "y": 23.0,
+      "gap": 4.0
+    },
+    {
+      "x": 16.4,
+      "y": 23.0,
+      "gap": 5.0
+    },
+    {
+      "x": 22.3,
+      "y": 23.0,
+      "gap": 5.0
+    },
+    {
+      "x": 16.6,
+      "y": 23.0,
+      "gap": 5.0
+    },
+    {
+      "x": 13.5,
+      "y": 23.0,
+      "gap": 4.0
+    },
+    {
+      "x": 33.9,
+      "y": 23.0,
+      "gap": 5.0
+    },
+    {
+      "x": 13.4,
+      "y": 23.0,
+      "gap": 5.0
+    },
+    {
+      "x": 44.8,
+      "y": 23.0,
+      "gap": 4.0
+    },
+    {
+      "x": 45.0,
+      "y": 23.0,
+      "gap": 6.0
+    },
+    {
+      "x": 23.0,
+      "y": 23.0,
+      "gap": 3.0
+    },
+    {
+      "x": 18.4,
+      "y": 23.0,
+      "gap": 6.0
+    },
+    {
+      "x": 33.8,
+      "y": 23.0,
+      "gap": 3.0
+    },
+    {
+      "x": 37.1,
+      "y": 23.0,
+      "gap": 6.0
+    },
+    {
+      "x": 28.0,
+      "y": 22.0,
+      "gap": 4.0
+    },
+    {
+      "x": 38.9,
+      "y": 22.0,
+      "gap": 4.0
+    },
+    {
+      "x": 13.6,
+      "y": 22.0,
+      "gap": 4.0
+    },
+    {
+      "x": 6.9,
+      "y": 22.0,
+      "gap": 4.0
+    },
+    {
+      "x": 8.4,
+      "y": 22.0,
+      "gap": 5.0
+    },
+    {
+      "x": 36.8,
+      "y": 22.0,
+      "gap": 4.0
+    },
+    {
+      "x": 12.6,
+      "y": 22.0,
+      "gap": 6.0
+    },
+    {
+      "x": 12.6,
+      "y": 22.0,
+      "gap": 6.0
+    },
+    {
+      "x": 25.3,
+      "y": 22.0,
+      "gap": 4.0
+    },
+    {
+      "x": 37.8,
+      "y": 22.0,
+      "gap": 6.0
+    },
+    {
+      "x": 14.4,
+      "y": 22.0,
+      "gap": 4.0
+    },
+    {
+      "x": 12.7,
+      "y": 22.0,
+      "gap": 4.0
+    },
+    {
+      "x": 12.7,
+      "y": 22.0,
+      "gap": 4.0
+    },
+    {
+      "x": 22.7,
+      "y": 22.0,
+      "gap": 4.0
+    },
+    {
+      "x": 30.4,
+      "y": 21.0,
+      "gap": 7.0
+    },
+    {
+      "x": 17.1,
+      "y": 21.0,
+      "gap": 3.0
+    },
+    {
+      "x": 12.6,
+      "y": 21.0,
+      "gap": 5.0
+    },
+    {
+      "x": 20.8,
+      "y": 21.0,
+      "gap": 4.0
+    },
+    {
+      "x": 33.6,
+      "y": 21.0,
+      "gap": 5.0
+    },
+    {
+      "x": 23.1,
+      "y": 21.0,
+      "gap": 5.0
+    },
+    {
+      "x": 24.9,
+      "y": 21.0,
+      "gap": 6.0
+    },
+    {
+      "x": 23.2,
+      "y": 21.0,
+      "gap": 4.0
+    },
+    {
+      "x": 15.3,
+      "y": 21.0,
+      "gap": 4.0
+    },
+    {
+      "x": 43.7,
+      "y": 21.0,
+      "gap": 4.0
+    },
+    {
+      "x": 19.4,
+      "y": 21.0,
+      "gap": 3.0
+    },
+    {
+      "x": 39.9,
+      "y": 21.0,
+      "gap": 2.0
+    },
+    {
+      "x": 22.7,
+      "y": 21.0,
+      "gap": 5.0
+    },
+    {
+      "x": 41.7,
+      "y": 21.0,
+      "gap": 3.0
+    },
+    {
+      "x": 31.5,
+      "y": 20.0,
+      "gap": 7.0
+    },
+    {
+      "x": 17.1,
+      "y": 20.0,
+      "gap": 5.0
+    },
+    {
+      "x": 15.1,
+      "y": 20.0,
+      "gap": 6.0
+    },
+    {
+      "x": 20.2,
+      "y": 20.0,
+      "gap": 3.0
+    },
+    {
+      "x": 13.3,
+      "y": 20.0,
+      "gap": 6.0
+    },
+    {
+      "x": 11.4,
+      "y": 20.0,
+      "gap": 6.0
+    },
+    {
+      "x": 36.6,
+      "y": 20.0,
+      "gap": 6.0
+    },
+    {
+      "x": 11.3,
+      "y": 20.0,
+      "gap": 5.0
+    },
+    {
+      "x": 16.6,
+      "y": 20.0,
+      "gap": 7.0
+    },
+    {
+      "x": 44.5,
+      "y": 20.0,
+      "gap": 4.0
+    },
+    {
+      "x": 15.3,
+      "y": 19.0,
+      "gap": 4.0
+    },
+    {
+      "x": 45.0,
+      "y": 19.0,
+      "gap": 5.0
+    },
+    {
+      "x": 28.1,
+      "y": 19.0,
+      "gap": 4.0
+    },
+    {
+      "x": 11.9,
+      "y": 19.0,
+      "gap": 4.0
+    },
+    {
+      "x": 45.0,
+      "y": 18.0,
+      "gap": 2.0
+    },
+    {
+      "x": 34.5,
+      "y": 18.0,
+      "gap": 5.0
+    },
+    {
+      "x": 25.6,
+      "y": 17.0,
+      "gap": 4.0
+    },
+    {
+      "x": 18.0,
+      "y": 16.0,
+      "gap": 5.0
+    },
+    {
+      "x": 28.4,
+      "y": 16.0,
+      "gap": 7.0
+    },
+    {
+      "x": 45.0,
+      "y": 15.0,
+      "gap": 7.0
+    },
+    {
+      "x": 16.9,
+      "y": 15.0,
+      "gap": 5.0
+    },
+    {
+      "x": 40.1,
+      "y": 15.0,
+      "gap": 9.0
+    },
+    {
+      "x": 11.3,
+      "y": 14.0,
+      "gap": 1.0
+    },
+    {
+      "x": 45.7,
+      "y": 13.0,
+      "gap": 4.0
+    },
+    {
+      "x": 34.5,
+      "y": 5.0,
+      "gap": 5.0
+    },
+    {
+      "x": 45.0,
+      "y": 0.0,
+      "gap": 0.0
+    }
+  ],
+  "watch_list": [
+    {
+      "reg": "242AJ0469",
+      "name": "KAVYASRI S",
+      "grade": 5.0,
+      "tsd": 5.0,
+      "cc": 0.0,
+      "br": 0.0,
+      "issue": "M&A >> DIR \u2014 focus Directions"
+    },
+    {
+      "reg": "242AA2356",
+      "name": "DEVAKI L",
+      "grade": 13.0,
+      "tsd": 3.0,
+      "cc": 7.0,
+      "br": 3.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2416",
+      "name": "NANTHAKISHOORE K",
+      "grade": 15.0,
+      "tsd": 2.0,
+      "cc": 7.0,
+      "br": 6.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AJ0506",
+      "name": "MADHUMITHA G",
+      "grade": 15.0,
+      "tsd": 2.0,
+      "cc": 9.0,
+      "br": 4.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AD0089",
+      "name": "VISHNUPRASATH S",
+      "grade": 15.0,
+      "tsd": 6.0,
+      "cc": 9.0,
+      "br": 0.0,
+      "issue": "DIR >> CD \u2014 focus Coding & Decoding"
+    },
+    {
+      "reg": "242AA2382",
+      "name": "PRANESH M",
+      "grade": 16.0,
+      "tsd": 5.0,
+      "cc": 9.0,
+      "br": 2.0,
+      "issue": "DIR >> CD \u2014 focus Coding & Decoding"
+    },
+    {
+      "reg": "242AB0234",
+      "name": "HARISHMITHA K",
+      "grade": 16.0,
+      "tsd": 2.0,
+      "cc": 7.0,
+      "br": 7.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2372",
+      "name": "ABIKSHA K",
+      "grade": 17.0,
+      "tsd": 4.0,
+      "cc": 8.0,
+      "br": 5.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AB0197",
+      "name": "SURYA PRANESH T",
+      "grade": 18.0,
+      "tsd": 3.0,
+      "cc": 7.0,
+      "br": 8.0,
+      "issue": "CD >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AD0087",
+      "name": "VISHNU PRASAD V",
+      "grade": 19.0,
+      "tsd": 4.0,
+      "cc": 7.0,
+      "br": 8.0,
+      "issue": "CD >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AD0077",
+      "name": "VINITHA M",
+      "grade": 19.0,
+      "tsd": 4.0,
+      "cc": 7.0,
+      "br": 8.0,
+      "issue": "CD >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AJ0454",
+      "name": "REVATHI T",
+      "grade": 19.0,
+      "tsd": 4.0,
+      "cc": 9.0,
+      "br": 6.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AB0228",
+      "name": "MIRUTHULAA K",
+      "grade": 19.0,
+      "tsd": 4.0,
+      "cc": 7.0,
+      "br": 8.0,
+      "issue": "CD >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AJ0491",
+      "name": "HARINI V",
+      "grade": 20.0,
+      "tsd": 2.0,
+      "cc": 9.0,
+      "br": 9.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2441",
+      "name": "KARTHIKEYAN K",
+      "grade": 20.0,
+      "tsd": 5.0,
+      "cc": 10.0,
+      "br": 5.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2345",
+      "name": "KATHIR M S",
+      "grade": 20.0,
+      "tsd": 4.0,
+      "cc": 10.0,
+      "br": 6.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2355",
+      "name": "KAVIN T",
+      "grade": 20.0,
+      "tsd": 5.0,
+      "cc": 7.0,
+      "br": 8.0,
+      "issue": "CD >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AB0244",
+      "name": "NIVETHA A",
+      "grade": 20.0,
+      "tsd": 3.0,
+      "cc": 9.0,
+      "br": 8.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AJ0497",
+      "name": "NITHISH T",
+      "grade": 20.0,
+      "tsd": 3.0,
+      "cc": 9.0,
+      "br": 8.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2379",
+      "name": "RITHANYA S J",
+      "grade": 20.0,
+      "tsd": 4.0,
+      "cc": 9.0,
+      "br": 7.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2374",
+      "name": "VIJAYA DHARSINI M",
+      "grade": 20.0,
+      "tsd": 3.0,
+      "cc": 10.0,
+      "br": 7.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AJ0492",
+      "name": "VIJAYADHARSHINI S",
+      "grade": 20.0,
+      "tsd": 5.0,
+      "cc": 9.0,
+      "br": 6.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AB0231",
+      "name": "MOHAMED IRFAN S",
+      "grade": 20.0,
+      "tsd": 4.0,
+      "cc": 10.0,
+      "br": 6.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2393",
+      "name": "KOWSALYA T",
+      "grade": 21.0,
+      "tsd": 4.0,
+      "cc": 9.0,
+      "br": 8.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2417",
+      "name": "BOOPANA R",
+      "grade": 21.0,
+      "tsd": 3.0,
+      "cc": 10.0,
+      "br": 8.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AJ0485",
+      "name": "GOWTHAM S",
+      "grade": 21.0,
+      "tsd": 5.0,
+      "cc": 8.0,
+      "br": 8.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2380",
+      "name": "KEERTHIVASAN T",
+      "grade": 21.0,
+      "tsd": 4.0,
+      "cc": 9.0,
+      "br": 8.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AJ0486",
+      "name": "KIRUTHICKRAJ S",
+      "grade": 21.0,
+      "tsd": 5.0,
+      "cc": 9.0,
+      "br": 7.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2400",
+      "name": "LAKSHANA K",
+      "grade": 21.0,
+      "tsd": 4.0,
+      "cc": 9.0,
+      "br": 8.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AJ0472",
+      "name": "VEERA KUMAR N",
+      "grade": 21.0,
+      "tsd": 4.0,
+      "cc": 9.0,
+      "br": 8.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2341",
+      "name": "NAVEENA K",
+      "grade": 21.0,
+      "tsd": 5.0,
+      "cc": 9.0,
+      "br": 7.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AJ0470",
+      "name": "NIKHIL K",
+      "grade": 21.0,
+      "tsd": 5.0,
+      "cc": 9.0,
+      "br": 7.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2383",
+      "name": "RAKSHAYA C",
+      "grade": 21.0,
+      "tsd": 5.0,
+      "cc": 9.0,
+      "br": 7.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AB0219",
+      "name": "REVATHI P",
+      "grade": 21.0,
+      "tsd": 5.0,
+      "cc": 8.0,
+      "br": 8.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AJ0446",
+      "name": "MALARVIZHI K",
+      "grade": 21.0,
+      "tsd": 4.0,
+      "cc": 10.0,
+      "br": 7.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AD0069",
+      "name": "VIJAYALATHA S",
+      "grade": 21.0,
+      "tsd": 5.0,
+      "cc": 8.0,
+      "br": 8.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2402",
+      "name": "HARIPRASANTH S",
+      "grade": 22.0,
+      "tsd": 5.0,
+      "cc": 8.0,
+      "br": 9.0,
+      "issue": "CD >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AB0209",
+      "name": "VAISHNAVI C",
+      "grade": 22.0,
+      "tsd": 5.0,
+      "cc": 9.0,
+      "br": 8.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2414",
+      "name": "PRATHAP D",
+      "grade": 22.0,
+      "tsd": 5.0,
+      "cc": 9.0,
+      "br": 8.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AB0194",
+      "name": "PAVITHRA A",
+      "grade": 22.0,
+      "tsd": 5.0,
+      "cc": 9.0,
+      "br": 8.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2443",
+      "name": "NAVEEN KUMAR M",
+      "grade": 22.0,
+      "tsd": 5.0,
+      "cc": 9.0,
+      "br": 8.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AJ0475",
+      "name": "KEERTHIKA N",
+      "grade": 22.0,
+      "tsd": 4.0,
+      "cc": 10.0,
+      "br": 8.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2433",
+      "name": "JAYAGANESH R",
+      "grade": 22.0,
+      "tsd": 5.0,
+      "cc": 9.0,
+      "br": 8.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2428",
+      "name": "JANARTHANAN K",
+      "grade": 22.0,
+      "tsd": 4.0,
+      "cc": 8.0,
+      "br": 10.0,
+      "issue": "CD >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AB0233",
+      "name": "HARIPRASATH N",
+      "grade": 22.0,
+      "tsd": 4.0,
+      "cc": 10.0,
+      "br": 8.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AJ0501",
+      "name": "DINESH KUMAR S",
+      "grade": 22.0,
+      "tsd": 4.0,
+      "cc": 9.0,
+      "br": 9.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AB0200",
+      "name": "DARANISH KUMAR M",
+      "grade": 22.0,
+      "tsd": 5.0,
+      "cc": 8.0,
+      "br": 9.0,
+      "issue": "CD >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2354",
+      "name": "BALA GAYATHRI S",
+      "grade": 22.0,
+      "tsd": 5.0,
+      "cc": 9.0,
+      "br": 8.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AB0186",
+      "name": "ANAKHA SANTHOSH S",
+      "grade": 22.0,
+      "tsd": 5.0,
+      "cc": 9.0,
+      "br": 8.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AD0075",
+      "name": "DHARSHINI V",
+      "grade": 22.0,
+      "tsd": 5.0,
+      "cc": 8.0,
+      "br": 9.0,
+      "issue": "CD >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AJ0452",
+      "name": "BRINDHA P",
+      "grade": 23.0,
+      "tsd": 4.0,
+      "cc": 10.0,
+      "br": 9.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AB0206",
+      "name": "GOPALAKRISHNAN P",
+      "grade": 23.0,
+      "tsd": 4.0,
+      "cc": 10.0,
+      "br": 9.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AJ0498",
+      "name": "INDHUMATHI P",
+      "grade": 23.0,
+      "tsd": 5.0,
+      "cc": 9.0,
+      "br": 9.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2439",
+      "name": "KARISHMA N",
+      "grade": 23.0,
+      "tsd": 5.0,
+      "cc": 9.0,
+      "br": 9.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AB0212",
+      "name": "KAVYA R",
+      "grade": 23.0,
+      "tsd": 5.0,
+      "cc": 9.0,
+      "br": 9.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AB0214",
+      "name": "MIDUN SHANKAR K",
+      "grade": 23.0,
+      "tsd": 5.0,
+      "cc": 10.0,
+      "br": 8.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AD0038",
+      "name": "NAVEEN KUMAR V",
+      "grade": 23.0,
+      "tsd": 5.0,
+      "cc": 10.0,
+      "br": 8.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AB0241",
+      "name": "NAREN V",
+      "grade": 23.0,
+      "tsd": 5.0,
+      "cc": 10.0,
+      "br": 8.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2438",
+      "name": "PREMA M",
+      "grade": 23.0,
+      "tsd": 5.0,
+      "cc": 10.0,
+      "br": 8.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2391",
+      "name": "SARADA DEVI S",
+      "grade": 23.0,
+      "tsd": 5.0,
+      "cc": 10.0,
+      "br": 8.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2386",
+      "name": "SARAVANAPRIYA M",
+      "grade": 23.0,
+      "tsd": 5.0,
+      "cc": 9.0,
+      "br": 9.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2343",
+      "name": "SEENIVASAN V",
+      "grade": 23.0,
+      "tsd": 4.0,
+      "cc": 10.0,
+      "br": 9.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AJ0458",
+      "name": "SWETHA V",
+      "grade": 23.0,
+      "tsd": 6.0,
+      "cc": 9.0,
+      "br": 8.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AJ0459",
+      "name": "THARNIKA SRI V",
+      "grade": 23.0,
+      "tsd": 4.0,
+      "cc": 10.0,
+      "br": 9.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2350",
+      "name": "THARRIKA K",
+      "grade": 23.0,
+      "tsd": 6.0,
+      "cc": 8.0,
+      "br": 9.0,
+      "issue": "CD >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AJ0471",
+      "name": "VAISHNAVI V",
+      "grade": 23.0,
+      "tsd": 4.0,
+      "cc": 9.0,
+      "br": 10.0,
+      "issue": "CD >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AJ0505",
+      "name": "OM PRANAVI S",
+      "grade": 23.0,
+      "tsd": 5.0,
+      "cc": 9.0,
+      "br": 9.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AD0060",
+      "name": "KOWSIKA K",
+      "grade": 24.0,
+      "tsd": 4.0,
+      "cc": 10.0,
+      "br": 10.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AJ0464",
+      "name": "ANUKIRUTHIKA J",
+      "grade": 24.0,
+      "tsd": 5.0,
+      "cc": 10.0,
+      "br": 9.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AJ0502",
+      "name": "DINESHKUMAR K",
+      "grade": 24.0,
+      "tsd": 5.0,
+      "cc": 9.0,
+      "br": 10.0,
+      "issue": "CD >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AJ0503",
+      "name": "KALAIVANI K",
+      "grade": 24.0,
+      "tsd": 5.0,
+      "cc": 10.0,
+      "br": 9.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AJ0468",
+      "name": "KAVINAYA J",
+      "grade": 24.0,
+      "tsd": 6.0,
+      "cc": 10.0,
+      "br": 8.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2359",
+      "name": "MANOJ K S",
+      "grade": 24.0,
+      "tsd": 5.0,
+      "cc": 10.0,
+      "br": 9.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2377",
+      "name": "SHOBIKA A",
+      "grade": 24.0,
+      "tsd": 6.0,
+      "cc": 10.0,
+      "br": 8.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2339",
+      "name": "PAVYA K",
+      "grade": 24.0,
+      "tsd": 4.0,
+      "cc": 10.0,
+      "br": 10.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AJ0442",
+      "name": "PRIYADHARSHINI M",
+      "grade": 24.0,
+      "tsd": 4.0,
+      "cc": 10.0,
+      "br": 10.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2405",
+      "name": "SARANYAN K",
+      "grade": 24.0,
+      "tsd": 6.0,
+      "cc": 9.0,
+      "br": 9.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AD0036",
+      "name": "SIVADHARSHINI S",
+      "grade": 24.0,
+      "tsd": 5.0,
+      "cc": 10.0,
+      "br": 9.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AJ0473",
+      "name": "VIDHYA J",
+      "grade": 24.0,
+      "tsd": 6.0,
+      "cc": 9.0,
+      "br": 9.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2381",
+      "name": "NITHARSHANA B",
+      "grade": 24.0,
+      "tsd": 5.0,
+      "cc": 10.0,
+      "br": 9.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AD0051",
+      "name": "AKSHAYA R",
+      "grade": 25.0,
+      "tsd": 5.0,
+      "cc": 10.0,
+      "br": 10.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2319",
+      "name": "BOOPATHI P",
+      "grade": 25.0,
+      "tsd": 5.0,
+      "cc": 10.0,
+      "br": 10.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2413",
+      "name": "DHARATHI G",
+      "grade": 25.0,
+      "tsd": 6.0,
+      "cc": 9.0,
+      "br": 10.0,
+      "issue": "CD >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AD0037",
+      "name": "GOKUL S S",
+      "grade": 25.0,
+      "tsd": 5.0,
+      "cc": 10.0,
+      "br": 10.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2331",
+      "name": "SABARISH V",
+      "grade": 25.0,
+      "tsd": 5.0,
+      "cc": 10.0,
+      "br": 10.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2396",
+      "name": "RITHIKA M",
+      "grade": 25.0,
+      "tsd": 6.0,
+      "cc": 10.0,
+      "br": 9.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AJ0494",
+      "name": "SOWMIYA M",
+      "grade": 25.0,
+      "tsd": 5.0,
+      "cc": 10.0,
+      "br": 10.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AB0192",
+      "name": "SRIDHAR S",
+      "grade": 25.0,
+      "tsd": 5.0,
+      "cc": 10.0,
+      "br": 10.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AD0081",
+      "name": "VISALI K",
+      "grade": 25.0,
+      "tsd": 6.0,
+      "cc": 10.0,
+      "br": 9.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AB0189",
+      "name": "MANJU BHARGAVI P",
+      "grade": 25.0,
+      "tsd": 5.0,
+      "cc": 10.0,
+      "br": 10.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    },
+    {
+      "reg": "242AA2358",
+      "name": "UDAYAKEERTHI K",
+      "grade": 26.0,
+      "tsd": 6.0,
+      "cc": 10.0,
+      "br": 10.0,
+      "issue": "DIR >> M&A \u2014 focus Mixtures & Alligations"
+    }
+  ],
+  "flags": {
+    "cc_zero": 1,
+    "zero_topic_short": "M&A",
+    "rush_attempts": 0,
+    "rush_low": 0,
+    "critical": 4,
+    "topic_imbalance": 91
+  },
+  "insights": {
+    "stronger_topic": "Directions",
+    "stronger_count": 78,
+    "weaker_topic": "Mixtures & Alligations",
+    "weaker_mean": 4.57,
+    "weaker_count": 3,
+    "topic_gap_pts": 4.27,
+    "ad_attempt_rate": 57.9,
+    "ad_not_attempted": 8
+  }
+}

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SSCET Assessment Dashboards</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --bg: #f0f4fa;
+      --surface: #fff;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #64748b;
+      --accent: #0D47A1;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'DM Sans', system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .wrap { max-width: 760px; width: 100%; }
+    h1 { font-size: 1.75rem; font-weight: 700; margin-bottom: 4px; }
+    .college { color: var(--muted); font-size: 0.95rem; margin-bottom: 8px; }
+    p { color: var(--muted); margin-bottom: 32px; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+    @media (max-width: 600px) { .cards { grid-template-columns: 1fr; } }
+    a.card {
+      display: block;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+      text-decoration: none;
+      color: inherit;
+      transition: border-color .2s, transform .15s;
+    }
+    a.card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+    .tag { font-size: 0.75rem; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: .06em; }
+    .title { font-size: 1.25rem; font-weight: 600; margin: 8px 0; }
+    .topics { font-size: 0.85rem; color: var(--muted); line-height: 1.5; }
+    .arrow { margin-top: 16px; font-size: 0.9rem; font-weight: 600; color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>SSCET Assessment Series</h1>
+    <p class="college">Sri Shanmugha College of Engineering and Technology</p>
+    <p>CSE Cluster · Batch 2028 · 75 marks per assessment · Top 60 combined selection</p>
+    <div class="cards">
+      <a class="card" href="/sscet/combined/" style="grid-column:1/-1;border-color:#0D47A1;background:linear-gradient(135deg,#E3F2FD 0%,#fff 100%)">
+        <div class="tag">3-Assessment Series · Combined</div>
+        <div class="title">Cross-assessment analysis & Top 60 selection</div>
+        <div class="topics">All student details · Program comparison · Participation · Follow-up lists</div>
+        <div class="arrow">Open combined dashboard →</div>
+      </a>
+      <a class="card" href="/sscet/assessment1/">
+        <div class="tag">Assessment 1 · 25 June 2026</div>
+        <div class="title">Pseudocode · DBMS</div>
+        <div class="topics">English · Coding (75 marks)</div>
+        <div class="arrow">Open Assessment 1 →</div>
+      </a>
+      <a class="card" href="/sscet/assessment2/">
+        <div class="tag">Assessment 2 · 27 June 2026</div>
+        <div class="title">Pseudocode · SQL</div>
+        <div class="topics">English Ability · Coding (75 marks)</div>
+        <div class="arrow">Open Assessment 2 →</div>
+      </a>
+      <a class="card" href="/sscet/assessment3/">
+        <div class="tag">Assessment 3 · 29 June 2026</div>
+        <div class="title">Pseudocode · SQL</div>
+        <div class="topics">Verbal Ability · Coding (75 marks)</div>
+        <div class="arrow">Open Assessment 3 →</div>
+      </a>
+    </div>
+  </div>
+</body>
+</html>

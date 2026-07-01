@@ -1,0 +1,2075 @@
+{
+  "meta": {
+    "college": "Sri Shanmugha College of Engineering and Technology (SSCET)",
+    "batch": "2027 Batch A",
+    "title": "Assessment 12",
+    "subtitle": "Assessment 2 \u00b7 26 June 2026",
+    "date": "26 June 2026",
+    "assessment_num": 12,
+    "assessment_key": "assessment12",
+    "grade_max": 100,
+    "topics": [
+      {
+        "col": "Pseudocode /20.00",
+        "name": "Pseudocode",
+        "domain": "Pseudocode",
+        "short": "PSD",
+        "max": 20.0,
+        "key": "pseudocode"
+      },
+      {
+        "col": "Coding /80.00",
+        "name": "Coding",
+        "domain": "Coding",
+        "short": "COD",
+        "max": 80.0,
+        "key": "coding"
+      }
+    ],
+    "topics_line": "Pseudocode (20) \u00b7 Coding (80)",
+    "source_file": "SSCET - 2027 - Batch A-26-06-2026 - Assessment 2-marks-per-section.csv"
+  },
+  "summary": {
+    "total": 54,
+    "finished": 53,
+    "not_attempted": 1,
+    "completion_rate": 98.1,
+    "grade_mean": 24.74,
+    "grade_median": 14.0,
+    "grade_max": 90.0,
+    "grade_min": 2.0,
+    "pass_60": 4,
+    "pass_80": 4
+  },
+  "topic_stats": [
+    {
+      "col": "Pseudocode /20.00",
+      "name": "Pseudocode",
+      "domain": "Pseudocode",
+      "short": "PSD",
+      "max": 20.0,
+      "key": "pseudocode",
+      "mean": 11.6,
+      "mean_pct": 58.0,
+      "median": 12.0,
+      "max_score": 19.0,
+      "zero_count": 0
+    },
+    {
+      "col": "Coding /80.00",
+      "name": "Coding",
+      "domain": "Coding",
+      "short": "COD",
+      "max": 80.0,
+      "key": "coding",
+      "mean": 13.13,
+      "mean_pct": 16.4,
+      "median": 0.0,
+      "max_score": 76.0,
+      "zero_count": 37
+    }
+  ],
+  "topic_domains": [
+    {
+      "domain": "Pseudocode",
+      "sections": [
+        {
+          "col": "Pseudocode /20.00",
+          "name": "Pseudocode",
+          "domain": "Pseudocode",
+          "short": "PSD",
+          "max": 20.0,
+          "key": "pseudocode",
+          "mean": 11.6,
+          "mean_pct": 58.0,
+          "median": 12.0,
+          "max_score": 19.0,
+          "zero_count": 0
+        }
+      ]
+    },
+    {
+      "domain": "Coding",
+      "sections": [
+        {
+          "col": "Coding /80.00",
+          "name": "Coding",
+          "domain": "Coding",
+          "short": "COD",
+          "max": 80.0,
+          "key": "coding",
+          "mean": 13.13,
+          "mean_pct": 16.4,
+          "median": 0.0,
+          "max_score": 76.0,
+          "zero_count": 37
+        }
+      ]
+    }
+  ],
+  "student_feedback": [
+    {
+      "id": "E23IT020",
+      "name": "Ariprakash N",
+      "email": "e23it020@shanmugha.edu.in",
+      "grade": 90.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 14.0,
+          "max": 20.0,
+          "pct": 70.0,
+          "band": "Average",
+          "feedback": "Average (70.0% of 20.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 76.0,
+          "max": 80.0,
+          "pct": 95.0,
+          "band": "Excellent",
+          "feedback": "Excellent (95.0% of 80.0). Well above class average. Maintain consistency and mentor peers."
+        }
+      ],
+      "overall_feedback": "Overall 90.0/100. Strongest domain: Coding (95.0%). Focus area: Pseudocode (70.0%) \u2014 Average."
+    },
+    {
+      "id": "E23IT052",
+      "name": "Venkatesan K",
+      "email": "e23it052@shanmugha.edu.in",
+      "grade": 90.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 14.0,
+          "max": 20.0,
+          "pct": 70.0,
+          "band": "Average",
+          "feedback": "Average (70.0% of 20.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 76.0,
+          "max": 80.0,
+          "pct": 95.0,
+          "band": "Excellent",
+          "feedback": "Excellent (95.0% of 80.0). Well above class average. Maintain consistency and mentor peers."
+        }
+      ],
+      "overall_feedback": "Overall 90.0/100. Strongest domain: Coding (95.0%). Focus area: Pseudocode (70.0%) \u2014 Average."
+    },
+    {
+      "id": "E23IT059",
+      "name": "Deepa J",
+      "email": "e23it059@shanmugha.edu.in",
+      "grade": 85.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 9.0,
+          "max": 20.0,
+          "pct": 45.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (45.0% of 20.0). Significantly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 76.0,
+          "max": 80.0,
+          "pct": 95.0,
+          "band": "Excellent",
+          "feedback": "Excellent (95.0% of 80.0). Well above class average. Maintain consistency and mentor peers."
+        }
+      ],
+      "overall_feedback": "Overall 85.0/100. Strongest domain: Coding (95.0%). Focus area: Pseudocode (45.0%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "E23AI020",
+      "name": "Dharunkumar S",
+      "email": "e23ai020@shanmugha.edu.in",
+      "grade": 84.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 12.0,
+          "max": 20.0,
+          "pct": 60.0,
+          "band": "Average",
+          "feedback": "Average (60.0% of 20.0). At or above class average. Revise core concepts and solve more section-wise problems."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 72.0,
+          "max": 80.0,
+          "pct": 90.0,
+          "band": "Excellent",
+          "feedback": "Excellent (90.0% of 80.0). Well above class average. Maintain consistency and mentor peers."
+        }
+      ],
+      "overall_feedback": "Overall 84.0/100. Strongest domain: Coding (90.0%). Focus area: Pseudocode (60.0%) \u2014 Average."
+    },
+    {
+      "id": "E23IT032",
+      "name": "Madhumitha D",
+      "email": "e23it032@shanmugha.edu.in",
+      "grade": 58.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 18.0,
+          "max": 20.0,
+          "pct": 90.0,
+          "band": "Excellent",
+          "feedback": "Excellent (90.0% of 20.0). Well above class average. Maintain consistency and mentor peers."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 40.0,
+          "max": 80.0,
+          "pct": 50.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (50.0% of 80.0). Well above class average. Priority revision area \u2014 review notes and seek mentor support."
+        }
+      ],
+      "overall_feedback": "Overall 58.0/100. Strongest domain: Pseudocode (90.0%). Focus area: Coding (50.0%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "E23AI010",
+      "name": "Vinothini S",
+      "email": "e23ai010@shanmugha.edu.in",
+      "grade": 54.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 14.0,
+          "max": 20.0,
+          "pct": 70.0,
+          "band": "Average",
+          "feedback": "Average (70.0% of 20.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 40.0,
+          "max": 80.0,
+          "pct": 50.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (50.0% of 80.0). Well above class average. Priority revision area \u2014 review notes and seek mentor support."
+        }
+      ],
+      "overall_feedback": "Overall 54.0/100. Strongest domain: Pseudocode (70.0%). Focus area: Coding (50.0%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "E23CS051",
+      "name": "Muhammed Zidan vk",
+      "email": "e23cs051@shanmugha.edu.in",
+      "grade": 52.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 12.0,
+          "max": 20.0,
+          "pct": 60.0,
+          "band": "Average",
+          "feedback": "Average (60.0% of 20.0). At or above class average. Revise core concepts and solve more section-wise problems."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 40.0,
+          "max": 80.0,
+          "pct": 50.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (50.0% of 80.0). Well above class average. Priority revision area \u2014 review notes and seek mentor support."
+        }
+      ],
+      "overall_feedback": "Overall 52.0/100. Strongest domain: Pseudocode (60.0%). Focus area: Coding (50.0%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "E23IT010",
+      "name": "Thavimathi JP",
+      "email": "e23it010@shanmugha.edu.in",
+      "grade": 51.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 11.0,
+          "max": 20.0,
+          "pct": 55.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (55.0% of 20.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 40.0,
+          "max": 80.0,
+          "pct": 50.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (50.0% of 80.0). Well above class average. Priority revision area \u2014 review notes and seek mentor support."
+        }
+      ],
+      "overall_feedback": "Overall 51.0/100. Strongest domain: Pseudocode (55.0%). Focus area: Coding (50.0%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "E23CS027",
+      "name": "Dhanushya M",
+      "email": "e23cs027@shanmugha.edu.in",
+      "grade": 50.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 10.0,
+          "max": 20.0,
+          "pct": 50.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (50.0% of 20.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 40.0,
+          "max": 80.0,
+          "pct": 50.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (50.0% of 80.0). Well above class average. Priority revision area \u2014 review notes and seek mentor support."
+        }
+      ],
+      "overall_feedback": "Overall 50.0/100. Strongest domain: Pseudocode (50.0%). Focus area: Pseudocode (50.0%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "E23CS010",
+      "name": "Aswinraj D",
+      "email": "e23cs010@shanmugha.edu.in",
+      "grade": 50.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 14.0,
+          "max": 20.0,
+          "pct": 70.0,
+          "band": "Average",
+          "feedback": "Average (70.0% of 20.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 36.0,
+          "max": 80.0,
+          "pct": 45.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (45.0% of 80.0). Well above class average. Priority revision area \u2014 review notes and seek mentor support."
+        }
+      ],
+      "overall_feedback": "Overall 50.0/100. Strongest domain: Pseudocode (70.0%). Focus area: Coding (45.0%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "mohammed",
+      "name": "mohammed farshin",
+      "email": "farshinmangalath@gmail.com",
+      "grade": 48.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 8.0,
+          "max": 20.0,
+          "pct": 40.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (40.0% of 20.0). Significantly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 40.0,
+          "max": 80.0,
+          "pct": 50.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (50.0% of 80.0). Well above class average. Priority revision area \u2014 review notes and seek mentor support."
+        }
+      ],
+      "overall_feedback": "Overall 48.0/100. Strongest domain: Coding (50.0%). Focus area: Pseudocode (40.0%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "E23CS039",
+      "name": "Rasindra Venkatachalam",
+      "email": "e23cs039@shanmugha.edu.in",
+      "grade": 45.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 9.0,
+          "max": 20.0,
+          "pct": 45.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (45.0% of 20.0). Significantly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 36.0,
+          "max": 80.0,
+          "pct": 45.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (45.0% of 80.0). Well above class average. Priority revision area \u2014 review notes and seek mentor support."
+        }
+      ],
+      "overall_feedback": "Overall 45.0/100. Strongest domain: Pseudocode (45.0%). Focus area: Pseudocode (45.0%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "E23CS026",
+      "name": "Vinothika M",
+      "email": "e23cs026@shanmugha.edu.in",
+      "grade": 44.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 8.0,
+          "max": 20.0,
+          "pct": 40.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (40.0% of 20.0). Significantly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 36.0,
+          "max": 80.0,
+          "pct": 45.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (45.0% of 80.0). Well above class average. Priority revision area \u2014 review notes and seek mentor support."
+        }
+      ],
+      "overall_feedback": "Overall 44.0/100. Strongest domain: Coding (45.0%). Focus area: Pseudocode (40.0%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "E23CS032",
+      "name": "Gokulnath K",
+      "email": "e23cs032@shanmugha.edu.in",
+      "grade": 39.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 19.0,
+          "max": 20.0,
+          "pct": 95.0,
+          "band": "Excellent",
+          "feedback": "Excellent (95.0% of 20.0). Well above class average. Maintain consistency and mentor peers."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 20.0,
+          "max": 80.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 80.0). At or above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 39.0/100. Strongest domain: Pseudocode (95.0%). Focus area: Coding (25.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS021",
+      "name": "sanjay v",
+      "email": "e23cs021@shanmugha.edu.in",
+      "grade": 29.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 5.0,
+          "max": 20.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 20.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 24.0,
+          "max": 80.0,
+          "pct": 30.0,
+          "band": "Critical",
+          "feedback": "Critical (30.0% of 80.0). Well above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 29.0/100. Strongest domain: Coding (30.0%). Focus area: Pseudocode (25.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT030",
+      "name": "Meenakshi N",
+      "email": "e23it030@shanmugha.edu.in",
+      "grade": 18.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 18.0,
+          "max": 20.0,
+          "pct": 90.0,
+          "band": "Excellent",
+          "feedback": "Excellent (90.0% of 20.0). Well above class average. Maintain consistency and mentor peers."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 18.0/100. Strongest domain: Pseudocode (90.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI032",
+      "name": "Mounika Nagarajan",
+      "email": "e23ai032@shanmugha.edu.in",
+      "grade": 17.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 17.0,
+          "max": 20.0,
+          "pct": 85.0,
+          "band": "Good",
+          "feedback": "Good (85.0% of 20.0). Well above class average. Strong foundation \u2014 aim for excellence with timed practice."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 17.0/100. Strongest domain: Pseudocode (85.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI017",
+      "name": "Gowtham G",
+      "email": "e23ai017@shanmugha.edu.in",
+      "grade": 17.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 17.0,
+          "max": 20.0,
+          "pct": 85.0,
+          "band": "Good",
+          "feedback": "Good (85.0% of 20.0). Well above class average. Strong foundation \u2014 aim for excellence with timed practice."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 17.0/100. Strongest domain: Pseudocode (85.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI002",
+      "name": "Aishwarya S",
+      "email": "e23ai002@shanmugha.edu.in",
+      "grade": 17.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 17.0,
+          "max": 20.0,
+          "pct": 85.0,
+          "band": "Good",
+          "feedback": "Good (85.0% of 20.0). Well above class average. Strong foundation \u2014 aim for excellence with timed practice."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 17.0/100. Strongest domain: Pseudocode (85.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS013",
+      "name": "Padmadharshini K",
+      "email": "e23cs013@shanmugha.edu.in",
+      "grade": 16.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 16.0,
+          "max": 20.0,
+          "pct": 80.0,
+          "band": "Good",
+          "feedback": "Good (80.0% of 20.0). Well above class average. Strong foundation \u2014 aim for excellence with timed practice."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 16.0/100. Strongest domain: Pseudocode (80.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT023",
+      "name": "Kaarthi S",
+      "email": "e23it023@shanmugha.edu.in",
+      "grade": 16.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 16.0,
+          "max": 20.0,
+          "pct": 80.0,
+          "band": "Good",
+          "feedback": "Good (80.0% of 20.0). Well above class average. Strong foundation \u2014 aim for excellence with timed practice."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 16.0/100. Strongest domain: Pseudocode (80.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI008",
+      "name": "Karishni M",
+      "email": "e23ai008@shanmugha.edu.in",
+      "grade": 15.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 15.0,
+          "max": 20.0,
+          "pct": 75.0,
+          "band": "Good",
+          "feedback": "Good (75.0% of 20.0). Well above class average. Strong foundation \u2014 aim for excellence with timed practice."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 15.0/100. Strongest domain: Pseudocode (75.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT038",
+      "name": "Pragadeeshwaran S",
+      "email": "e23it038@shanmugha.edu.in",
+      "grade": 15.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 15.0,
+          "max": 20.0,
+          "pct": 75.0,
+          "band": "Good",
+          "feedback": "Good (75.0% of 20.0). Well above class average. Strong foundation \u2014 aim for excellence with timed practice."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 15.0/100. Strongest domain: Pseudocode (75.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI046",
+      "name": "Dharani Sri R.K",
+      "email": "e23ai046@shanmugha.edu.in",
+      "grade": 15.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 15.0,
+          "max": 20.0,
+          "pct": 75.0,
+          "band": "Good",
+          "feedback": "Good (75.0% of 20.0). Well above class average. Strong foundation \u2014 aim for excellence with timed practice."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 15.0/100. Strongest domain: Pseudocode (75.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS053",
+      "name": "Sulochanadevi A",
+      "email": "e23cs053@shanmugha.edu.in",
+      "grade": 14.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 14.0,
+          "max": 20.0,
+          "pct": 70.0,
+          "band": "Average",
+          "feedback": "Average (70.0% of 20.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 14.0/100. Strongest domain: Pseudocode (70.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI064",
+      "name": "Thavin G P",
+      "email": "e23ai064@shanmugha.edu.in",
+      "grade": 14.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 14.0,
+          "max": 20.0,
+          "pct": 70.0,
+          "band": "Average",
+          "feedback": "Average (70.0% of 20.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 14.0/100. Strongest domain: Pseudocode (70.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI012",
+      "name": "Dharshana Ganesan",
+      "email": "e23ai012@shanmugha.edu.in",
+      "grade": 14.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 14.0,
+          "max": 20.0,
+          "pct": 70.0,
+          "band": "Average",
+          "feedback": "Average (70.0% of 20.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 14.0/100. Strongest domain: Pseudocode (70.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT027",
+      "name": "Dharshini Vasu",
+      "email": "e23it027@shanmugha.edu.in",
+      "grade": 14.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 14.0,
+          "max": 20.0,
+          "pct": 70.0,
+          "band": "Average",
+          "feedback": "Average (70.0% of 20.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 14.0/100. Strongest domain: Pseudocode (70.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS003",
+      "name": "Nivetha Somu",
+      "email": "e23cs003@shanmugha.edu.in",
+      "grade": 13.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 13.0,
+          "max": 20.0,
+          "pct": 65.0,
+          "band": "Average",
+          "feedback": "Average (65.0% of 20.0). At or above class average. Revise core concepts and solve more section-wise problems."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 13.0/100. Strongest domain: Pseudocode (65.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI073",
+      "name": "Pachiyammal D",
+      "email": "e23ai073@shanmugha.edu.in",
+      "grade": 13.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 13.0,
+          "max": 20.0,
+          "pct": 65.0,
+          "band": "Average",
+          "feedback": "Average (65.0% of 20.0). At or above class average. Revise core concepts and solve more section-wise problems."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 13.0/100. Strongest domain: Pseudocode (65.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI048",
+      "name": "Abinaya K",
+      "email": "e23ai048@shanmugha.edu.in",
+      "grade": 13.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 13.0,
+          "max": 20.0,
+          "pct": 65.0,
+          "band": "Average",
+          "feedback": "Average (65.0% of 20.0). At or above class average. Revise core concepts and solve more section-wise problems."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 13.0/100. Strongest domain: Pseudocode (65.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS040",
+      "name": "Maickelraj S",
+      "email": "e23cs040@shanmugha.edu.in",
+      "grade": 13.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 13.0,
+          "max": 20.0,
+          "pct": 65.0,
+          "band": "Average",
+          "feedback": "Average (65.0% of 20.0). At or above class average. Revise core concepts and solve more section-wise problems."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 13.0/100. Strongest domain: Pseudocode (65.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT048",
+      "name": "Boomika Nallasivam",
+      "email": "e23it048@shanmugha.edu.in",
+      "grade": 13.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 13.0,
+          "max": 20.0,
+          "pct": 65.0,
+          "band": "Average",
+          "feedback": "Average (65.0% of 20.0). At or above class average. Revise core concepts and solve more section-wise problems."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 13.0/100. Strongest domain: Pseudocode (65.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT025",
+      "name": "Prakash p",
+      "email": "e23it025@shanmugha.edu.in",
+      "grade": 12.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 12.0,
+          "max": 20.0,
+          "pct": 60.0,
+          "band": "Average",
+          "feedback": "Average (60.0% of 20.0). At or above class average. Revise core concepts and solve more section-wise problems."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 12.0/100. Strongest domain: Pseudocode (60.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "Abhiman Kumar Jha",
+      "name": "Abhiman Kumar Jha G",
+      "email": "abhimankumarg@gmail.com",
+      "grade": 12.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 12.0,
+          "max": 20.0,
+          "pct": 60.0,
+          "band": "Average",
+          "feedback": "Average (60.0% of 20.0). At or above class average. Revise core concepts and solve more section-wise problems."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 12.0/100. Strongest domain: Pseudocode (60.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS016",
+      "name": "Aiswaraya M T",
+      "email": "e23cs016@shanmugha.edu.in",
+      "grade": 11.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 11.0,
+          "max": 20.0,
+          "pct": 55.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (55.0% of 20.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 11.0/100. Strongest domain: Pseudocode (55.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS019",
+      "name": "Janani R S",
+      "email": "e23cs019@shanmugha.edu.in",
+      "grade": 11.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 11.0,
+          "max": 20.0,
+          "pct": 55.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (55.0% of 20.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 11.0/100. Strongest domain: Pseudocode (55.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI030",
+      "name": "Durga G",
+      "email": "e23ai030@shanmugha.edu.in",
+      "grade": 11.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 11.0,
+          "max": 20.0,
+          "pct": 55.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (55.0% of 20.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 11.0/100. Strongest domain: Pseudocode (55.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "IDHAYA",
+      "name": "IDHAYA K",
+      "email": "idhayakumar1514@gmail.com",
+      "grade": 10.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 10.0,
+          "max": 20.0,
+          "pct": 50.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (50.0% of 20.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 10.0/100. Strongest domain: Pseudocode (50.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS035",
+      "name": "Meghasri S",
+      "email": "e23cs035@shanmugha.edu.in",
+      "grade": 10.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 10.0,
+          "max": 20.0,
+          "pct": 50.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (50.0% of 20.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 10.0/100. Strongest domain: Pseudocode (50.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS015",
+      "name": "Haridevi J",
+      "email": "e23cs015@shanmugha.edu.in",
+      "grade": 10.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 6.0,
+          "max": 20.0,
+          "pct": 30.0,
+          "band": "Critical",
+          "feedback": "Critical (30.0% of 20.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 4.0,
+          "max": 80.0,
+          "pct": 5.0,
+          "band": "Critical",
+          "feedback": "Critical (5.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 10.0/100. Strongest domain: Pseudocode (30.0%). Focus area: Coding (5.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT055",
+      "name": "SHARMITHA BALAKUMAR",
+      "email": "e23it055@shanmugha.edu.in",
+      "grade": 10.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 10.0,
+          "max": 20.0,
+          "pct": 50.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (50.0% of 20.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 10.0/100. Strongest domain: Pseudocode (50.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT004",
+      "name": "Devasri A",
+      "email": "e23it004@shanmugha.edu.in",
+      "grade": 10.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 10.0,
+          "max": 20.0,
+          "pct": 50.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (50.0% of 20.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 10.0/100. Strongest domain: Pseudocode (50.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS001",
+      "name": "Pirravina DR",
+      "email": "e23cs001@shanmugha.edu.in",
+      "grade": 10.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 10.0,
+          "max": 20.0,
+          "pct": 50.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (50.0% of 20.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 10.0/100. Strongest domain: Pseudocode (50.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT024",
+      "name": "Cibiarasi Ramesh",
+      "email": "e23it024@shanmugha.edu.in",
+      "grade": 9.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 9.0,
+          "max": 20.0,
+          "pct": 45.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (45.0% of 20.0). Significantly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 9.0/100. Strongest domain: Pseudocode (45.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI072",
+      "name": "Santhi Subramanian",
+      "email": "e23ai072@shanmugha.edu.in",
+      "grade": 9.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 9.0,
+          "max": 20.0,
+          "pct": 45.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (45.0% of 20.0). Significantly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 9.0/100. Strongest domain: Pseudocode (45.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT001",
+      "name": "Varshini M",
+      "email": "e23it001@shanmugha.edu.in",
+      "grade": 8.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 8.0,
+          "max": 20.0,
+          "pct": 40.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (40.0% of 20.0). Significantly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 8.0/100. Strongest domain: Pseudocode (40.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT056",
+      "name": "Manjula R",
+      "email": "e23it056@shanmugha.edu.in",
+      "grade": 8.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 8.0,
+          "max": 20.0,
+          "pct": 40.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (40.0% of 20.0). Significantly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 8.0/100. Strongest domain: Pseudocode (40.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS041",
+      "name": "Rathnasri M",
+      "email": "e23cs041@shanmugha.edu.in",
+      "grade": 7.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 7.0,
+          "max": 20.0,
+          "pct": 35.0,
+          "band": "Critical",
+          "feedback": "Critical (35.0% of 20.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 7.0/100. Strongest domain: Pseudocode (35.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI025",
+      "name": "Hari E",
+      "email": "e23ai025@shanmugha.edu.in",
+      "grade": 6.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 6.0,
+          "max": 20.0,
+          "pct": 30.0,
+          "band": "Critical",
+          "feedback": "Critical (30.0% of 20.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 6.0/100. Strongest domain: Pseudocode (30.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS074",
+      "name": "Manisha M",
+      "email": "e23cs074@shanmugha.edu.in",
+      "grade": 5.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 5.0,
+          "max": 20.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 20.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 5.0/100. Strongest domain: Pseudocode (25.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "Kalaiarasu",
+      "name": "Kalaiarasu Murugesan",
+      "email": "e23cso48@shanmugha.edu.in",
+      "grade": 4.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 4.0,
+          "max": 20.0,
+          "pct": 20.0,
+          "band": "Critical",
+          "feedback": "Critical (20.0% of 20.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 4.0/100. Strongest domain: Pseudocode (20.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI033",
+      "name": "Pravin K",
+      "email": "e23ai033@shanmugha.edu.in",
+      "grade": 2.0,
+      "topics": [
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 2.0,
+          "max": 20.0,
+          "pct": 10.0,
+          "band": "Critical",
+          "feedback": "Critical (10.0% of 20.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 80.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 80.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 2.0/100. Strongest domain: Pseudocode (10.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    }
+  ],
+  "all_students": [
+    {
+      "id": "E23IT020",
+      "name": "Ariprakash N",
+      "email": "e23it020@shanmugha.edu.in",
+      "grade": 90.0,
+      "scores": {
+        "pseudocode": 14.0,
+        "coding": 76.0
+      }
+    },
+    {
+      "id": "E23IT052",
+      "name": "Venkatesan K",
+      "email": "e23it052@shanmugha.edu.in",
+      "grade": 90.0,
+      "scores": {
+        "pseudocode": 14.0,
+        "coding": 76.0
+      }
+    },
+    {
+      "id": "E23IT059",
+      "name": "Deepa J",
+      "email": "e23it059@shanmugha.edu.in",
+      "grade": 85.0,
+      "scores": {
+        "pseudocode": 9.0,
+        "coding": 76.0
+      }
+    },
+    {
+      "id": "E23AI020",
+      "name": "Dharunkumar S",
+      "email": "e23ai020@shanmugha.edu.in",
+      "grade": 84.0,
+      "scores": {
+        "pseudocode": 12.0,
+        "coding": 72.0
+      }
+    },
+    {
+      "id": "E23IT032",
+      "name": "Madhumitha D",
+      "email": "e23it032@shanmugha.edu.in",
+      "grade": 58.0,
+      "scores": {
+        "pseudocode": 18.0,
+        "coding": 40.0
+      }
+    },
+    {
+      "id": "E23AI010",
+      "name": "Vinothini S",
+      "email": "e23ai010@shanmugha.edu.in",
+      "grade": 54.0,
+      "scores": {
+        "pseudocode": 14.0,
+        "coding": 40.0
+      }
+    },
+    {
+      "id": "E23CS051",
+      "name": "Muhammed Zidan vk",
+      "email": "e23cs051@shanmugha.edu.in",
+      "grade": 52.0,
+      "scores": {
+        "pseudocode": 12.0,
+        "coding": 40.0
+      }
+    },
+    {
+      "id": "E23IT010",
+      "name": "Thavimathi JP",
+      "email": "e23it010@shanmugha.edu.in",
+      "grade": 51.0,
+      "scores": {
+        "pseudocode": 11.0,
+        "coding": 40.0
+      }
+    },
+    {
+      "id": "E23CS027",
+      "name": "Dhanushya M",
+      "email": "e23cs027@shanmugha.edu.in",
+      "grade": 50.0,
+      "scores": {
+        "pseudocode": 10.0,
+        "coding": 40.0
+      }
+    },
+    {
+      "id": "E23CS010",
+      "name": "Aswinraj D",
+      "email": "e23cs010@shanmugha.edu.in",
+      "grade": 50.0,
+      "scores": {
+        "pseudocode": 14.0,
+        "coding": 36.0
+      }
+    },
+    {
+      "id": "mohammed",
+      "name": "mohammed farshin",
+      "email": "farshinmangalath@gmail.com",
+      "grade": 48.0,
+      "scores": {
+        "pseudocode": 8.0,
+        "coding": 40.0
+      }
+    },
+    {
+      "id": "E23CS039",
+      "name": "Rasindra Venkatachalam",
+      "email": "e23cs039@shanmugha.edu.in",
+      "grade": 45.0,
+      "scores": {
+        "pseudocode": 9.0,
+        "coding": 36.0
+      }
+    },
+    {
+      "id": "E23CS026",
+      "name": "Vinothika M",
+      "email": "e23cs026@shanmugha.edu.in",
+      "grade": 44.0,
+      "scores": {
+        "pseudocode": 8.0,
+        "coding": 36.0
+      }
+    },
+    {
+      "id": "E23CS032",
+      "name": "Gokulnath K",
+      "email": "e23cs032@shanmugha.edu.in",
+      "grade": 39.0,
+      "scores": {
+        "pseudocode": 19.0,
+        "coding": 20.0
+      }
+    },
+    {
+      "id": "E23CS021",
+      "name": "sanjay v",
+      "email": "e23cs021@shanmugha.edu.in",
+      "grade": 29.0,
+      "scores": {
+        "pseudocode": 5.0,
+        "coding": 24.0
+      }
+    },
+    {
+      "id": "E23IT030",
+      "name": "Meenakshi N",
+      "email": "e23it030@shanmugha.edu.in",
+      "grade": 18.0,
+      "scores": {
+        "pseudocode": 18.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23AI032",
+      "name": "Mounika Nagarajan",
+      "email": "e23ai032@shanmugha.edu.in",
+      "grade": 17.0,
+      "scores": {
+        "pseudocode": 17.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23AI017",
+      "name": "Gowtham G",
+      "email": "e23ai017@shanmugha.edu.in",
+      "grade": 17.0,
+      "scores": {
+        "pseudocode": 17.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23AI002",
+      "name": "Aishwarya S",
+      "email": "e23ai002@shanmugha.edu.in",
+      "grade": 17.0,
+      "scores": {
+        "pseudocode": 17.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23CS013",
+      "name": "Padmadharshini K",
+      "email": "e23cs013@shanmugha.edu.in",
+      "grade": 16.0,
+      "scores": {
+        "pseudocode": 16.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23IT023",
+      "name": "Kaarthi S",
+      "email": "e23it023@shanmugha.edu.in",
+      "grade": 16.0,
+      "scores": {
+        "pseudocode": 16.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23AI008",
+      "name": "Karishni M",
+      "email": "e23ai008@shanmugha.edu.in",
+      "grade": 15.0,
+      "scores": {
+        "pseudocode": 15.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23IT038",
+      "name": "Pragadeeshwaran S",
+      "email": "e23it038@shanmugha.edu.in",
+      "grade": 15.0,
+      "scores": {
+        "pseudocode": 15.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23AI046",
+      "name": "Dharani Sri R.K",
+      "email": "e23ai046@shanmugha.edu.in",
+      "grade": 15.0,
+      "scores": {
+        "pseudocode": 15.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23CS053",
+      "name": "Sulochanadevi A",
+      "email": "e23cs053@shanmugha.edu.in",
+      "grade": 14.0,
+      "scores": {
+        "pseudocode": 14.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23AI064",
+      "name": "Thavin G P",
+      "email": "e23ai064@shanmugha.edu.in",
+      "grade": 14.0,
+      "scores": {
+        "pseudocode": 14.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23AI012",
+      "name": "Dharshana Ganesan",
+      "email": "e23ai012@shanmugha.edu.in",
+      "grade": 14.0,
+      "scores": {
+        "pseudocode": 14.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23IT027",
+      "name": "Dharshini Vasu",
+      "email": "e23it027@shanmugha.edu.in",
+      "grade": 14.0,
+      "scores": {
+        "pseudocode": 14.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23CS003",
+      "name": "Nivetha Somu",
+      "email": "e23cs003@shanmugha.edu.in",
+      "grade": 13.0,
+      "scores": {
+        "pseudocode": 13.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23AI073",
+      "name": "Pachiyammal D",
+      "email": "e23ai073@shanmugha.edu.in",
+      "grade": 13.0,
+      "scores": {
+        "pseudocode": 13.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23AI048",
+      "name": "Abinaya K",
+      "email": "e23ai048@shanmugha.edu.in",
+      "grade": 13.0,
+      "scores": {
+        "pseudocode": 13.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23CS040",
+      "name": "Maickelraj S",
+      "email": "e23cs040@shanmugha.edu.in",
+      "grade": 13.0,
+      "scores": {
+        "pseudocode": 13.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23IT048",
+      "name": "Boomika Nallasivam",
+      "email": "e23it048@shanmugha.edu.in",
+      "grade": 13.0,
+      "scores": {
+        "pseudocode": 13.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23IT025",
+      "name": "Prakash p",
+      "email": "e23it025@shanmugha.edu.in",
+      "grade": 12.0,
+      "scores": {
+        "pseudocode": 12.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "Abhiman Kumar Jha",
+      "name": "Abhiman Kumar Jha G",
+      "email": "abhimankumarg@gmail.com",
+      "grade": 12.0,
+      "scores": {
+        "pseudocode": 12.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23CS016",
+      "name": "Aiswaraya M T",
+      "email": "e23cs016@shanmugha.edu.in",
+      "grade": 11.0,
+      "scores": {
+        "pseudocode": 11.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23CS019",
+      "name": "Janani R S",
+      "email": "e23cs019@shanmugha.edu.in",
+      "grade": 11.0,
+      "scores": {
+        "pseudocode": 11.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23AI030",
+      "name": "Durga G",
+      "email": "e23ai030@shanmugha.edu.in",
+      "grade": 11.0,
+      "scores": {
+        "pseudocode": 11.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "IDHAYA",
+      "name": "IDHAYA K",
+      "email": "idhayakumar1514@gmail.com",
+      "grade": 10.0,
+      "scores": {
+        "pseudocode": 10.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23CS035",
+      "name": "Meghasri S",
+      "email": "e23cs035@shanmugha.edu.in",
+      "grade": 10.0,
+      "scores": {
+        "pseudocode": 10.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23CS015",
+      "name": "Haridevi J",
+      "email": "e23cs015@shanmugha.edu.in",
+      "grade": 10.0,
+      "scores": {
+        "pseudocode": 6.0,
+        "coding": 4.0
+      }
+    },
+    {
+      "id": "E23IT055",
+      "name": "SHARMITHA BALAKUMAR",
+      "email": "e23it055@shanmugha.edu.in",
+      "grade": 10.0,
+      "scores": {
+        "pseudocode": 10.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23IT004",
+      "name": "Devasri A",
+      "email": "e23it004@shanmugha.edu.in",
+      "grade": 10.0,
+      "scores": {
+        "pseudocode": 10.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23CS001",
+      "name": "Pirravina DR",
+      "email": "e23cs001@shanmugha.edu.in",
+      "grade": 10.0,
+      "scores": {
+        "pseudocode": 10.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23IT024",
+      "name": "Cibiarasi Ramesh",
+      "email": "e23it024@shanmugha.edu.in",
+      "grade": 9.0,
+      "scores": {
+        "pseudocode": 9.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23AI072",
+      "name": "Santhi Subramanian",
+      "email": "e23ai072@shanmugha.edu.in",
+      "grade": 9.0,
+      "scores": {
+        "pseudocode": 9.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23IT001",
+      "name": "Varshini M",
+      "email": "e23it001@shanmugha.edu.in",
+      "grade": 8.0,
+      "scores": {
+        "pseudocode": 8.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23IT056",
+      "name": "Manjula R",
+      "email": "e23it056@shanmugha.edu.in",
+      "grade": 8.0,
+      "scores": {
+        "pseudocode": 8.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23CS041",
+      "name": "Rathnasri M",
+      "email": "e23cs041@shanmugha.edu.in",
+      "grade": 7.0,
+      "scores": {
+        "pseudocode": 7.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23AI025",
+      "name": "Hari E",
+      "email": "e23ai025@shanmugha.edu.in",
+      "grade": 6.0,
+      "scores": {
+        "pseudocode": 6.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23CS074",
+      "name": "Manisha M",
+      "email": "e23cs074@shanmugha.edu.in",
+      "grade": 5.0,
+      "scores": {
+        "pseudocode": 5.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "Kalaiarasu",
+      "name": "Kalaiarasu Murugesan",
+      "email": "e23cso48@shanmugha.edu.in",
+      "grade": 4.0,
+      "scores": {
+        "pseudocode": 4.0,
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23AI033",
+      "name": "Pravin K",
+      "email": "e23ai033@shanmugha.edu.in",
+      "grade": 2.0,
+      "scores": {
+        "pseudocode": 2.0,
+        "coding": 0.0
+      }
+    }
+  ]
+}

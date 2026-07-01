@@ -1,0 +1,1614 @@
+{
+  "meta": {
+    "college": "Sri Shanmugha College of Engineering and Technology (SSCET)",
+    "batch": "2027 Batch A",
+    "title": "Assessment 17",
+    "subtitle": "Assessment 1 \u00b7 30 June 2026",
+    "date": "30 June 2026",
+    "assessment_num": 17,
+    "assessment_key": "assessment17",
+    "grade_max": 100,
+    "topics": [
+      {
+        "col": "Coding/100.00",
+        "name": "Coding",
+        "domain": "Coding",
+        "short": "COD",
+        "max": 100.0,
+        "key": "coding"
+      }
+    ],
+    "topics_line": "Coding (100)",
+    "source_file": "SSCET - 2027 - Batch A-30-06-2026 - Assessment 1-grades.csv"
+  },
+  "summary": {
+    "total": 57,
+    "finished": 57,
+    "not_attempted": 0,
+    "completion_rate": 100.0,
+    "grade_mean": 14.52,
+    "grade_median": 22.5,
+    "grade_max": 25.0,
+    "grade_min": 0.0,
+    "pass_60": 0,
+    "pass_80": 0
+  },
+  "topic_stats": [
+    {
+      "col": "Coding/100.00",
+      "name": "Coding",
+      "domain": "Coding",
+      "short": "COD",
+      "max": 100.0,
+      "key": "coding",
+      "mean": 14.52,
+      "mean_pct": 14.5,
+      "median": 22.5,
+      "max_score": 25.0,
+      "zero_count": 22
+    }
+  ],
+  "topic_domains": [
+    {
+      "domain": "Coding",
+      "sections": [
+        {
+          "col": "Coding/100.00",
+          "name": "Coding",
+          "domain": "Coding",
+          "short": "COD",
+          "max": 100.0,
+          "key": "coding",
+          "mean": 14.52,
+          "mean_pct": 14.5,
+          "median": 22.5,
+          "max_score": 25.0,
+          "zero_count": 22
+        }
+      ]
+    }
+  ],
+  "student_feedback": [
+    {
+      "id": "E23IT048",
+      "name": "Boomika Nallasivam",
+      "email": "e23it048@shanmugha.edu.in",
+      "grade": 25.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 25.0,
+          "max": 100.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 100.0). Well above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 25.0/100. Strongest domain: Coding (25.0%). Focus area: Coding (25.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI032",
+      "name": "Mounika Nagarajan",
+      "email": "e23ai032@shanmugha.edu.in",
+      "grade": 25.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 25.0,
+          "max": 100.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 100.0). Well above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 25.0/100. Strongest domain: Coding (25.0%). Focus area: Coding (25.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI030",
+      "name": "Durga G",
+      "email": "e23ai030@shanmugha.edu.in",
+      "grade": 25.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 25.0,
+          "max": 100.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 100.0). Well above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 25.0/100. Strongest domain: Coding (25.0%). Focus area: Coding (25.0%) \u2014 Critical."
+    },
+    {
+      "id": "mohammed",
+      "name": "mohammed farshin",
+      "email": "farshinmangalath@gmail.com",
+      "grade": 25.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 25.0,
+          "max": 100.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 100.0). Well above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 25.0/100. Strongest domain: Coding (25.0%). Focus area: Coding (25.0%) \u2014 Critical."
+    },
+    {
+      "id": "Abhiman Kumar Jha",
+      "name": "Abhiman Kumar Jha G",
+      "email": "abhimankumarg@gmail.com",
+      "grade": 25.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 25.0,
+          "max": 100.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 100.0). Well above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 25.0/100. Strongest domain: Coding (25.0%). Focus area: Coding (25.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT010",
+      "name": "Thavimathi JP",
+      "email": "e23it010@shanmugha.edu.in",
+      "grade": 25.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 25.0,
+          "max": 100.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 100.0). Well above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 25.0/100. Strongest domain: Coding (25.0%). Focus area: Coding (25.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS010",
+      "name": "Aswinraj D",
+      "email": "e23cs010@shanmugha.edu.in",
+      "grade": 25.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 25.0,
+          "max": 100.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 100.0). Well above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 25.0/100. Strongest domain: Coding (25.0%). Focus area: Coding (25.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI072",
+      "name": "Santhi Subramanian",
+      "email": "e23ai072@shanmugha.edu.in",
+      "grade": 25.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 25.0,
+          "max": 100.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 100.0). Well above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 25.0/100. Strongest domain: Coding (25.0%). Focus area: Coding (25.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT023",
+      "name": "Kaarthi S",
+      "email": "e23it023@shanmugha.edu.in",
+      "grade": 25.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 25.0,
+          "max": 100.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 100.0). Well above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 25.0/100. Strongest domain: Coding (25.0%). Focus area: Coding (25.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS039",
+      "name": "Rasindra Venkatachalam",
+      "email": "e23cs039@shanmugha.edu.in",
+      "grade": 25.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 25.0,
+          "max": 100.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 100.0). Well above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 25.0/100. Strongest domain: Coding (25.0%). Focus area: Coding (25.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS013",
+      "name": "Padmadharshini K",
+      "email": "e23cs013@shanmugha.edu.in",
+      "grade": 25.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 25.0,
+          "max": 100.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 100.0). Well above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 25.0/100. Strongest domain: Coding (25.0%). Focus area: Coding (25.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS019",
+      "name": "Janani R S",
+      "email": "e23cs019@shanmugha.edu.in",
+      "grade": 25.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 25.0,
+          "max": 100.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 100.0). Well above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 25.0/100. Strongest domain: Coding (25.0%). Focus area: Coding (25.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT032",
+      "name": "Madhumitha D",
+      "email": "e23it032@shanmugha.edu.in",
+      "grade": 25.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 25.0,
+          "max": 100.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 100.0). Well above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 25.0/100. Strongest domain: Coding (25.0%). Focus area: Coding (25.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT038",
+      "name": "Pragadeeshwaran S",
+      "email": "e23it038@shanmugha.edu.in",
+      "grade": 25.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 25.0,
+          "max": 100.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 100.0). Well above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 25.0/100. Strongest domain: Coding (25.0%). Focus area: Coding (25.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS053",
+      "name": "Sulochanadevi A",
+      "email": "e23cs053@shanmugha.edu.in",
+      "grade": 25.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 25.0,
+          "max": 100.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 100.0). Well above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 25.0/100. Strongest domain: Coding (25.0%). Focus area: Coding (25.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS026",
+      "name": "Vinothika M",
+      "email": "e23cs026@shanmugha.edu.in",
+      "grade": 25.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 25.0,
+          "max": 100.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 100.0). Well above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 25.0/100. Strongest domain: Coding (25.0%). Focus area: Coding (25.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS016",
+      "name": "Aiswaraya M T",
+      "email": "e23cs016@shanmugha.edu.in",
+      "grade": 25.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 25.0,
+          "max": 100.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 100.0). Well above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 25.0/100. Strongest domain: Coding (25.0%). Focus area: Coding (25.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS041",
+      "name": "Rathnasri M",
+      "email": "e23cs041@shanmugha.edu.in",
+      "grade": 25.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 25.0,
+          "max": 100.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 100.0). Well above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 25.0/100. Strongest domain: Coding (25.0%). Focus area: Coding (25.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS027",
+      "name": "Dhanushya M",
+      "email": "e23cs027@shanmugha.edu.in",
+      "grade": 25.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 25.0,
+          "max": 100.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 100.0). Well above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 25.0/100. Strongest domain: Coding (25.0%). Focus area: Coding (25.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI017",
+      "name": "Gowtham G",
+      "email": "e23ai017@shanmugha.edu.in",
+      "grade": 25.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 25.0,
+          "max": 100.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 100.0). Well above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 25.0/100. Strongest domain: Coding (25.0%). Focus area: Coding (25.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS051",
+      "name": "Muhammed Zidan vk",
+      "email": "e23cs051@shanmugha.edu.in",
+      "grade": 25.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 25.0,
+          "max": 100.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 100.0). Well above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 25.0/100. Strongest domain: Coding (25.0%). Focus area: Coding (25.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS042",
+      "name": "Ajmal P",
+      "email": "e23cs042@shanmugha.edu.in",
+      "grade": 25.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 25.0,
+          "max": 100.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 100.0). Well above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 25.0/100. Strongest domain: Coding (25.0%). Focus area: Coding (25.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS032",
+      "name": "Gokulnath K",
+      "email": "e23cs032@shanmugha.edu.in",
+      "grade": 25.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 25.0,
+          "max": 100.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 100.0). Well above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 25.0/100. Strongest domain: Coding (25.0%). Focus area: Coding (25.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT052",
+      "name": "Venkatesan K",
+      "email": "e23it052@shanmugha.edu.in",
+      "grade": 25.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 25.0,
+          "max": 100.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 100.0). Well above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 25.0/100. Strongest domain: Coding (25.0%). Focus area: Coding (25.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT059",
+      "name": "Deepa J",
+      "email": "e23it059@shanmugha.edu.in",
+      "grade": 25.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 25.0,
+          "max": 100.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 100.0). Well above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 25.0/100. Strongest domain: Coding (25.0%). Focus area: Coding (25.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT020",
+      "name": "Ariprakash N",
+      "email": "e23it020@shanmugha.edu.in",
+      "grade": 22.5,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 22.5,
+          "max": 100.0,
+          "pct": 22.5,
+          "band": "Critical",
+          "feedback": "Critical (22.5% of 100.0). At or above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 22.5/100. Strongest domain: Coding (22.5%). Focus area: Coding (22.5%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS003",
+      "name": "Nivetha Somu",
+      "email": "e23cs003@shanmugha.edu.in",
+      "grade": 22.5,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 22.5,
+          "max": 100.0,
+          "pct": 22.5,
+          "band": "Critical",
+          "feedback": "Critical (22.5% of 100.0). At or above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 22.5/100. Strongest domain: Coding (22.5%). Focus area: Coding (22.5%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT001",
+      "name": "Varshini M",
+      "email": "e23it001@shanmugha.edu.in",
+      "grade": 22.5,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 22.5,
+          "max": 100.0,
+          "pct": 22.5,
+          "band": "Critical",
+          "feedback": "Critical (22.5% of 100.0). At or above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 22.5/100. Strongest domain: Coding (22.5%). Focus area: Coding (22.5%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS021",
+      "name": "sanjay v",
+      "email": "e23cs021@shanmugha.edu.in",
+      "grade": 22.5,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 22.5,
+          "max": 100.0,
+          "pct": 22.5,
+          "band": "Critical",
+          "feedback": "Critical (22.5% of 100.0). At or above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 22.5/100. Strongest domain: Coding (22.5%). Focus area: Coding (22.5%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI025",
+      "name": "Hari E",
+      "email": "e23ai025@shanmugha.edu.in",
+      "grade": 22.5,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 22.5,
+          "max": 100.0,
+          "pct": 22.5,
+          "band": "Critical",
+          "feedback": "Critical (22.5% of 100.0). At or above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 22.5/100. Strongest domain: Coding (22.5%). Focus area: Coding (22.5%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI064",
+      "name": "Thavin G P",
+      "email": "e23ai064@shanmugha.edu.in",
+      "grade": 22.5,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 22.5,
+          "max": 100.0,
+          "pct": 22.5,
+          "band": "Critical",
+          "feedback": "Critical (22.5% of 100.0). At or above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 22.5/100. Strongest domain: Coding (22.5%). Focus area: Coding (22.5%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI073",
+      "name": "Pachiyammal D",
+      "email": "e23ai073@shanmugha.edu.in",
+      "grade": 22.5,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 22.5,
+          "max": 100.0,
+          "pct": 22.5,
+          "band": "Critical",
+          "feedback": "Critical (22.5% of 100.0). At or above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 22.5/100. Strongest domain: Coding (22.5%). Focus area: Coding (22.5%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT034",
+      "name": "Divya Dharshini J",
+      "email": "e23it034@shanmugha.edu.in",
+      "grade": 20.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 20.0,
+          "max": 100.0,
+          "pct": 20.0,
+          "band": "Critical",
+          "feedback": "Critical (20.0% of 100.0). At or above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 20.0/100. Strongest domain: Coding (20.0%). Focus area: Coding (20.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI033",
+      "name": "Pravin K",
+      "email": "e23ai033@shanmugha.edu.in",
+      "grade": 17.5,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 17.5,
+          "max": 100.0,
+          "pct": 17.5,
+          "band": "Critical",
+          "feedback": "Critical (17.5% of 100.0). At or above class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 17.5/100. Strongest domain: Coding (17.5%). Focus area: Coding (17.5%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS035",
+      "name": "Meghasri S",
+      "email": "e23cs035@shanmugha.edu.in",
+      "grade": 7.5,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 7.5,
+          "max": 100.0,
+          "pct": 7.5,
+          "band": "Critical",
+          "feedback": "Critical (7.5% of 100.0). Slightly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 7.5/100. Strongest domain: Coding (7.5%). Focus area: Coding (7.5%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI036",
+      "name": "fathima jinan",
+      "email": "e23ai036@shanmugha.edu.in",
+      "grade": 0.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 100.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 100.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 0.0/100. Strongest domain: Coding (0.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI031",
+      "name": "Priyadharshini Rangadurai",
+      "email": "e23ai031@shanmugha.edu.in",
+      "grade": 0.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 100.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 100.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 0.0/100. Strongest domain: Coding (0.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI010",
+      "name": "Vinothini S",
+      "email": "e23ai010@shanmugha.edu.in",
+      "grade": 0.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 100.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 100.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 0.0/100. Strongest domain: Coding (0.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI002",
+      "name": "Aishwarya S",
+      "email": "e23ai002@shanmugha.edu.in",
+      "grade": 0.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 100.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 100.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 0.0/100. Strongest domain: Coding (0.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI048",
+      "name": "Abinaya K",
+      "email": "e23ai048@shanmugha.edu.in",
+      "grade": 0.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 100.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 100.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 0.0/100. Strongest domain: Coding (0.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT030",
+      "name": "Meenakshi N",
+      "email": "e23it030@shanmugha.edu.in",
+      "grade": 0.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 100.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 100.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 0.0/100. Strongest domain: Coding (0.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "Kalaiarasu",
+      "name": "Kalaiarasu Murugesan",
+      "email": "e23cso48@shanmugha.edu.in",
+      "grade": 0.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 100.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 100.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 0.0/100. Strongest domain: Coding (0.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT055",
+      "name": "SHARMITHA BALAKUMAR",
+      "email": "e23it055@shanmugha.edu.in",
+      "grade": 0.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 100.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 100.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 0.0/100. Strongest domain: Coding (0.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS074",
+      "name": "Manisha M",
+      "email": "e23cs074@shanmugha.edu.in",
+      "grade": 0.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 100.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 100.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 0.0/100. Strongest domain: Coding (0.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT025",
+      "name": "Prakash p",
+      "email": "e23it025@shanmugha.edu.in",
+      "grade": 0.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 100.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 100.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 0.0/100. Strongest domain: Coding (0.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI012",
+      "name": "Dharshana Ganesan",
+      "email": "e23ai012@shanmugha.edu.in",
+      "grade": 0.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 100.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 100.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 0.0/100. Strongest domain: Coding (0.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS040",
+      "name": "Maickelraj S",
+      "email": "e23cs040@shanmugha.edu.in",
+      "grade": 0.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 100.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 100.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 0.0/100. Strongest domain: Coding (0.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT027",
+      "name": "Dharshini Vasu",
+      "email": "e23it027@shanmugha.edu.in",
+      "grade": 0.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 100.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 100.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 0.0/100. Strongest domain: Coding (0.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT004",
+      "name": "Devasri A",
+      "email": "e23it004@shanmugha.edu.in",
+      "grade": 0.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 100.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 100.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 0.0/100. Strongest domain: Coding (0.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT056",
+      "name": "Manjula R",
+      "email": "e23it056@shanmugha.edu.in",
+      "grade": 0.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 100.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 100.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 0.0/100. Strongest domain: Coding (0.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT024",
+      "name": "Cibiarasi Ramesh",
+      "email": "e23it024@shanmugha.edu.in",
+      "grade": 0.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 100.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 100.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 0.0/100. Strongest domain: Coding (0.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI046",
+      "name": "Dharani Sri R.K",
+      "email": "e23ai046@shanmugha.edu.in",
+      "grade": 0.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 100.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 100.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 0.0/100. Strongest domain: Coding (0.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "IDHAYA",
+      "name": "IDHAYA K",
+      "email": "idhayakumar1514@gmail.com",
+      "grade": 0.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 100.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 100.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 0.0/100. Strongest domain: Coding (0.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI007",
+      "name": "Priyanka Saktheeswaran",
+      "email": "e23ai007@shanmugha.edu.in",
+      "grade": 0.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 100.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 100.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 0.0/100. Strongest domain: Coding (0.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT028",
+      "name": "Nandhak kishore D",
+      "email": "e23it028@shanmugha.edu.in",
+      "grade": 0.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 100.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 100.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 0.0/100. Strongest domain: Coding (0.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS015",
+      "name": "Haridevi J",
+      "email": "e23cs015@shanmugha.edu.in",
+      "grade": 0.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 100.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 100.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 0.0/100. Strongest domain: Coding (0.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI008",
+      "name": "Karishni M",
+      "email": "e23ai008@shanmugha.edu.in",
+      "grade": 0.0,
+      "topics": [
+        {
+          "domain": "Coding",
+          "section": "Coding",
+          "score": 0.0,
+          "max": 100.0,
+          "pct": 0.0,
+          "band": "Critical",
+          "feedback": "Critical (0.0% of 100.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 0.0/100. Strongest domain: Coding (0.0%). Focus area: Coding (0.0%) \u2014 Critical."
+    }
+  ],
+  "all_students": [
+    {
+      "id": "E23IT048",
+      "name": "Boomika Nallasivam",
+      "email": "e23it048@shanmugha.edu.in",
+      "grade": 25.0,
+      "scores": {
+        "coding": 25.0
+      }
+    },
+    {
+      "id": "E23AI032",
+      "name": "Mounika Nagarajan",
+      "email": "e23ai032@shanmugha.edu.in",
+      "grade": 25.0,
+      "scores": {
+        "coding": 25.0
+      }
+    },
+    {
+      "id": "E23AI030",
+      "name": "Durga G",
+      "email": "e23ai030@shanmugha.edu.in",
+      "grade": 25.0,
+      "scores": {
+        "coding": 25.0
+      }
+    },
+    {
+      "id": "mohammed",
+      "name": "mohammed farshin",
+      "email": "farshinmangalath@gmail.com",
+      "grade": 25.0,
+      "scores": {
+        "coding": 25.0
+      }
+    },
+    {
+      "id": "Abhiman Kumar Jha",
+      "name": "Abhiman Kumar Jha G",
+      "email": "abhimankumarg@gmail.com",
+      "grade": 25.0,
+      "scores": {
+        "coding": 25.0
+      }
+    },
+    {
+      "id": "E23IT010",
+      "name": "Thavimathi JP",
+      "email": "e23it010@shanmugha.edu.in",
+      "grade": 25.0,
+      "scores": {
+        "coding": 25.0
+      }
+    },
+    {
+      "id": "E23CS010",
+      "name": "Aswinraj D",
+      "email": "e23cs010@shanmugha.edu.in",
+      "grade": 25.0,
+      "scores": {
+        "coding": 25.0
+      }
+    },
+    {
+      "id": "E23AI072",
+      "name": "Santhi Subramanian",
+      "email": "e23ai072@shanmugha.edu.in",
+      "grade": 25.0,
+      "scores": {
+        "coding": 25.0
+      }
+    },
+    {
+      "id": "E23IT023",
+      "name": "Kaarthi S",
+      "email": "e23it023@shanmugha.edu.in",
+      "grade": 25.0,
+      "scores": {
+        "coding": 25.0
+      }
+    },
+    {
+      "id": "E23CS039",
+      "name": "Rasindra Venkatachalam",
+      "email": "e23cs039@shanmugha.edu.in",
+      "grade": 25.0,
+      "scores": {
+        "coding": 25.0
+      }
+    },
+    {
+      "id": "E23CS013",
+      "name": "Padmadharshini K",
+      "email": "e23cs013@shanmugha.edu.in",
+      "grade": 25.0,
+      "scores": {
+        "coding": 25.0
+      }
+    },
+    {
+      "id": "E23CS019",
+      "name": "Janani R S",
+      "email": "e23cs019@shanmugha.edu.in",
+      "grade": 25.0,
+      "scores": {
+        "coding": 25.0
+      }
+    },
+    {
+      "id": "E23IT032",
+      "name": "Madhumitha D",
+      "email": "e23it032@shanmugha.edu.in",
+      "grade": 25.0,
+      "scores": {
+        "coding": 25.0
+      }
+    },
+    {
+      "id": "E23IT038",
+      "name": "Pragadeeshwaran S",
+      "email": "e23it038@shanmugha.edu.in",
+      "grade": 25.0,
+      "scores": {
+        "coding": 25.0
+      }
+    },
+    {
+      "id": "E23CS053",
+      "name": "Sulochanadevi A",
+      "email": "e23cs053@shanmugha.edu.in",
+      "grade": 25.0,
+      "scores": {
+        "coding": 25.0
+      }
+    },
+    {
+      "id": "E23CS026",
+      "name": "Vinothika M",
+      "email": "e23cs026@shanmugha.edu.in",
+      "grade": 25.0,
+      "scores": {
+        "coding": 25.0
+      }
+    },
+    {
+      "id": "E23CS016",
+      "name": "Aiswaraya M T",
+      "email": "e23cs016@shanmugha.edu.in",
+      "grade": 25.0,
+      "scores": {
+        "coding": 25.0
+      }
+    },
+    {
+      "id": "E23CS041",
+      "name": "Rathnasri M",
+      "email": "e23cs041@shanmugha.edu.in",
+      "grade": 25.0,
+      "scores": {
+        "coding": 25.0
+      }
+    },
+    {
+      "id": "E23CS027",
+      "name": "Dhanushya M",
+      "email": "e23cs027@shanmugha.edu.in",
+      "grade": 25.0,
+      "scores": {
+        "coding": 25.0
+      }
+    },
+    {
+      "id": "E23AI017",
+      "name": "Gowtham G",
+      "email": "e23ai017@shanmugha.edu.in",
+      "grade": 25.0,
+      "scores": {
+        "coding": 25.0
+      }
+    },
+    {
+      "id": "E23CS051",
+      "name": "Muhammed Zidan vk",
+      "email": "e23cs051@shanmugha.edu.in",
+      "grade": 25.0,
+      "scores": {
+        "coding": 25.0
+      }
+    },
+    {
+      "id": "E23CS042",
+      "name": "Ajmal P",
+      "email": "e23cs042@shanmugha.edu.in",
+      "grade": 25.0,
+      "scores": {
+        "coding": 25.0
+      }
+    },
+    {
+      "id": "E23CS032",
+      "name": "Gokulnath K",
+      "email": "e23cs032@shanmugha.edu.in",
+      "grade": 25.0,
+      "scores": {
+        "coding": 25.0
+      }
+    },
+    {
+      "id": "E23IT052",
+      "name": "Venkatesan K",
+      "email": "e23it052@shanmugha.edu.in",
+      "grade": 25.0,
+      "scores": {
+        "coding": 25.0
+      }
+    },
+    {
+      "id": "E23IT059",
+      "name": "Deepa J",
+      "email": "e23it059@shanmugha.edu.in",
+      "grade": 25.0,
+      "scores": {
+        "coding": 25.0
+      }
+    },
+    {
+      "id": "E23IT020",
+      "name": "Ariprakash N",
+      "email": "e23it020@shanmugha.edu.in",
+      "grade": 22.5,
+      "scores": {
+        "coding": 22.5
+      }
+    },
+    {
+      "id": "E23CS003",
+      "name": "Nivetha Somu",
+      "email": "e23cs003@shanmugha.edu.in",
+      "grade": 22.5,
+      "scores": {
+        "coding": 22.5
+      }
+    },
+    {
+      "id": "E23IT001",
+      "name": "Varshini M",
+      "email": "e23it001@shanmugha.edu.in",
+      "grade": 22.5,
+      "scores": {
+        "coding": 22.5
+      }
+    },
+    {
+      "id": "E23CS021",
+      "name": "sanjay v",
+      "email": "e23cs021@shanmugha.edu.in",
+      "grade": 22.5,
+      "scores": {
+        "coding": 22.5
+      }
+    },
+    {
+      "id": "E23AI025",
+      "name": "Hari E",
+      "email": "e23ai025@shanmugha.edu.in",
+      "grade": 22.5,
+      "scores": {
+        "coding": 22.5
+      }
+    },
+    {
+      "id": "E23AI064",
+      "name": "Thavin G P",
+      "email": "e23ai064@shanmugha.edu.in",
+      "grade": 22.5,
+      "scores": {
+        "coding": 22.5
+      }
+    },
+    {
+      "id": "E23AI073",
+      "name": "Pachiyammal D",
+      "email": "e23ai073@shanmugha.edu.in",
+      "grade": 22.5,
+      "scores": {
+        "coding": 22.5
+      }
+    },
+    {
+      "id": "E23IT034",
+      "name": "Divya Dharshini J",
+      "email": "e23it034@shanmugha.edu.in",
+      "grade": 20.0,
+      "scores": {
+        "coding": 20.0
+      }
+    },
+    {
+      "id": "E23AI033",
+      "name": "Pravin K",
+      "email": "e23ai033@shanmugha.edu.in",
+      "grade": 17.5,
+      "scores": {
+        "coding": 17.5
+      }
+    },
+    {
+      "id": "E23CS035",
+      "name": "Meghasri S",
+      "email": "e23cs035@shanmugha.edu.in",
+      "grade": 7.5,
+      "scores": {
+        "coding": 7.5
+      }
+    },
+    {
+      "id": "E23AI036",
+      "name": "fathima jinan",
+      "email": "e23ai036@shanmugha.edu.in",
+      "grade": 0.0,
+      "scores": {
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23AI031",
+      "name": "Priyadharshini Rangadurai",
+      "email": "e23ai031@shanmugha.edu.in",
+      "grade": 0.0,
+      "scores": {
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23AI010",
+      "name": "Vinothini S",
+      "email": "e23ai010@shanmugha.edu.in",
+      "grade": 0.0,
+      "scores": {
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23AI002",
+      "name": "Aishwarya S",
+      "email": "e23ai002@shanmugha.edu.in",
+      "grade": 0.0,
+      "scores": {
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23AI048",
+      "name": "Abinaya K",
+      "email": "e23ai048@shanmugha.edu.in",
+      "grade": 0.0,
+      "scores": {
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23IT030",
+      "name": "Meenakshi N",
+      "email": "e23it030@shanmugha.edu.in",
+      "grade": 0.0,
+      "scores": {
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "Kalaiarasu",
+      "name": "Kalaiarasu Murugesan",
+      "email": "e23cso48@shanmugha.edu.in",
+      "grade": 0.0,
+      "scores": {
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23IT055",
+      "name": "SHARMITHA BALAKUMAR",
+      "email": "e23it055@shanmugha.edu.in",
+      "grade": 0.0,
+      "scores": {
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23CS074",
+      "name": "Manisha M",
+      "email": "e23cs074@shanmugha.edu.in",
+      "grade": 0.0,
+      "scores": {
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23IT025",
+      "name": "Prakash p",
+      "email": "e23it025@shanmugha.edu.in",
+      "grade": 0.0,
+      "scores": {
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23AI012",
+      "name": "Dharshana Ganesan",
+      "email": "e23ai012@shanmugha.edu.in",
+      "grade": 0.0,
+      "scores": {
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23CS040",
+      "name": "Maickelraj S",
+      "email": "e23cs040@shanmugha.edu.in",
+      "grade": 0.0,
+      "scores": {
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23IT027",
+      "name": "Dharshini Vasu",
+      "email": "e23it027@shanmugha.edu.in",
+      "grade": 0.0,
+      "scores": {
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23IT004",
+      "name": "Devasri A",
+      "email": "e23it004@shanmugha.edu.in",
+      "grade": 0.0,
+      "scores": {
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23IT056",
+      "name": "Manjula R",
+      "email": "e23it056@shanmugha.edu.in",
+      "grade": 0.0,
+      "scores": {
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23IT024",
+      "name": "Cibiarasi Ramesh",
+      "email": "e23it024@shanmugha.edu.in",
+      "grade": 0.0,
+      "scores": {
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23AI046",
+      "name": "Dharani Sri R.K",
+      "email": "e23ai046@shanmugha.edu.in",
+      "grade": 0.0,
+      "scores": {
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "IDHAYA",
+      "name": "IDHAYA K",
+      "email": "idhayakumar1514@gmail.com",
+      "grade": 0.0,
+      "scores": {
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23AI007",
+      "name": "Priyanka Saktheeswaran",
+      "email": "e23ai007@shanmugha.edu.in",
+      "grade": 0.0,
+      "scores": {
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23IT028",
+      "name": "Nandhak kishore D",
+      "email": "e23it028@shanmugha.edu.in",
+      "grade": 0.0,
+      "scores": {
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23CS015",
+      "name": "Haridevi J",
+      "email": "e23cs015@shanmugha.edu.in",
+      "grade": 0.0,
+      "scores": {
+        "coding": 0.0
+      }
+    },
+    {
+      "id": "E23AI008",
+      "name": "Karishni M",
+      "email": "e23ai008@shanmugha.edu.in",
+      "grade": 0.0,
+      "scores": {
+        "coding": 0.0
+      }
+    }
+  ]
+}

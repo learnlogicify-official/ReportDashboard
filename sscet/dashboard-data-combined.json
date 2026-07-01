@@ -1,0 +1,6547 @@
+{
+  "meta": {
+    "title": "SSCET CSE Cluster \u2014 3-Assessment Series",
+    "college": "Sri Shanmugha College of Engineering and Technology (SSCET)",
+    "college_short": "SSCET",
+    "period": "25\u201329 June 2026",
+    "total_assessments": 3,
+    "grade_max": 75,
+    "series_max": 225,
+    "top_n": 60,
+    "elite_batch_excluded": 50,
+    "elite_batch_count": 50
+  },
+  "series": {
+    "cohort_size": 173,
+    "students_attempted": 172,
+    "students_all_three": 105,
+    "all_three_pct": 60.7,
+    "all_three_avg": 30.41,
+    "series_mean": 29.56,
+    "series_completion_avg": 99.3,
+    "total_finishes": 414
+  },
+  "assessments": [
+    {
+      "num": "1",
+      "key": "assessment1",
+      "title": "Assessment 1",
+      "date": "25 June 2026",
+      "topics": "Pseudocode (15) \u00b7 DBMS (10) \u00b7 English (20) \u00b7 Coding (30)",
+      "finished": 145,
+      "total": 146,
+      "not_attempted": 1,
+      "completion_rate": 99.3,
+      "mean": 25.51,
+      "median": 20.0,
+      "std": 14.43,
+      "max": 70.0,
+      "pass_60": 18,
+      "pass_80": 6,
+      "link": "/sscet/assessment1/"
+    },
+    {
+      "num": "2",
+      "key": "assessment2",
+      "title": "Assessment 2",
+      "date": "27 June 2026",
+      "topics": "Pseudocode (15) \u00b7 SQL (10) \u00b7 English (20) \u00b7 Coding (30)",
+      "finished": 119,
+      "total": 120,
+      "not_attempted": 1,
+      "completion_rate": 99.2,
+      "mean": 32.95,
+      "median": 27.0,
+      "std": 17.32,
+      "max": 69.5,
+      "pass_60": 31,
+      "pass_80": 14,
+      "link": "/sscet/assessment2/"
+    },
+    {
+      "num": "3",
+      "key": "assessment3",
+      "title": "Assessment 3",
+      "date": "29 June 2026",
+      "topics": "Pseudocode (15) \u00b7 SQL (10) \u00b7 Verbal Ability (20) \u00b7 Coding (30)",
+      "finished": 150,
+      "total": 151,
+      "not_attempted": 1,
+      "completion_rate": 99.3,
+      "mean": 30.22,
+      "median": 26.0,
+      "std": 15.54,
+      "max": 66.0,
+      "pass_60": 30,
+      "pass_80": 11,
+      "link": "/sscet/assessment3/"
+    }
+  ],
+  "participation_funnel": [
+    {
+      "assessments": 3,
+      "count": 105,
+      "pct": 60.7
+    },
+    {
+      "assessments": 2,
+      "count": 32,
+      "pct": 18.5
+    },
+    {
+      "assessments": 1,
+      "count": 35,
+      "pct": 20.2
+    },
+    {
+      "assessments": 0,
+      "count": 0,
+      "pct": 0.0
+    }
+  ],
+  "programs": [
+    {
+      "program": "CSE",
+      "label": "CSE",
+      "students": 36,
+      "all_three": 22,
+      "series_avg": 37.4,
+      "assessments": [
+        {
+          "assessment": 1,
+          "finished": 26,
+          "enrolled": 26,
+          "attempt_rate": 100.0,
+          "avg_grade": 27.52
+        },
+        {
+          "assessment": 2,
+          "finished": 23,
+          "enrolled": 23,
+          "attempt_rate": 100.0,
+          "avg_grade": 40.85
+        },
+        {
+          "assessment": 3,
+          "finished": 35,
+          "enrolled": 35,
+          "attempt_rate": 100.0,
+          "avg_grade": 41.16
+        }
+      ]
+    },
+    {
+      "program": "AI-DS",
+      "label": "AI-DS",
+      "students": 85,
+      "all_three": 55,
+      "series_avg": 30.01,
+      "assessments": [
+        {
+          "assessment": 1,
+          "finished": 71,
+          "enrolled": 71,
+          "attempt_rate": 100.0,
+          "avg_grade": 29.35
+        },
+        {
+          "assessment": 2,
+          "finished": 62,
+          "enrolled": 62,
+          "attempt_rate": 100.0,
+          "avg_grade": 34.38
+        },
+        {
+          "assessment": 3,
+          "finished": 76,
+          "enrolled": 76,
+          "attempt_rate": 100.0,
+          "avg_grade": 29.34
+        }
+      ]
+    },
+    {
+      "program": "IT",
+      "label": "IT",
+      "students": 40,
+      "all_three": 24,
+      "series_avg": 19.47,
+      "assessments": [
+        {
+          "assessment": 1,
+          "finished": 39,
+          "enrolled": 39,
+          "attempt_rate": 100.0,
+          "avg_grade": 16.79
+        },
+        {
+          "assessment": 2,
+          "finished": 27,
+          "enrolled": 27,
+          "attempt_rate": 100.0,
+          "avg_grade": 22.07
+        },
+        {
+          "assessment": 3,
+          "finished": 33,
+          "enrolled": 33,
+          "attempt_rate": 100.0,
+          "avg_grade": 21.48
+        }
+      ]
+    },
+    {
+      "program": "CYBERSECURITY",
+      "label": "CYBERSECURITY",
+      "students": 8,
+      "all_three": 3,
+      "series_avg": 28.38,
+      "assessments": [
+        {
+          "assessment": 1,
+          "finished": 8,
+          "enrolled": 8,
+          "attempt_rate": 100.0,
+          "avg_grade": 29.06
+        },
+        {
+          "assessment": 2,
+          "finished": 6,
+          "enrolled": 6,
+          "attempt_rate": 100.0,
+          "avg_grade": 31.33
+        },
+        {
+          "assessment": 3,
+          "finished": 3,
+          "enrolled": 3,
+          "attempt_rate": 100.0,
+          "avg_grade": 38.67
+        }
+      ]
+    }
+  ],
+  "top60": [
+    {
+      "id": "E24AI011",
+      "name": "Ajay S",
+      "email": "e24ai011@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 70.0,
+        "2": 67.5,
+        "3": 62.0
+      },
+      "assessments_done": 3,
+      "total": 199.5,
+      "avg": 66.5
+    },
+    {
+      "id": "E24CY057",
+      "name": "KABILAN C",
+      "email": "e24cy057@shanmugha.edu.in",
+      "program": "CYBERSECURITY",
+      "program_label": "CYBERSECURITY",
+      "grades": {
+        "1": 64.5,
+        "2": 67.0,
+        "3": 64.0
+      },
+      "assessments_done": 3,
+      "total": 195.5,
+      "avg": 65.17
+    },
+    {
+      "id": "E24AI008",
+      "name": "Gunanithi R",
+      "email": "e24ai008@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 64.0,
+        "2": 67.0,
+        "3": 64.5
+      },
+      "assessments_done": 3,
+      "total": 195.5,
+      "avg": 65.17
+    },
+    {
+      "id": "E24AI077",
+      "name": "Abhi Jayakumar",
+      "email": "e24ai077@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 55.0,
+        "2": 69.5,
+        "3": 58.0
+      },
+      "assessments_done": 3,
+      "total": 182.5,
+      "avg": 60.83
+    },
+    {
+      "id": "E24CS085",
+      "name": "Jeevanandham S",
+      "email": "e24cs085@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 39.0,
+        "2": 63.5,
+        "3": 65.0
+      },
+      "assessments_done": 3,
+      "total": 167.5,
+      "avg": 55.83
+    },
+    {
+      "id": "E24AI089",
+      "name": "Godson M J",
+      "email": "e24ai089@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 52.0,
+        "2": 61.0,
+        "3": 50.5
+      },
+      "assessments_done": 3,
+      "total": 163.5,
+      "avg": 54.5
+    },
+    {
+      "id": "E24CS057",
+      "name": "Senthamil R",
+      "email": "e24cs057@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 31.0,
+        "2": 67.0,
+        "3": 62.5
+      },
+      "assessments_done": 3,
+      "total": 160.5,
+      "avg": 53.5
+    },
+    {
+      "id": "E24AI058",
+      "name": "Abhinand B R",
+      "email": "e24ai058@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 50.0,
+        "2": 55.0,
+        "3": 55.0
+      },
+      "assessments_done": 3,
+      "total": 160.0,
+      "avg": 53.33
+    },
+    {
+      "id": "E24CS074",
+      "name": "Bhavya S",
+      "email": "e24cs074@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 29.0,
+        "2": 67.0,
+        "3": 62.0
+      },
+      "assessments_done": 3,
+      "total": 158.0,
+      "avg": 52.67
+    },
+    {
+      "id": "E24AI063",
+      "name": "Abinath R",
+      "email": "e24ai063@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 55.5,
+        "2": 50.0,
+        "3": 51.0
+      },
+      "assessments_done": 3,
+      "total": 156.5,
+      "avg": 52.17
+    },
+    {
+      "id": "E24AI060",
+      "name": "Akash T",
+      "email": "e24ai060@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 53.5,
+        "2": 63.5,
+        "3": 35.0
+      },
+      "assessments_done": 3,
+      "total": 152.0,
+      "avg": 50.67
+    },
+    {
+      "id": "E24CS055",
+      "name": "Saminathan OM",
+      "email": "e24cs055@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 41.0,
+        "2": 62.0,
+        "3": 48.0
+      },
+      "assessments_done": 3,
+      "total": 151.0,
+      "avg": 50.33
+    },
+    {
+      "id": "E24CS024",
+      "name": "Kiran S",
+      "email": "e24cs024@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 21.0,
+        "2": 68.5,
+        "3": 58.5
+      },
+      "assessments_done": 3,
+      "total": 148.0,
+      "avg": 49.33
+    },
+    {
+      "id": "E24AI026",
+      "name": "Mohan Kumar J",
+      "email": "e24ai026@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 48.0,
+        "2": 48.0,
+        "3": 51.5
+      },
+      "assessments_done": 3,
+      "total": 147.5,
+      "avg": 49.17
+    },
+    {
+      "id": "E24CY023",
+      "name": "JANAPRIYA",
+      "email": "e24cy023@shanmugha.edu.in",
+      "program": "CYBERSECURITY",
+      "program_label": "CYBERSECURITY",
+      "grades": {
+        "1": 61.0,
+        "2": 46.0,
+        "3": 29.0
+      },
+      "assessments_done": 3,
+      "total": 136.0,
+      "avg": 45.33
+    },
+    {
+      "id": "E24AI069",
+      "name": "Kavin L",
+      "email": "e24ai069@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 16.0,
+        "2": 55.5,
+        "3": 63.0
+      },
+      "assessments_done": 3,
+      "total": 134.5,
+      "avg": 44.83
+    },
+    {
+      "id": "E24CS076",
+      "name": "Hariharan S",
+      "email": "e24cs076@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 34.0,
+        "2": 36.5,
+        "3": 61.0
+      },
+      "assessments_done": 3,
+      "total": 131.5,
+      "avg": 43.83
+    },
+    {
+      "id": "E24CS059",
+      "name": "Muhammad Nihal",
+      "email": "e24cs059@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 60.5,
+        "2": 44.5,
+        "3": 24.5
+      },
+      "assessments_done": 3,
+      "total": 129.5,
+      "avg": 43.17
+    },
+    {
+      "id": "E24AI037",
+      "name": "Hariharan G",
+      "email": "e24ai037@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 41.5,
+        "2": 52.5,
+        "3": 31.0
+      },
+      "assessments_done": 3,
+      "total": 125.0,
+      "avg": 41.67
+    },
+    {
+      "id": "E24CS056",
+      "name": "Saran V",
+      "email": "e24cs056@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 37.0,
+        "2": 50.0,
+        "3": 37.0
+      },
+      "assessments_done": 3,
+      "total": 124.0,
+      "avg": 41.33
+    },
+    {
+      "id": "E24AI127",
+      "name": "Boopathi R",
+      "email": "e24ai127@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 51.0,
+        "2": 37.5,
+        "3": 34.5
+      },
+      "assessments_done": 3,
+      "total": 123.0,
+      "avg": 41.0
+    },
+    {
+      "id": "E24CS016",
+      "name": "Kiruthika D",
+      "email": "e24cs016@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 38.0,
+        "2": 22.0,
+        "3": 62.0
+      },
+      "assessments_done": 3,
+      "total": 122.0,
+      "avg": 40.67
+    },
+    {
+      "id": "E24CS079",
+      "name": "Mahalakshmi S",
+      "email": "e24cs079@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 29.0,
+        "2": 54.0,
+        "3": 38.0
+      },
+      "assessments_done": 3,
+      "total": 121.0,
+      "avg": 40.33
+    },
+    {
+      "id": "E24AI116",
+      "name": "Logesh Sankar M",
+      "email": "e24ai116@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 36.0,
+        "2": 43.5,
+        "3": 40.0
+      },
+      "assessments_done": 3,
+      "total": 119.5,
+      "avg": 39.83
+    },
+    {
+      "id": "E24CS047",
+      "name": "Sangeetha K",
+      "email": "e24cs047@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 29.0,
+        "2": 54.0,
+        "3": 35.5
+      },
+      "assessments_done": 3,
+      "total": 118.5,
+      "avg": 39.5
+    },
+    {
+      "id": "E24AI083",
+      "name": "Gurucharan V",
+      "email": "e24ai083@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 44.0,
+        "2": 44.0,
+        "3": 30.5
+      },
+      "assessments_done": 3,
+      "total": 118.5,
+      "avg": 39.5
+    },
+    {
+      "id": "732724104304.0",
+      "name": "Sudhakar A",
+      "email": "e25csle02@shanmugha.edu.in",
+      "program": "?",
+      "program_label": "?",
+      "grades": {
+        "1": 13.0,
+        "2": 65.5,
+        "3": 38.0
+      },
+      "assessments_done": 3,
+      "total": 116.5,
+      "avg": 38.83
+    },
+    {
+      "id": "E24CS052",
+      "name": "Sridhar V",
+      "email": "e24cs052@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 34.0,
+        "2": 47.5,
+        "3": 32.0
+      },
+      "assessments_done": 3,
+      "total": 113.5,
+      "avg": 37.83
+    },
+    {
+      "id": "E24AI106",
+      "name": "Akshaya P P",
+      "email": "e24ai106@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 38.5,
+        "2": 52.5,
+        "3": 20.5
+      },
+      "assessments_done": 3,
+      "total": 111.5,
+      "avg": 37.17
+    },
+    {
+      "id": "E24AI093",
+      "name": "Ayishath Najma P",
+      "email": "e24ai093@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 35.0,
+        "2": 55.0,
+        "3": 21.0
+      },
+      "assessments_done": 3,
+      "total": 111.0,
+      "avg": 37.0
+    },
+    {
+      "id": "E24AI133",
+      "name": "Subha shree N",
+      "email": "e24ai133@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 45.0,
+        "2": 42.5,
+        "3": 23.0
+      },
+      "assessments_done": 3,
+      "total": 110.5,
+      "avg": 36.83
+    },
+    {
+      "id": "E24CS039",
+      "name": "Kanishka R",
+      "email": "e24cs039@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 35.0,
+        "2": 18.5,
+        "3": 56.5
+      },
+      "assessments_done": 3,
+      "total": 110.0,
+      "avg": 36.67
+    },
+    {
+      "id": "E24AI055",
+      "name": "Suthi D.L",
+      "email": "e24ai055@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 21.0,
+        "2": 56.5,
+        "3": 31.0
+      },
+      "assessments_done": 3,
+      "total": 108.5,
+      "avg": 36.17
+    },
+    {
+      "id": "E24CS020",
+      "name": "Deepankar M R",
+      "email": "e24cs020@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 29.0,
+        "2": 31.0,
+        "3": 47.5
+      },
+      "assessments_done": 3,
+      "total": 107.5,
+      "avg": 35.83
+    },
+    {
+      "id": "E24AI013",
+      "name": "Vishal K.R",
+      "email": "e24ai013@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 20.0,
+        "2": 27.5,
+        "3": 58.0
+      },
+      "assessments_done": 3,
+      "total": 105.5,
+      "avg": 35.17
+    },
+    {
+      "id": "E24AI001",
+      "name": "Ajai kanth S",
+      "email": "e24ai001@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 33.5,
+        "2": 38.5,
+        "3": 32.0
+      },
+      "assessments_done": 3,
+      "total": 104.0,
+      "avg": 34.67
+    },
+    {
+      "id": "E24AI028",
+      "name": "Barun C",
+      "email": "e24ai028@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 40.5,
+        "2": 33.0,
+        "3": 30.5
+      },
+      "assessments_done": 3,
+      "total": 104.0,
+      "avg": 34.67
+    },
+    {
+      "id": "E24AI047",
+      "name": "Bharath P",
+      "email": "e24ai047@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 54.0,
+        "2": 26.0,
+        "3": 23.5
+      },
+      "assessments_done": 3,
+      "total": 103.5,
+      "avg": 34.5
+    },
+    {
+      "id": "E24CS086",
+      "name": "Karan G",
+      "email": "e24cs086@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 39.0,
+        "2": 44.0,
+        "3": 18.0
+      },
+      "assessments_done": 3,
+      "total": 101.0,
+      "avg": 33.67
+    },
+    {
+      "id": "E24IT016",
+      "name": "Vimal V",
+      "email": "e24it016@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 23.0,
+        "2": 39.5,
+        "3": 38.0
+      },
+      "assessments_done": 3,
+      "total": 100.5,
+      "avg": 33.5
+    },
+    {
+      "id": "E24AI123",
+      "name": "Ahash L",
+      "email": "e24ai123@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 31.0,
+        "2": 32.0,
+        "3": 35.5
+      },
+      "assessments_done": 3,
+      "total": 98.5,
+      "avg": 32.83
+    },
+    {
+      "id": "E24AI067",
+      "name": "Harshini S",
+      "email": "e24ai067@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 16.0,
+        "2": 37.0,
+        "3": 41.5
+      },
+      "assessments_done": 3,
+      "total": 94.5,
+      "avg": 31.5
+    },
+    {
+      "id": "E24AI139",
+      "name": "Deepasri S",
+      "email": "e24ai139@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 30.0,
+        "2": 35.5,
+        "3": 26.0
+      },
+      "assessments_done": 3,
+      "total": 91.5,
+      "avg": 30.5
+    },
+    {
+      "id": "E24AI023",
+      "name": "Thamaraiselvi N",
+      "email": "e24ai023@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 22.0,
+        "2": 35.5,
+        "3": 33.0
+      },
+      "assessments_done": 3,
+      "total": 90.5,
+      "avg": 30.17
+    },
+    {
+      "id": "E24IT032",
+      "name": "Venkatesh M",
+      "email": "e24it032@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 16.0,
+        "2": 36.0,
+        "3": 37.0
+      },
+      "assessments_done": 3,
+      "total": 89.0,
+      "avg": 29.67
+    },
+    {
+      "id": "E24AI035",
+      "name": "Visweswaran P",
+      "email": "e24ai035@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 35.0,
+        "2": 27.5,
+        "3": 26.0
+      },
+      "assessments_done": 3,
+      "total": 88.5,
+      "avg": 29.5
+    },
+    {
+      "id": "E24CS048",
+      "name": "Mohammed Rishal C K",
+      "email": "e24cs048@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 12.0,
+        "2": 47.5,
+        "3": 27.0
+      },
+      "assessments_done": 3,
+      "total": 86.5,
+      "avg": 28.83
+    },
+    {
+      "id": "E24AI054",
+      "name": "Tamilmaran D",
+      "email": "e24ai054@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 11.0,
+        "2": 33.5,
+        "3": 41.5
+      },
+      "assessments_done": 3,
+      "total": 86.0,
+      "avg": 28.67
+    },
+    {
+      "id": "E24AI072",
+      "name": "Nithish T",
+      "email": "e24ai072@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 19.0,
+        "2": 33.5,
+        "3": 33.0
+      },
+      "assessments_done": 3,
+      "total": 85.5,
+      "avg": 28.5
+    },
+    {
+      "id": "E24AI032",
+      "name": "Kathirvel V",
+      "email": "e24ai032@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 14.0,
+        "2": 35.5,
+        "3": 32.5
+      },
+      "assessments_done": 3,
+      "total": 82.0,
+      "avg": 27.33
+    },
+    {
+      "id": "E24AI016",
+      "name": "Nisha Harini S",
+      "email": "e24ai016@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 24.0,
+        "2": 34.0,
+        "3": 22.5
+      },
+      "assessments_done": 3,
+      "total": 80.5,
+      "avg": 26.83
+    },
+    {
+      "id": "E24AI117",
+      "name": "Guttula Jagadheesh Kumar",
+      "email": "e24ai117@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 17.0,
+        "2": 32.0,
+        "3": 31.5
+      },
+      "assessments_done": 3,
+      "total": 80.5,
+      "avg": 26.83
+    },
+    {
+      "id": "E24AI134",
+      "name": "Komera Srikanth",
+      "email": "e24ai134@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 48.0,
+        "2": 12.0,
+        "3": 18.0
+      },
+      "assessments_done": 3,
+      "total": 78.0,
+      "avg": 26.0
+    },
+    {
+      "id": "E24AI102",
+      "name": "Madala Ayyappa",
+      "email": "e24ai102@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 41.0,
+        "2": 16.0,
+        "3": 20.5
+      },
+      "assessments_done": 3,
+      "total": 77.5,
+      "avg": 25.83
+    },
+    {
+      "id": "E24AI137",
+      "name": "Gowri S",
+      "email": "e24ai137@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 23.0,
+        "2": 28.0,
+        "3": 25.0
+      },
+      "assessments_done": 3,
+      "total": 76.0,
+      "avg": 25.33
+    },
+    {
+      "id": "E24AI141",
+      "name": "Ganikha N",
+      "email": "e24ai141@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 42.5,
+        "2": 18.0,
+        "3": 14.0
+      },
+      "assessments_done": 3,
+      "total": 74.5,
+      "avg": 24.83
+    },
+    {
+      "id": "E24AI120",
+      "name": "Narisetti Maruthi Sukumar",
+      "email": "e24ai120@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 22.0,
+        "2": 25.5,
+        "3": 25.0
+      },
+      "assessments_done": 3,
+      "total": 72.5,
+      "avg": 24.17
+    },
+    {
+      "id": "E24AI029",
+      "name": "Amirtagadesan M",
+      "email": "e24ai029@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 22.0,
+        "2": 22.5,
+        "3": 27.5
+      },
+      "assessments_done": 3,
+      "total": 72.0,
+      "avg": 24.0
+    },
+    {
+      "id": "E24IT064",
+      "name": "Kowshika L",
+      "email": "e24it064@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 13.0,
+        "2": 27.5,
+        "3": 30.5
+      },
+      "assessments_done": 3,
+      "total": 71.0,
+      "avg": 23.67
+    },
+    {
+      "id": "E24AI079",
+      "name": "Vaikunda muthu K",
+      "email": "e24ai079@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 18.0,
+        "2": 29.0,
+        "3": 23.0
+      },
+      "assessments_done": 3,
+      "total": 70.0,
+      "avg": 23.33
+    }
+  ],
+  "all_students": [
+    {
+      "id": "E24AI011",
+      "name": "Ajay S",
+      "email": "e24ai011@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 70.0,
+        "2": 67.5,
+        "3": 62.0
+      },
+      "assessments_done": 3,
+      "total": 199.5,
+      "avg": 66.5
+    },
+    {
+      "id": "E24CY057",
+      "name": "KABILAN C",
+      "email": "e24cy057@shanmugha.edu.in",
+      "program": "CYBERSECURITY",
+      "program_label": "CYBERSECURITY",
+      "grades": {
+        "1": 64.5,
+        "2": 67.0,
+        "3": 64.0
+      },
+      "assessments_done": 3,
+      "total": 195.5,
+      "avg": 65.17
+    },
+    {
+      "id": "E24AI008",
+      "name": "Gunanithi R",
+      "email": "e24ai008@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 64.0,
+        "2": 67.0,
+        "3": 64.5
+      },
+      "assessments_done": 3,
+      "total": 195.5,
+      "avg": 65.17
+    },
+    {
+      "id": "E24AI077",
+      "name": "Abhi Jayakumar",
+      "email": "e24ai077@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 55.0,
+        "2": 69.5,
+        "3": 58.0
+      },
+      "assessments_done": 3,
+      "total": 182.5,
+      "avg": 60.83
+    },
+    {
+      "id": "E24CS085",
+      "name": "Jeevanandham S",
+      "email": "e24cs085@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 39.0,
+        "2": 63.5,
+        "3": 65.0
+      },
+      "assessments_done": 3,
+      "total": 167.5,
+      "avg": 55.83
+    },
+    {
+      "id": "E24AI089",
+      "name": "Godson M J",
+      "email": "e24ai089@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 52.0,
+        "2": 61.0,
+        "3": 50.5
+      },
+      "assessments_done": 3,
+      "total": 163.5,
+      "avg": 54.5
+    },
+    {
+      "id": "E24CS057",
+      "name": "Senthamil R",
+      "email": "e24cs057@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 31.0,
+        "2": 67.0,
+        "3": 62.5
+      },
+      "assessments_done": 3,
+      "total": 160.5,
+      "avg": 53.5
+    },
+    {
+      "id": "E24AI058",
+      "name": "Abhinand B R",
+      "email": "e24ai058@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 50.0,
+        "2": 55.0,
+        "3": 55.0
+      },
+      "assessments_done": 3,
+      "total": 160.0,
+      "avg": 53.33
+    },
+    {
+      "id": "E24CS074",
+      "name": "Bhavya S",
+      "email": "e24cs074@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 29.0,
+        "2": 67.0,
+        "3": 62.0
+      },
+      "assessments_done": 3,
+      "total": 158.0,
+      "avg": 52.67
+    },
+    {
+      "id": "E24AI063",
+      "name": "Abinath R",
+      "email": "e24ai063@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 55.5,
+        "2": 50.0,
+        "3": 51.0
+      },
+      "assessments_done": 3,
+      "total": 156.5,
+      "avg": 52.17
+    },
+    {
+      "id": "E24AI060",
+      "name": "Akash T",
+      "email": "e24ai060@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 53.5,
+        "2": 63.5,
+        "3": 35.0
+      },
+      "assessments_done": 3,
+      "total": 152.0,
+      "avg": 50.67
+    },
+    {
+      "id": "E24CS055",
+      "name": "Saminathan OM",
+      "email": "e24cs055@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 41.0,
+        "2": 62.0,
+        "3": 48.0
+      },
+      "assessments_done": 3,
+      "total": 151.0,
+      "avg": 50.33
+    },
+    {
+      "id": "E24CS024",
+      "name": "Kiran S",
+      "email": "e24cs024@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 21.0,
+        "2": 68.5,
+        "3": 58.5
+      },
+      "assessments_done": 3,
+      "total": 148.0,
+      "avg": 49.33
+    },
+    {
+      "id": "E24AI026",
+      "name": "Mohan Kumar J",
+      "email": "e24ai026@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 48.0,
+        "2": 48.0,
+        "3": 51.5
+      },
+      "assessments_done": 3,
+      "total": 147.5,
+      "avg": 49.17
+    },
+    {
+      "id": "E24CY023",
+      "name": "JANAPRIYA",
+      "email": "e24cy023@shanmugha.edu.in",
+      "program": "CYBERSECURITY",
+      "program_label": "CYBERSECURITY",
+      "grades": {
+        "1": 61.0,
+        "2": 46.0,
+        "3": 29.0
+      },
+      "assessments_done": 3,
+      "total": 136.0,
+      "avg": 45.33
+    },
+    {
+      "id": "E24AI069",
+      "name": "Kavin L",
+      "email": "e24ai069@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 16.0,
+        "2": 55.5,
+        "3": 63.0
+      },
+      "assessments_done": 3,
+      "total": 134.5,
+      "avg": 44.83
+    },
+    {
+      "id": "E24CS076",
+      "name": "Hariharan S",
+      "email": "e24cs076@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 34.0,
+        "2": 36.5,
+        "3": 61.0
+      },
+      "assessments_done": 3,
+      "total": 131.5,
+      "avg": 43.83
+    },
+    {
+      "id": "E24CS059",
+      "name": "Muhammad Nihal",
+      "email": "e24cs059@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 60.5,
+        "2": 44.5,
+        "3": 24.5
+      },
+      "assessments_done": 3,
+      "total": 129.5,
+      "avg": 43.17
+    },
+    {
+      "id": "E24AI037",
+      "name": "Hariharan G",
+      "email": "e24ai037@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 41.5,
+        "2": 52.5,
+        "3": 31.0
+      },
+      "assessments_done": 3,
+      "total": 125.0,
+      "avg": 41.67
+    },
+    {
+      "id": "E24CS056",
+      "name": "Saran V",
+      "email": "e24cs056@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 37.0,
+        "2": 50.0,
+        "3": 37.0
+      },
+      "assessments_done": 3,
+      "total": 124.0,
+      "avg": 41.33
+    },
+    {
+      "id": "E24AI127",
+      "name": "Boopathi R",
+      "email": "e24ai127@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 51.0,
+        "2": 37.5,
+        "3": 34.5
+      },
+      "assessments_done": 3,
+      "total": 123.0,
+      "avg": 41.0
+    },
+    {
+      "id": "E24CS016",
+      "name": "Kiruthika D",
+      "email": "e24cs016@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 38.0,
+        "2": 22.0,
+        "3": 62.0
+      },
+      "assessments_done": 3,
+      "total": 122.0,
+      "avg": 40.67
+    },
+    {
+      "id": "E24CS079",
+      "name": "Mahalakshmi S",
+      "email": "e24cs079@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 29.0,
+        "2": 54.0,
+        "3": 38.0
+      },
+      "assessments_done": 3,
+      "total": 121.0,
+      "avg": 40.33
+    },
+    {
+      "id": "E24AI116",
+      "name": "Logesh Sankar M",
+      "email": "e24ai116@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 36.0,
+        "2": 43.5,
+        "3": 40.0
+      },
+      "assessments_done": 3,
+      "total": 119.5,
+      "avg": 39.83
+    },
+    {
+      "id": "E24CS047",
+      "name": "Sangeetha K",
+      "email": "e24cs047@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 29.0,
+        "2": 54.0,
+        "3": 35.5
+      },
+      "assessments_done": 3,
+      "total": 118.5,
+      "avg": 39.5
+    },
+    {
+      "id": "E24AI083",
+      "name": "Gurucharan V",
+      "email": "e24ai083@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 44.0,
+        "2": 44.0,
+        "3": 30.5
+      },
+      "assessments_done": 3,
+      "total": 118.5,
+      "avg": 39.5
+    },
+    {
+      "id": "732724104304.0",
+      "name": "Sudhakar A",
+      "email": "e25csle02@shanmugha.edu.in",
+      "program": "?",
+      "program_label": "?",
+      "grades": {
+        "1": 13.0,
+        "2": 65.5,
+        "3": 38.0
+      },
+      "assessments_done": 3,
+      "total": 116.5,
+      "avg": 38.83
+    },
+    {
+      "id": "E24CS052",
+      "name": "Sridhar V",
+      "email": "e24cs052@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 34.0,
+        "2": 47.5,
+        "3": 32.0
+      },
+      "assessments_done": 3,
+      "total": 113.5,
+      "avg": 37.83
+    },
+    {
+      "id": "E24AI106",
+      "name": "Akshaya P P",
+      "email": "e24ai106@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 38.5,
+        "2": 52.5,
+        "3": 20.5
+      },
+      "assessments_done": 3,
+      "total": 111.5,
+      "avg": 37.17
+    },
+    {
+      "id": "E24AI093",
+      "name": "Ayishath Najma P",
+      "email": "e24ai093@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 35.0,
+        "2": 55.0,
+        "3": 21.0
+      },
+      "assessments_done": 3,
+      "total": 111.0,
+      "avg": 37.0
+    },
+    {
+      "id": "E24AI133",
+      "name": "Subha shree N",
+      "email": "e24ai133@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 45.0,
+        "2": 42.5,
+        "3": 23.0
+      },
+      "assessments_done": 3,
+      "total": 110.5,
+      "avg": 36.83
+    },
+    {
+      "id": "E24CS039",
+      "name": "Kanishka R",
+      "email": "e24cs039@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 35.0,
+        "2": 18.5,
+        "3": 56.5
+      },
+      "assessments_done": 3,
+      "total": 110.0,
+      "avg": 36.67
+    },
+    {
+      "id": "E24AI055",
+      "name": "Suthi D.L",
+      "email": "e24ai055@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 21.0,
+        "2": 56.5,
+        "3": 31.0
+      },
+      "assessments_done": 3,
+      "total": 108.5,
+      "avg": 36.17
+    },
+    {
+      "id": "E24CS020",
+      "name": "Deepankar M R",
+      "email": "e24cs020@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 29.0,
+        "2": 31.0,
+        "3": 47.5
+      },
+      "assessments_done": 3,
+      "total": 107.5,
+      "avg": 35.83
+    },
+    {
+      "id": "E24AI013",
+      "name": "Vishal K.R",
+      "email": "e24ai013@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 20.0,
+        "2": 27.5,
+        "3": 58.0
+      },
+      "assessments_done": 3,
+      "total": 105.5,
+      "avg": 35.17
+    },
+    {
+      "id": "E24AI001",
+      "name": "Ajai kanth S",
+      "email": "e24ai001@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 33.5,
+        "2": 38.5,
+        "3": 32.0
+      },
+      "assessments_done": 3,
+      "total": 104.0,
+      "avg": 34.67
+    },
+    {
+      "id": "E24AI028",
+      "name": "Barun C",
+      "email": "e24ai028@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 40.5,
+        "2": 33.0,
+        "3": 30.5
+      },
+      "assessments_done": 3,
+      "total": 104.0,
+      "avg": 34.67
+    },
+    {
+      "id": "E24AI047",
+      "name": "Bharath P",
+      "email": "e24ai047@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 54.0,
+        "2": 26.0,
+        "3": 23.5
+      },
+      "assessments_done": 3,
+      "total": 103.5,
+      "avg": 34.5
+    },
+    {
+      "id": "E24CS086",
+      "name": "Karan G",
+      "email": "e24cs086@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 39.0,
+        "2": 44.0,
+        "3": 18.0
+      },
+      "assessments_done": 3,
+      "total": 101.0,
+      "avg": 33.67
+    },
+    {
+      "id": "E24IT016",
+      "name": "Vimal V",
+      "email": "e24it016@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 23.0,
+        "2": 39.5,
+        "3": 38.0
+      },
+      "assessments_done": 3,
+      "total": 100.5,
+      "avg": 33.5
+    },
+    {
+      "id": "E24AI123",
+      "name": "Ahash L",
+      "email": "e24ai123@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 31.0,
+        "2": 32.0,
+        "3": 35.5
+      },
+      "assessments_done": 3,
+      "total": 98.5,
+      "avg": 32.83
+    },
+    {
+      "id": "E24AI067",
+      "name": "Harshini S",
+      "email": "e24ai067@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 16.0,
+        "2": 37.0,
+        "3": 41.5
+      },
+      "assessments_done": 3,
+      "total": 94.5,
+      "avg": 31.5
+    },
+    {
+      "id": "E24AI139",
+      "name": "Deepasri S",
+      "email": "e24ai139@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 30.0,
+        "2": 35.5,
+        "3": 26.0
+      },
+      "assessments_done": 3,
+      "total": 91.5,
+      "avg": 30.5
+    },
+    {
+      "id": "E24AI023",
+      "name": "Thamaraiselvi N",
+      "email": "e24ai023@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 22.0,
+        "2": 35.5,
+        "3": 33.0
+      },
+      "assessments_done": 3,
+      "total": 90.5,
+      "avg": 30.17
+    },
+    {
+      "id": "E24IT032",
+      "name": "Venkatesh M",
+      "email": "e24it032@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 16.0,
+        "2": 36.0,
+        "3": 37.0
+      },
+      "assessments_done": 3,
+      "total": 89.0,
+      "avg": 29.67
+    },
+    {
+      "id": "E24AI035",
+      "name": "Visweswaran P",
+      "email": "e24ai035@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 35.0,
+        "2": 27.5,
+        "3": 26.0
+      },
+      "assessments_done": 3,
+      "total": 88.5,
+      "avg": 29.5
+    },
+    {
+      "id": "E24CS048",
+      "name": "Mohammed Rishal C K",
+      "email": "e24cs048@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 12.0,
+        "2": 47.5,
+        "3": 27.0
+      },
+      "assessments_done": 3,
+      "total": 86.5,
+      "avg": 28.83
+    },
+    {
+      "id": "E24AI054",
+      "name": "Tamilmaran D",
+      "email": "e24ai054@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 11.0,
+        "2": 33.5,
+        "3": 41.5
+      },
+      "assessments_done": 3,
+      "total": 86.0,
+      "avg": 28.67
+    },
+    {
+      "id": "E24AI072",
+      "name": "Nithish T",
+      "email": "e24ai072@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 19.0,
+        "2": 33.5,
+        "3": 33.0
+      },
+      "assessments_done": 3,
+      "total": 85.5,
+      "avg": 28.5
+    },
+    {
+      "id": "E24AI032",
+      "name": "Kathirvel V",
+      "email": "e24ai032@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 14.0,
+        "2": 35.5,
+        "3": 32.5
+      },
+      "assessments_done": 3,
+      "total": 82.0,
+      "avg": 27.33
+    },
+    {
+      "id": "E24AI016",
+      "name": "Nisha Harini S",
+      "email": "e24ai016@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 24.0,
+        "2": 34.0,
+        "3": 22.5
+      },
+      "assessments_done": 3,
+      "total": 80.5,
+      "avg": 26.83
+    },
+    {
+      "id": "E24AI117",
+      "name": "Guttula Jagadheesh Kumar",
+      "email": "e24ai117@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 17.0,
+        "2": 32.0,
+        "3": 31.5
+      },
+      "assessments_done": 3,
+      "total": 80.5,
+      "avg": 26.83
+    },
+    {
+      "id": "E24AI134",
+      "name": "Komera Srikanth",
+      "email": "e24ai134@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 48.0,
+        "2": 12.0,
+        "3": 18.0
+      },
+      "assessments_done": 3,
+      "total": 78.0,
+      "avg": 26.0
+    },
+    {
+      "id": "E24AI102",
+      "name": "Madala Ayyappa",
+      "email": "e24ai102@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 41.0,
+        "2": 16.0,
+        "3": 20.5
+      },
+      "assessments_done": 3,
+      "total": 77.5,
+      "avg": 25.83
+    },
+    {
+      "id": "E24AI137",
+      "name": "Gowri S",
+      "email": "e24ai137@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 23.0,
+        "2": 28.0,
+        "3": 25.0
+      },
+      "assessments_done": 3,
+      "total": 76.0,
+      "avg": 25.33
+    },
+    {
+      "id": "E24AI141",
+      "name": "Ganikha N",
+      "email": "e24ai141@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 42.5,
+        "2": 18.0,
+        "3": 14.0
+      },
+      "assessments_done": 3,
+      "total": 74.5,
+      "avg": 24.83
+    },
+    {
+      "id": "E24AI120",
+      "name": "Narisetti Maruthi Sukumar",
+      "email": "e24ai120@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 22.0,
+        "2": 25.5,
+        "3": 25.0
+      },
+      "assessments_done": 3,
+      "total": 72.5,
+      "avg": 24.17
+    },
+    {
+      "id": "E24AI029",
+      "name": "Amirtagadesan M",
+      "email": "e24ai029@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 22.0,
+        "2": 22.5,
+        "3": 27.5
+      },
+      "assessments_done": 3,
+      "total": 72.0,
+      "avg": 24.0
+    },
+    {
+      "id": "E24IT064",
+      "name": "Kowshika L",
+      "email": "e24it064@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 13.0,
+        "2": 27.5,
+        "3": 30.5
+      },
+      "assessments_done": 3,
+      "total": 71.0,
+      "avg": 23.67
+    },
+    {
+      "id": "E24AI079",
+      "name": "Vaikunda muthu K",
+      "email": "e24ai079@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 18.0,
+        "2": 29.0,
+        "3": 23.0
+      },
+      "assessments_done": 3,
+      "total": 70.0,
+      "avg": 23.33
+    },
+    {
+      "id": "E24AI108",
+      "name": "Yamini S",
+      "email": "e24ai108@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 21.0,
+        "2": 22.5,
+        "3": 26.0
+      },
+      "assessments_done": 3,
+      "total": 69.5,
+      "avg": 23.17
+    },
+    {
+      "id": "E24IT027",
+      "name": "Devipriya C",
+      "email": "e24it027@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 15.0,
+        "2": 21.0,
+        "3": 33.0
+      },
+      "assessments_done": 3,
+      "total": 69.0,
+      "avg": 23.0
+    },
+    {
+      "id": "E24IT041",
+      "name": "Gokul  K",
+      "email": "e24it041@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 7.0,
+        "2": 53.5,
+        "3": 7.5
+      },
+      "assessments_done": 3,
+      "total": 68.0,
+      "avg": 22.67
+    },
+    {
+      "id": "E24AI136",
+      "name": "Dharshini R",
+      "email": "e24ai136@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 19.0,
+        "2": 21.0,
+        "3": 28.0
+      },
+      "assessments_done": 3,
+      "total": 68.0,
+      "avg": 22.67
+    },
+    {
+      "id": "E24CS035",
+      "name": "Prathipa D",
+      "email": "e24cs035@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 21.0,
+        "2": 22.0,
+        "3": 25.0
+      },
+      "assessments_done": 3,
+      "total": 68.0,
+      "avg": 22.67
+    },
+    {
+      "id": "E24IT014",
+      "name": "Dhanush N L",
+      "email": "e24it014@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 28.0,
+        "2": 24.5,
+        "3": 15.0
+      },
+      "assessments_done": 3,
+      "total": 67.5,
+      "avg": 22.5
+    },
+    {
+      "id": "E24CS014",
+      "name": "Lavanya J",
+      "email": "e24cs014@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 19.0,
+        "2": 13.0,
+        "3": 34.0
+      },
+      "assessments_done": 3,
+      "total": 66.0,
+      "avg": 22.0
+    },
+    {
+      "id": "E24IT040",
+      "name": "Sabarideepa BT",
+      "email": "e24it040@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 22.0,
+        "2": 23.5,
+        "3": 20.0
+      },
+      "assessments_done": 3,
+      "total": 65.5,
+      "avg": 21.83
+    },
+    {
+      "id": "E24AI118",
+      "name": "Shaik Najeer",
+      "email": "e24ai118@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 40.0,
+        "2": 15.5,
+        "3": 9.0
+      },
+      "assessments_done": 3,
+      "total": 64.5,
+      "avg": 21.5
+    },
+    {
+      "id": "E24AI132",
+      "name": "Joshika S",
+      "email": "e24ai132@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 19.0,
+        "2": 22.5,
+        "3": 21.5
+      },
+      "assessments_done": 3,
+      "total": 63.0,
+      "avg": 21.0
+    },
+    {
+      "id": "E24AI070",
+      "name": "Dhaniyasri A",
+      "email": "e24ai070@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 18.0,
+        "2": 21.0,
+        "3": 24.0
+      },
+      "assessments_done": 3,
+      "total": 63.0,
+      "avg": 21.0
+    },
+    {
+      "id": "E24AI086",
+      "name": "Vadhudullah S",
+      "email": "e24ai086@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 18.0,
+        "2": 21.5,
+        "3": 23.0
+      },
+      "assessments_done": 3,
+      "total": 62.5,
+      "avg": 20.83
+    },
+    {
+      "id": "E24IT005",
+      "name": "Monika S",
+      "email": "e24it005@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 20.0,
+        "2": 20.5,
+        "3": 22.0
+      },
+      "assessments_done": 3,
+      "total": 62.5,
+      "avg": 20.83
+    },
+    {
+      "id": "E24IT068",
+      "name": "Arunraj S",
+      "email": "e24it068@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 15.0,
+        "2": 23.0,
+        "3": 24.5
+      },
+      "assessments_done": 3,
+      "total": 62.5,
+      "avg": 20.83
+    },
+    {
+      "id": "E24AI109",
+      "name": "Meka Mallikarjuna Rao",
+      "email": "e24ai109@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 23.0,
+        "2": 21.5,
+        "3": 17.5
+      },
+      "assessments_done": 3,
+      "total": 62.0,
+      "avg": 20.67
+    },
+    {
+      "id": "E24IT003",
+      "name": "Priyadharshini D",
+      "email": "e24it003@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 17.0,
+        "2": 21.0,
+        "3": 23.0
+      },
+      "assessments_done": 3,
+      "total": 61.0,
+      "avg": 20.33
+    },
+    {
+      "id": "E24AI080",
+      "name": "Kowsalya K",
+      "email": "e24ai080@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 14.0,
+        "2": 17.0,
+        "3": 30.0
+      },
+      "assessments_done": 3,
+      "total": 61.0,
+      "avg": 20.33
+    },
+    {
+      "id": "E24AI131",
+      "name": "Sripriya L",
+      "email": "e24ai131@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 11.0,
+        "2": 32.5,
+        "3": 17.5
+      },
+      "assessments_done": 3,
+      "total": 61.0,
+      "avg": 20.33
+    },
+    {
+      "id": "E24AI124",
+      "name": "Gummadi Mouli Nagavardhan",
+      "email": "e24ai124@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 16.0,
+        "2": 17.0,
+        "3": 27.5
+      },
+      "assessments_done": 3,
+      "total": 60.5,
+      "avg": 20.17
+    },
+    {
+      "id": "E24CS082",
+      "name": "Dhivya V",
+      "email": "e24cs082@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 10.0,
+        "2": 18.5,
+        "3": 32.0
+      },
+      "assessments_done": 3,
+      "total": 60.5,
+      "avg": 20.17
+    },
+    {
+      "id": "E24CS041",
+      "name": "Dharshini S",
+      "email": "e24cs041@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 11.0,
+        "2": 11.5,
+        "3": 37.5
+      },
+      "assessments_done": 3,
+      "total": 60.0,
+      "avg": 20.0
+    },
+    {
+      "id": "E24CS075",
+      "name": "Siva raj S",
+      "email": "e24cs075@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 19.0,
+        "2": 18.0,
+        "3": 23.0
+      },
+      "assessments_done": 3,
+      "total": 60.0,
+      "avg": 20.0
+    },
+    {
+      "id": "E24IT072",
+      "name": "Mounika P",
+      "email": "e24it072@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 21.0,
+        "2": 19.0,
+        "3": 20.0
+      },
+      "assessments_done": 3,
+      "total": 60.0,
+      "avg": 20.0
+    },
+    {
+      "id": "E24CS025",
+      "name": "Nitharshana T",
+      "email": "e24cs025@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 12.0,
+        "2": 22.5,
+        "3": 24.5
+      },
+      "assessments_done": 3,
+      "total": 59.0,
+      "avg": 19.67
+    },
+    {
+      "id": "E24AI126",
+      "name": "Prabhavathi S",
+      "email": "e24ai126@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 13.0,
+        "2": 20.0,
+        "3": 25.5
+      },
+      "assessments_done": 3,
+      "total": 58.5,
+      "avg": 19.5
+    },
+    {
+      "id": "E24IT021",
+      "name": "Ranjith D",
+      "email": "e24it021@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 21.0,
+        "2": 17.5,
+        "3": 20.0
+      },
+      "assessments_done": 3,
+      "total": 58.5,
+      "avg": 19.5
+    },
+    {
+      "id": "E24IT080",
+      "name": "Radhakrishnan",
+      "email": "e24it080@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 15.0,
+        "2": 24.5,
+        "3": 19.0
+      },
+      "assessments_done": 3,
+      "total": 58.5,
+      "avg": 19.5
+    },
+    {
+      "id": "E24IT066",
+      "name": "Dharshini I",
+      "email": "e24it066@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 19.0,
+        "2": 20.0,
+        "3": 19.5
+      },
+      "assessments_done": 3,
+      "total": 58.5,
+      "avg": 19.5
+    },
+    {
+      "id": "E24AI050",
+      "name": "Shalini K",
+      "email": "e24ai050@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 12.0,
+        "2": 17.0,
+        "3": 28.0
+      },
+      "assessments_done": 3,
+      "total": 57.0,
+      "avg": 19.0
+    },
+    {
+      "id": "E24CY014",
+      "name": "JEEVIKA V",
+      "email": "e24cy014@shanmugha.edu.in",
+      "program": "CYBERSECURITY",
+      "program_label": "CYBERSECURITY",
+      "grades": {
+        "1": 11.0,
+        "2": 22.5,
+        "3": 23.0
+      },
+      "assessments_done": 3,
+      "total": 56.5,
+      "avg": 18.83
+    },
+    {
+      "id": "E24AI129",
+      "name": "Pooja S",
+      "email": "e24ai129@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 20.0,
+        "2": 16.0,
+        "3": 18.5
+      },
+      "assessments_done": 3,
+      "total": 54.5,
+      "avg": 18.17
+    },
+    {
+      "id": "E24IT062",
+      "name": "Devaki P",
+      "email": "e24it062@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 17.0,
+        "2": 16.5,
+        "3": 19.0
+      },
+      "assessments_done": 3,
+      "total": 52.5,
+      "avg": 17.5
+    },
+    {
+      "id": "E24IT030",
+      "name": "Mukesh K",
+      "email": "e24it030@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 15.0,
+        "2": 18.5,
+        "3": 19.0
+      },
+      "assessments_done": 3,
+      "total": 52.5,
+      "avg": 17.5
+    },
+    {
+      "id": "E24IT028",
+      "name": "Jayasri B",
+      "email": "e24it028@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 18.0,
+        "2": 19.5,
+        "3": 15.0
+      },
+      "assessments_done": 3,
+      "total": 52.5,
+      "avg": 17.5
+    },
+    {
+      "id": "E24IT071",
+      "name": "Ranjithkumar M",
+      "email": "e24it071@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 15.0,
+        "2": 20.5,
+        "3": 16.5
+      },
+      "assessments_done": 3,
+      "total": 52.0,
+      "avg": 17.33
+    },
+    {
+      "id": "E24IT060",
+      "name": "Varshini G",
+      "email": "e24it060@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 16.0,
+        "2": 16.0,
+        "3": 19.5
+      },
+      "assessments_done": 3,
+      "total": 51.5,
+      "avg": 17.17
+    },
+    {
+      "id": "E24AI051",
+      "name": "Kalki L",
+      "email": "e24ai051@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 16.0,
+        "2": 15.5,
+        "3": 17.0
+      },
+      "assessments_done": 3,
+      "total": 48.5,
+      "avg": 16.17
+    },
+    {
+      "id": "E24AI101",
+      "name": "Kenisha S",
+      "email": "e24ai101@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 16.0,
+        "2": 17.5,
+        "3": 15.0
+      },
+      "assessments_done": 3,
+      "total": 48.5,
+      "avg": 16.17
+    },
+    {
+      "id": "E24IT059",
+      "name": "Kumar V",
+      "email": "e24it059@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 11.0,
+        "2": 18.0,
+        "3": 17.5
+      },
+      "assessments_done": 3,
+      "total": 46.5,
+      "avg": 15.5
+    },
+    {
+      "id": "E24IT019",
+      "name": "Kanishkar S",
+      "email": "e24it019@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 14.0,
+        "2": 17.5,
+        "3": 15.0
+      },
+      "assessments_done": 3,
+      "total": 46.5,
+      "avg": 15.5
+    },
+    {
+      "id": "E24AI043",
+      "name": "Vidhya Sri S",
+      "email": "e24ai043@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 17.0,
+        "2": 14.0,
+        "3": 13.0
+      },
+      "assessments_done": 3,
+      "total": 44.0,
+      "avg": 14.67
+    },
+    {
+      "id": "E24IT049",
+      "name": "Punithraj P",
+      "email": "e24it049@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 6.0,
+        "2": 17.0,
+        "3": 20.5
+      },
+      "assessments_done": 3,
+      "total": 43.5,
+      "avg": 14.5
+    },
+    {
+      "id": "E24IT070",
+      "name": "Gowsalya R",
+      "email": "e24it070@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 15.0,
+        "2": 12.0,
+        "3": 16.0
+      },
+      "assessments_done": 3,
+      "total": 43.0,
+      "avg": 14.33
+    },
+    {
+      "id": "E24IT012",
+      "name": "Jayasri J",
+      "email": "e24it012@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 7.0,
+        "2": 20.5,
+        "3": 14.5
+      },
+      "assessments_done": 3,
+      "total": 42.0,
+      "avg": 14.0
+    },
+    {
+      "id": "E24AI085",
+      "name": "Threesha S",
+      "email": "e24ai085@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 14.0,
+        "2": 8.5,
+        "3": 14.0
+      },
+      "assessments_done": 3,
+      "total": 36.5,
+      "avg": 12.17
+    },
+    {
+      "id": "E24AI114",
+      "name": "Gowshik S.S",
+      "email": "e24ai114@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 64.0,
+        "2": 67.5
+      },
+      "assessments_done": 2,
+      "total": 131.5,
+      "avg": 65.75,
+      "missing_assessments": [
+        3
+      ]
+    },
+    {
+      "id": "E24IT039",
+      "name": "Sanjay V",
+      "email": "e24it039@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 52.0,
+        "3": 66.0
+      },
+      "assessments_done": 2,
+      "total": 118.0,
+      "avg": 59.0,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24CS078",
+      "name": "Desikan S",
+      "email": "e24cs078@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 48.0,
+        "3": 52.5
+      },
+      "assessments_done": 2,
+      "total": 100.5,
+      "avg": 50.25,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24AI045",
+      "name": "Dharshini M",
+      "email": "e24ai045@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "2": 60.5,
+        "3": 24.5
+      },
+      "assessments_done": 2,
+      "total": 85.0,
+      "avg": 42.5,
+      "missing_assessments": [
+        1
+      ]
+    },
+    {
+      "id": "E24AI009",
+      "name": "Sewaag K",
+      "email": "e24ai009@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "2": 42.0,
+        "3": 40.0
+      },
+      "assessments_done": 2,
+      "total": 82.0,
+      "avg": 41.0,
+      "missing_assessments": [
+        1
+      ]
+    },
+    {
+      "id": "E24AI003",
+      "name": "Gowtham M",
+      "email": "e24ai003@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 36.0,
+        "3": 38.0
+      },
+      "assessments_done": 2,
+      "total": 74.0,
+      "avg": 37.0,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24CS022",
+      "name": "Naveen kumar R",
+      "email": "e24cs022@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 12.0,
+        "2": 56.5
+      },
+      "assessments_done": 2,
+      "total": 68.5,
+      "avg": 34.25,
+      "missing_assessments": [
+        3
+      ]
+    },
+    {
+      "id": "E24CS003",
+      "name": "Dharani M",
+      "email": "e24cs003@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 13.0,
+        "3": 53.5
+      },
+      "assessments_done": 2,
+      "total": 66.5,
+      "avg": 33.25,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24AI138",
+      "name": "Muniyappan P",
+      "email": "e24ai138@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "2": 50.0,
+        "3": 14.5
+      },
+      "assessments_done": 2,
+      "total": 64.5,
+      "avg": 32.25,
+      "missing_assessments": [
+        1
+      ]
+    },
+    {
+      "id": "E24AI135",
+      "name": "Mohammed Waseefer Rahman",
+      "email": "e24ai135@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 31.0,
+        "2": 26.0
+      },
+      "assessments_done": 2,
+      "total": 57.0,
+      "avg": 28.5,
+      "missing_assessments": [
+        3
+      ]
+    },
+    {
+      "id": "E24IT063",
+      "name": "Sri Naveena G",
+      "email": "e24it063@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 21.0,
+        "3": 35.0
+      },
+      "assessments_done": 2,
+      "total": 56.0,
+      "avg": 28.0,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24AI090",
+      "name": "Munthazir P",
+      "email": "e24ai090@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 36.0,
+        "3": 19.0
+      },
+      "assessments_done": 2,
+      "total": 55.0,
+      "avg": 27.5,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24IT008",
+      "name": "Kavya Sri P",
+      "email": "e24it008@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 21.0,
+        "3": 34.0
+      },
+      "assessments_done": 2,
+      "total": 55.0,
+      "avg": 27.5,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24AI057",
+      "name": "Muhammed Fahid N K",
+      "email": "e24ai057@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 25.0,
+        "3": 27.0
+      },
+      "assessments_done": 2,
+      "total": 52.0,
+      "avg": 26.0,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24AI107",
+      "name": "Muhammed Dilshad A",
+      "email": "e24ai107@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 27.0,
+        "3": 21.5
+      },
+      "assessments_done": 2,
+      "total": 48.5,
+      "avg": 24.25,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24IT044",
+      "name": "Monika R",
+      "email": "e24it044@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 25.0,
+        "2": 21.0
+      },
+      "assessments_done": 2,
+      "total": 46.0,
+      "avg": 23.0,
+      "missing_assessments": [
+        3
+      ]
+    },
+    {
+      "id": "E24CY025",
+      "name": "DEVADHARSHINI S",
+      "email": "e24cy025@shanmugha.edu.in",
+      "program": "CYBERSECURITY",
+      "program_label": "CYBERSECURITY",
+      "grades": {
+        "1": 17.0,
+        "2": 27.0
+      },
+      "assessments_done": 2,
+      "total": 44.0,
+      "avg": 22.0,
+      "missing_assessments": [
+        3
+      ]
+    },
+    {
+      "id": "E24AI066",
+      "name": "Rashin Shaji",
+      "email": "e24ai066@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 23.0,
+        "3": 20.0
+      },
+      "assessments_done": 2,
+      "total": 43.0,
+      "avg": 21.5,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24AI128",
+      "name": "Nisha begam M",
+      "email": "e24ai128@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 15.0,
+        "3": 25.0
+      },
+      "assessments_done": 2,
+      "total": 40.0,
+      "avg": 20.0,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24IT043",
+      "name": "Gopinath M",
+      "email": "e24it043@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 15.0,
+        "2": 20.5
+      },
+      "assessments_done": 2,
+      "total": 35.5,
+      "avg": 17.75,
+      "missing_assessments": [
+        3
+      ]
+    },
+    {
+      "id": "E24AI110",
+      "name": "Isha T K",
+      "email": "e24ai110@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 18.0,
+        "3": 17.0
+      },
+      "assessments_done": 2,
+      "total": 35.0,
+      "avg": 17.5,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24IT056",
+      "name": "Jai Prabakaran G",
+      "email": "e24it056@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 15.0,
+        "3": 18.5
+      },
+      "assessments_done": 2,
+      "total": 33.5,
+      "avg": 16.75,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24AI122",
+      "name": "Mukesh T",
+      "email": "e24ai122@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 19.0,
+        "2": 14.5
+      },
+      "assessments_done": 2,
+      "total": 33.5,
+      "avg": 16.75,
+      "missing_assessments": [
+        3
+      ]
+    },
+    {
+      "id": "E24CY051",
+      "name": "RITHIKA SRI",
+      "email": "e24cy051@shanmugha.edu.in",
+      "program": "CYBERSECURITY",
+      "program_label": "CYBERSECURITY",
+      "grades": {
+        "1": 15.0,
+        "2": 16.5
+      },
+      "assessments_done": 2,
+      "total": 31.5,
+      "avg": 15.75,
+      "missing_assessments": [
+        3
+      ]
+    },
+    {
+      "id": "E24CS046",
+      "name": "Sanjay K",
+      "email": "e24cs046@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 13.0,
+        "3": 18.5
+      },
+      "assessments_done": 2,
+      "total": 31.5,
+      "avg": 15.75,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24AI046",
+      "name": "Nandhini M.R",
+      "email": "e24ai046@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 14.0,
+        "2": 17.5
+      },
+      "assessments_done": 2,
+      "total": 31.5,
+      "avg": 15.75,
+      "missing_assessments": [
+        3
+      ]
+    },
+    {
+      "id": "E24CY047",
+      "name": "KRISHNAVENI R",
+      "email": "e24cy047@shanmugha.edu.in",
+      "program": "CYBERSECURITY",
+      "program_label": "CYBERSECURITY",
+      "grades": {
+        "1": 17.0,
+        "2": 9.0
+      },
+      "assessments_done": 2,
+      "total": 26.0,
+      "avg": 13.0,
+      "missing_assessments": [
+        3
+      ]
+    },
+    {
+      "id": "E24IT033",
+      "name": "Sudharsan M",
+      "email": "e24it033@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 13.0,
+        "3": 12.5
+      },
+      "assessments_done": 2,
+      "total": 25.5,
+      "avg": 12.75,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24IT073",
+      "name": "Tharun J D",
+      "email": "e24it073@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 13.0,
+        "3": 9.0
+      },
+      "assessments_done": 2,
+      "total": 22.0,
+      "avg": 11.0,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24IT055",
+      "name": "Bavan R",
+      "email": "e24it055@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 9.0,
+        "3": 10.5
+      },
+      "assessments_done": 2,
+      "total": 19.5,
+      "avg": 9.75,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24IT078",
+      "name": "Meha KB",
+      "email": "e24it078@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 12.0,
+        "2": 7.5
+      },
+      "assessments_done": 2,
+      "total": 19.5,
+      "avg": 9.75,
+      "missing_assessments": [
+        3
+      ]
+    },
+    {
+      "id": "E24IT067",
+      "name": "Kishore D",
+      "email": "e24it067@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 11.0,
+        "3": 8.0
+      },
+      "assessments_done": 2,
+      "total": 19.0,
+      "avg": 9.5,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24CS030",
+      "name": "ASHIK AHAMED",
+      "email": "e24cs030@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "3": 63.0
+      },
+      "assessments_done": 1,
+      "total": 63.0,
+      "avg": 63.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24CS037",
+      "name": "S Logesh",
+      "email": "e24cs037@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "3": 58.0
+      },
+      "assessments_done": 1,
+      "total": 58.0,
+      "avg": 58.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24CS084",
+      "name": "R PRAVINRAJ",
+      "email": "e24cs084@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "3": 57.0
+      },
+      "assessments_done": 1,
+      "total": 57.0,
+      "avg": 57.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24CS008",
+      "name": "S. Vishal",
+      "email": "e24cs008@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "3": 53.0
+      },
+      "assessments_done": 1,
+      "total": 53.0,
+      "avg": 53.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24CS062",
+      "name": "T Tamilmurugan",
+      "email": "e24cs062@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "3": 51.0
+      },
+      "assessments_done": 1,
+      "total": 51.0,
+      "avg": 51.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24AI068",
+      "name": "Thiru Murugan K",
+      "email": "e24ai068@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "3": 49.0
+      },
+      "assessments_done": 1,
+      "total": 49.0,
+      "avg": 49.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24CS044",
+      "name": "S.Harish",
+      "email": "e24cs044@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "3": 47.5
+      },
+      "assessments_done": 1,
+      "total": 47.5,
+      "avg": 47.5,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24AI061",
+      "name": "V",
+      "email": "e24ai061@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "3": 45.5
+      },
+      "assessments_done": 1,
+      "total": 45.5,
+      "avg": 45.5,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24AI025",
+      "name": "Abishek",
+      "email": "e24ai025@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 32.0
+      },
+      "assessments_done": 1,
+      "total": 32.0,
+      "avg": 32.0,
+      "missing_assessments": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "E24AI099",
+      "name": "K Muhammed Shaz",
+      "email": "e24ai099@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 32.0
+      },
+      "assessments_done": 1,
+      "total": 32.0,
+      "avg": 32.0,
+      "missing_assessments": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "E24AI022",
+      "name": "Velan K",
+      "email": "e24ai022@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "3": 30.0
+      },
+      "assessments_done": 1,
+      "total": 30.0,
+      "avg": 30.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24CY005",
+      "name": "GOWTHISWARAN B",
+      "email": "e24cy005@shanmugha.edu.in",
+      "program": "CYBERSECURITY",
+      "program_label": "CYBERSECURITY",
+      "grades": {
+        "1": 30.0
+      },
+      "assessments_done": 1,
+      "total": 30.0,
+      "avg": 30.0,
+      "missing_assessments": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "E24CS007",
+      "name": "Raguprasath S",
+      "email": "e24cs007@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "3": 29.5
+      },
+      "assessments_done": 1,
+      "total": 29.5,
+      "avg": 29.5,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24AI091",
+      "name": "Muhammed Razi",
+      "email": "e24ai091@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "3": 28.5
+      },
+      "assessments_done": 1,
+      "total": 28.5,
+      "avg": 28.5,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24AI059",
+      "name": "Niranjan M",
+      "email": "e24ai059@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "3": 26.5
+      },
+      "assessments_done": 1,
+      "total": 26.5,
+      "avg": 26.5,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24AI082",
+      "name": "Tebin Joseph Roja",
+      "email": "e24ai082@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "3": 20.5
+      },
+      "assessments_done": 1,
+      "total": 20.5,
+      "avg": 20.5,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24AI130",
+      "name": "R",
+      "email": "e24ai130@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "3": 20.0
+      },
+      "assessments_done": 1,
+      "total": 20.0,
+      "avg": 20.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24AI048",
+      "name": "Fiza Noor Kolakkattil",
+      "email": "e24ai048@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "3": 19.0
+      },
+      "assessments_done": 1,
+      "total": 19.0,
+      "avg": 19.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24IT058",
+      "name": "Maneesh Babu K",
+      "email": "e24it058@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 19.0
+      },
+      "assessments_done": 1,
+      "total": 19.0,
+      "avg": 19.0,
+      "missing_assessments": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "E24IT038",
+      "name": "Rathishkannan M",
+      "email": "e24it038@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 18.0
+      },
+      "assessments_done": 1,
+      "total": 18.0,
+      "avg": 18.0,
+      "missing_assessments": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "E24CS071",
+      "name": "Sandhya Rani",
+      "email": "e24cs071@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "3": 18.0
+      },
+      "assessments_done": 1,
+      "total": 18.0,
+      "avg": 18.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24CY008",
+      "name": "DHILAKSHNA S",
+      "email": "e24cy008@shanmugha.edu.in",
+      "program": "CYBERSECURITY",
+      "program_label": "CYBERSECURITY",
+      "grades": {
+        "1": 17.0
+      },
+      "assessments_done": 1,
+      "total": 17.0,
+      "avg": 17.0,
+      "missing_assessments": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "E24AI092",
+      "name": "Mohammed Rizwan",
+      "email": "e24ai092@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 17.0
+      },
+      "assessments_done": 1,
+      "total": 17.0,
+      "avg": 17.0,
+      "missing_assessments": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "E24AI111",
+      "name": "Muhammed Shaheem KP",
+      "email": "e24ai111@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "3": 16.0
+      },
+      "assessments_done": 1,
+      "total": 16.0,
+      "avg": 16.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24AI140",
+      "name": "Prasanna M",
+      "email": "e24ai140@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "3": 16.0
+      },
+      "assessments_done": 1,
+      "total": 16.0,
+      "avg": 16.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24AI007",
+      "name": "Santhosh S",
+      "email": "e24ai007@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "3": 15.5
+      },
+      "assessments_done": 1,
+      "total": 15.5,
+      "avg": 15.5,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24CS067",
+      "name": "D Pavan Varma",
+      "email": "e24cs067@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "3": 15.0
+      },
+      "assessments_done": 1,
+      "total": 15.0,
+      "avg": 15.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24AI065",
+      "name": "Mufeed Ahammed",
+      "email": "e24ai065@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 14.0
+      },
+      "assessments_done": 1,
+      "total": 14.0,
+      "avg": 14.0,
+      "missing_assessments": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "E24IT037",
+      "name": "R Arivazhagan",
+      "email": "e24it037@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "3": 14.0
+      },
+      "assessments_done": 1,
+      "total": 14.0,
+      "avg": 14.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24AI105",
+      "name": "Mohammed Fady .V.P",
+      "email": "e24ai105@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 14.0
+      },
+      "assessments_done": 1,
+      "total": 14.0,
+      "avg": 14.0,
+      "missing_assessments": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "E24IT079",
+      "name": "Nallamuthu sanjay",
+      "email": "e24it079@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 13.0
+      },
+      "assessments_done": 1,
+      "total": 13.0,
+      "avg": 13.0,
+      "missing_assessments": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "E24CS066",
+      "name": "Haritha",
+      "email": "e24cs066@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "3": 13.0
+      },
+      "assessments_done": 1,
+      "total": 13.0,
+      "avg": 13.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24IT075",
+      "name": "GOKUL P",
+      "email": "e24it075@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 12.0
+      },
+      "assessments_done": 1,
+      "total": 12.0,
+      "avg": 12.0,
+      "missing_assessments": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "732724106025",
+      "name": "Menaga Gandhi N",
+      "email": "e24ec026@shanmugha.edu.in",
+      "program": "?",
+      "program_label": "?",
+      "grades": {
+        "3": 0.0
+      },
+      "assessments_done": 1,
+      "total": 0.0,
+      "avg": 0.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "732724106018",
+      "name": "G. P. Jayalakshmi",
+      "email": "e24ec071@shanmugha.edu.in",
+      "program": "?",
+      "program_label": "?",
+      "grades": {
+        "3": 0.0
+      },
+      "assessments_done": 1,
+      "total": 0.0,
+      "avg": 0.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    }
+  ],
+  "elite_batch": {
+    "label": "Elite Batch",
+    "students": [
+      {
+        "id": "E24CS080",
+        "name": "Saravanan C",
+        "email": "e24cs080@shanmugha.edu.in",
+        "program": "CSE",
+        "program_label": "CSE",
+        "grades": {
+          "1": 59.0,
+          "2": 53.0,
+          "3": 48.0
+        },
+        "assessments_done": 3,
+        "total": 160.0,
+        "avg": 53.33
+      },
+      {
+        "id": "E24AI005",
+        "name": "Sanjay K M",
+        "email": "e24ai005@shanmugha.edu.in",
+        "program": "AI-DS",
+        "program_label": "AI-DS",
+        "grades": {
+          "1": 38.0,
+          "2": 62.5,
+          "3": 57.0
+        },
+        "assessments_done": 3,
+        "total": 157.5,
+        "avg": 52.5
+      },
+      {
+        "id": "E24CS028",
+        "name": "Nivas L",
+        "email": "e24cs028@shanmugha.edu.in",
+        "program": "CSE",
+        "program_label": "CSE",
+        "grades": {
+          "1": 40.0,
+          "2": 53.5,
+          "3": 56.0
+        },
+        "assessments_done": 3,
+        "total": 149.5,
+        "avg": 49.83
+      },
+      {
+        "id": "E24AI027",
+        "name": "Dharun G",
+        "email": "e24ai027@shanmugha.edu.in",
+        "program": "AI-DS",
+        "program_label": "AI-DS",
+        "grades": {
+          "1": 56.5,
+          "2": 46.5,
+          "3": 41.5
+        },
+        "assessments_done": 3,
+        "total": 144.5,
+        "avg": 48.17
+      },
+      {
+        "id": "E24IT009",
+        "name": "Dhanushri J",
+        "email": "e24it009@shanmugha.edu.in",
+        "program": "IT",
+        "program_label": "IT",
+        "grades": {
+          "1": 51.5,
+          "2": 39.5,
+          "3": 44.5
+        },
+        "assessments_done": 3,
+        "total": 135.5,
+        "avg": 45.17
+      },
+      {
+        "id": "E24CS032",
+        "name": "Vidhya S",
+        "email": "e24cs032@shanmugha.edu.in",
+        "program": "CSE",
+        "program_label": "CSE",
+        "grades": {
+          "1": 39.0,
+          "2": 48.0,
+          "3": 37.0
+        },
+        "assessments_done": 3,
+        "total": 124.0,
+        "avg": 41.33
+      },
+      {
+        "id": "E24CS009",
+        "name": "Abarna M",
+        "email": "e24cs009@shanmugha.edu.in",
+        "program": "CSE",
+        "program_label": "CSE",
+        "grades": {
+          "1": 21.0,
+          "2": 52.5,
+          "3": 45.0
+        },
+        "assessments_done": 3,
+        "total": 118.5,
+        "avg": 39.5
+      },
+      {
+        "id": "E24IT053",
+        "name": "Kavika M",
+        "email": "e24it053@shanmugha.edu.in",
+        "program": "IT",
+        "program_label": "IT",
+        "grades": {
+          "1": 35.0,
+          "2": 46.5,
+          "3": 34.0
+        },
+        "assessments_done": 3,
+        "total": 115.5,
+        "avg": 38.5
+      },
+      {
+        "id": "E24CS031",
+        "name": "Gopika S",
+        "email": "e24cs031@shanmugha.edu.in",
+        "program": "CSE",
+        "program_label": "CSE",
+        "grades": {
+          "1": 31.0,
+          "2": 44.0,
+          "3": 38.5
+        },
+        "assessments_done": 3,
+        "total": 113.5,
+        "avg": 37.83
+      },
+      {
+        "id": "E24CS015",
+        "name": "Durkasri M",
+        "email": "e24cs015@shanmugha.edu.in",
+        "program": "CSE",
+        "program_label": "CSE",
+        "grades": {
+          "1": 41.0,
+          "2": 31.5,
+          "3": 38.5
+        },
+        "assessments_done": 3,
+        "total": 111.0,
+        "avg": 37.0
+      },
+      {
+        "id": "E24AI078",
+        "name": "Darani S.V",
+        "email": "e24ai078@shanmugha.edu.in",
+        "program": "AI-DS",
+        "program_label": "AI-DS",
+        "grades": {
+          "1": 27.0,
+          "2": 36.0,
+          "3": 39.5
+        },
+        "assessments_done": 3,
+        "total": 102.5,
+        "avg": 34.17
+      },
+      {
+        "id": "E24CS061",
+        "name": "Mahalakshmi T",
+        "email": "e24cs061@shanmugha.edu.in",
+        "program": "CSE",
+        "program_label": "CSE",
+        "grades": {
+          "1": 37.0,
+          "2": 36.0,
+          "3": 26.5
+        },
+        "assessments_done": 3,
+        "total": 99.5,
+        "avg": 33.17
+      },
+      {
+        "id": "E24CS045",
+        "name": "Arthi M",
+        "email": "e24cs045@shanmugha.edu.in",
+        "program": "CSE",
+        "program_label": "CSE",
+        "grades": {
+          "1": 25.5,
+          "2": 19.0,
+          "3": 47.0
+        },
+        "assessments_done": 3,
+        "total": 91.5,
+        "avg": 30.5
+      },
+      {
+        "id": "E24IT023",
+        "name": "Dinesh M",
+        "email": "e24it023@shanmugha.edu.in",
+        "program": "IT",
+        "program_label": "IT",
+        "grades": {
+          "1": 45.0,
+          "2": 21.0,
+          "3": 24.0
+        },
+        "assessments_done": 3,
+        "total": 90.0,
+        "avg": 30.0
+      },
+      {
+        "id": "E24AI041",
+        "name": "Shatha K.R",
+        "email": "e24ai041@shanmugha.edu.in",
+        "program": "AI-DS",
+        "program_label": "AI-DS",
+        "grades": {
+          "1": 38.0,
+          "2": 27.0,
+          "3": 25.0
+        },
+        "assessments_done": 3,
+        "total": 90.0,
+        "avg": 30.0
+      },
+      {
+        "id": "E24IT036",
+        "name": "Rimjhim Kumari B",
+        "email": "e24it036@shanmugha.edu.in",
+        "program": "IT",
+        "program_label": "IT",
+        "grades": {
+          "1": 29.5,
+          "2": 33.0,
+          "3": 27.0
+        },
+        "assessments_done": 3,
+        "total": 89.5,
+        "avg": 29.83
+      },
+      {
+        "id": "E24AI143",
+        "name": "Shanmughapriyaa P",
+        "email": "e24ai143@shanmugha.edu.in",
+        "program": "AI-DS",
+        "program_label": "AI-DS",
+        "grades": {
+          "1": 39.0,
+          "2": 27.0,
+          "3": 23.5
+        },
+        "assessments_done": 3,
+        "total": 89.5,
+        "avg": 29.83
+      },
+      {
+        "id": "E24CS083",
+        "name": "Ponnaiyan J",
+        "email": "e24cs083@shanmugha.edu.in",
+        "program": "CSE",
+        "program_label": "CSE",
+        "grades": {
+          "1": 27.0,
+          "2": 40.0,
+          "3": 20.0
+        },
+        "assessments_done": 3,
+        "total": 87.0,
+        "avg": 29.0
+      },
+      {
+        "id": "E24IT018",
+        "name": "Praveena S",
+        "email": "e24it018@shanmugha.edu.in",
+        "program": "IT",
+        "program_label": "IT",
+        "grades": {
+          "1": 47.5,
+          "2": 17.0,
+          "3": 21.0
+        },
+        "assessments_done": 3,
+        "total": 85.5,
+        "avg": 28.5
+      },
+      {
+        "id": "E24IT074",
+        "name": "Devi C",
+        "email": "e24it074@shanmugha.edu.in",
+        "program": "IT",
+        "program_label": "IT",
+        "grades": {
+          "1": 51.0,
+          "2": 23.5,
+          "3": 10.5
+        },
+        "assessments_done": 3,
+        "total": 85.0,
+        "avg": 28.33
+      },
+      {
+        "id": "E24IT046",
+        "name": "Kavitha M",
+        "email": "e24it046@shanmugha.edu.in",
+        "program": "IT",
+        "program_label": "IT",
+        "grades": {
+          "1": 29.0,
+          "2": 35.0,
+          "3": 19.5
+        },
+        "assessments_done": 3,
+        "total": 83.5,
+        "avg": 27.83
+      },
+      {
+        "id": "E24AI021",
+        "name": "Vaishnavi D",
+        "email": "e24ai021@shanmugha.edu.in",
+        "program": "AI-DS",
+        "program_label": "AI-DS",
+        "grades": {
+          "1": 25.0,
+          "2": 34.5,
+          "3": 21.5
+        },
+        "assessments_done": 3,
+        "total": 81.0,
+        "avg": 27.0
+      },
+      {
+        "id": "E24AI017",
+        "name": "Sridhar G",
+        "email": "e24ai017@shanmugha.edu.in",
+        "program": "AI-DS",
+        "program_label": "AI-DS",
+        "grades": {
+          "1": 27.5,
+          "2": 29.0,
+          "3": 22.5
+        },
+        "assessments_done": 3,
+        "total": 79.0,
+        "avg": 26.33
+      },
+      {
+        "id": "E24CS019",
+        "name": "Harini T",
+        "email": "e24cs019@shanmugha.edu.in",
+        "program": "CSE",
+        "program_label": "CSE",
+        "grades": {
+          "1": 24.0,
+          "2": 31.5,
+          "3": 20.5
+        },
+        "assessments_done": 3,
+        "total": 76.0,
+        "avg": 25.33
+      },
+      {
+        "id": "E24AI142",
+        "name": "Nandhitha V",
+        "email": "e24ai142@shanmugha.edu.in",
+        "program": "AI-DS",
+        "program_label": "AI-DS",
+        "grades": {
+          "1": 31.0,
+          "2": 28.0,
+          "3": 15.5
+        },
+        "assessments_done": 3,
+        "total": 74.5,
+        "avg": 24.83
+      },
+      {
+        "id": "E24IT054",
+        "name": "Abirami A",
+        "email": "e24it054@shanmugha.edu.in",
+        "program": "IT",
+        "program_label": "IT",
+        "grades": {
+          "1": 27.0,
+          "2": 27.5,
+          "3": 19.0
+        },
+        "assessments_done": 3,
+        "total": 73.5,
+        "avg": 24.5
+      },
+      {
+        "id": "E24CS034",
+        "name": "Sahaya Mary Lathika M",
+        "email": "e24cs034@shanmugha.edu.in",
+        "program": "CSE",
+        "program_label": "CSE",
+        "grades": {
+          "1": 22.5,
+          "2": 21.0,
+          "3": 27.5
+        },
+        "assessments_done": 3,
+        "total": 71.0,
+        "avg": 23.67
+      },
+      {
+        "id": "E24IT050",
+        "name": "Keerthana K",
+        "email": "e24it050@shanmugha.edu.in",
+        "program": "IT",
+        "program_label": "IT",
+        "grades": {
+          "1": 34.0,
+          "2": 21.0,
+          "3": 16.0
+        },
+        "assessments_done": 3,
+        "total": 71.0,
+        "avg": 23.67
+      },
+      {
+        "id": "E24AI064",
+        "name": "Santhiya S",
+        "email": "e24ai064@shanmugha.edu.in",
+        "program": "AI-DS",
+        "program_label": "AI-DS",
+        "grades": {
+          "1": 16.0,
+          "2": 38.5,
+          "3": 15.5
+        },
+        "assessments_done": 3,
+        "total": 70.0,
+        "avg": 23.33
+      },
+      {
+        "id": "E24IT017",
+        "name": "Kokitha K",
+        "email": "e24it017@shanmugha.edu.in",
+        "program": "IT",
+        "program_label": "IT",
+        "grades": {
+          "1": 24.0,
+          "2": 25.0,
+          "3": 20.5
+        },
+        "assessments_done": 3,
+        "total": 69.5,
+        "avg": 23.17
+      },
+      {
+        "id": "E24CS004",
+        "name": "Subashree S",
+        "email": "e24cs004@shanmugha.edu.in",
+        "program": "CSE",
+        "program_label": "CSE",
+        "grades": {
+          "1": 20.0,
+          "2": 26.0,
+          "3": 20.5
+        },
+        "assessments_done": 3,
+        "total": 66.5,
+        "avg": 22.17
+      },
+      {
+        "id": "E24IT051",
+        "name": "Rohith SK",
+        "email": "e24it051@shanmugha.edu.in",
+        "program": "IT",
+        "program_label": "IT",
+        "grades": {
+          "1": 24.0,
+          "2": 24.5,
+          "3": 18.0
+        },
+        "assessments_done": 3,
+        "total": 66.5,
+        "avg": 22.17
+      },
+      {
+        "id": "E24IT052",
+        "name": "Priyanka P",
+        "email": "e24it052@shanmugha.edu.in",
+        "program": "IT",
+        "program_label": "IT",
+        "grades": {
+          "1": 24.0,
+          "2": 23.0,
+          "3": 18.0
+        },
+        "assessments_done": 3,
+        "total": 65.0,
+        "avg": 21.67
+      },
+      {
+        "id": "E24IT010",
+        "name": "Harini G",
+        "email": "e24it010@shanmugha.edu.in",
+        "program": "IT",
+        "program_label": "IT",
+        "grades": {
+          "1": 21.0,
+          "2": 21.0,
+          "3": 20.5
+        },
+        "assessments_done": 3,
+        "total": 62.5,
+        "avg": 20.83
+      },
+      {
+        "id": "E24IT061",
+        "name": "Naga sabarish I",
+        "email": "e24it061@shanmugha.edu.in",
+        "program": "IT",
+        "program_label": "IT",
+        "grades": {
+          "1": 21.5,
+          "2": 19.0,
+          "3": 22.0
+        },
+        "assessments_done": 3,
+        "total": 62.5,
+        "avg": 20.83
+      },
+      {
+        "id": "E24IT004",
+        "name": "Divya  C",
+        "email": "e24it004@shanmugha.edu.in",
+        "program": "IT",
+        "program_label": "IT",
+        "grades": {
+          "1": 29.0,
+          "2": 16.0,
+          "3": 16.0
+        },
+        "assessments_done": 3,
+        "total": 61.0,
+        "avg": 20.33
+      },
+      {
+        "id": "E24IT082",
+        "name": "Bhuvana P",
+        "email": "e24it082@shanmugha.edu.in",
+        "program": "IT",
+        "program_label": "IT",
+        "grades": {
+          "1": 15.0,
+          "2": 23.5,
+          "3": 22.0
+        },
+        "assessments_done": 3,
+        "total": 60.5,
+        "avg": 20.17
+      },
+      {
+        "id": "E24IT069",
+        "name": "Jayalakshmi S",
+        "email": "e24it069@shanmugha.edu.in",
+        "program": "IT",
+        "program_label": "IT",
+        "grades": {
+          "1": 19.0,
+          "2": 23.5,
+          "3": 15.5
+        },
+        "assessments_done": 3,
+        "total": 58.0,
+        "avg": 19.33
+      },
+      {
+        "id": "E24AI033",
+        "name": "Srinithi P",
+        "email": "e24ai033@shanmugha.edu.in",
+        "program": "AI-DS",
+        "program_label": "AI-DS",
+        "grades": {
+          "1": 20.0,
+          "2": 20.5,
+          "3": 13.5
+        },
+        "assessments_done": 3,
+        "total": 54.0,
+        "avg": 18.0
+      },
+      {
+        "id": "E24IT001",
+        "name": "Vishal S",
+        "email": "e24it001@shanmugha.edu.in",
+        "program": "IT",
+        "program_label": "IT",
+        "grades": {
+          "1": 18.5,
+          "2": 16.5,
+          "3": 17.5
+        },
+        "assessments_done": 3,
+        "total": 52.5,
+        "avg": 17.5
+      },
+      {
+        "id": "E24CS029",
+        "name": "Abishek P",
+        "email": "e24cs029@shanmugha.edu.in",
+        "program": "CSE",
+        "program_label": "CSE",
+        "grades": {
+          "1": 12.0,
+          "2": 15.0,
+          "3": 12.0
+        },
+        "assessments_done": 3,
+        "total": 39.0,
+        "avg": 13.0
+      },
+      {
+        "id": "E24CS002",
+        "name": "Adhitya Raja",
+        "email": "e24cs002@shanmugha.edu.in",
+        "program": "CSE",
+        "program_label": "CSE",
+        "grades": {
+          "1": 40.0,
+          "2": 52.0
+        },
+        "assessments_done": 2,
+        "total": 92.0,
+        "avg": 46.0
+      },
+      {
+        "id": "E24CS043",
+        "name": "Kanishkar AC",
+        "email": "e24cs043@shanmugha.edu.in",
+        "program": "CSE",
+        "program_label": "CSE",
+        "grades": {
+          "1": 37.0,
+          "2": 49.0
+        },
+        "assessments_done": 2,
+        "total": 86.0,
+        "avg": 43.0
+      },
+      {
+        "id": "E24CS077",
+        "name": "Arthi A",
+        "email": "e24cs077@shanmugha.edu.in",
+        "program": "CSE",
+        "program_label": "CSE",
+        "grades": {
+          "2": 44.5,
+          "3": 40.5
+        },
+        "assessments_done": 2,
+        "total": 85.0,
+        "avg": 42.5
+      },
+      {
+        "id": "E24AI073",
+        "name": "Yuvarajan S",
+        "email": "e24ai073@shanmugha.edu.in",
+        "program": "AI-DS",
+        "program_label": "AI-DS",
+        "grades": {
+          "2": 31.5,
+          "3": 50.0
+        },
+        "assessments_done": 2,
+        "total": 81.5,
+        "avg": 40.75
+      },
+      {
+        "id": "E24CS049",
+        "name": "Shalbina D",
+        "email": "e24cs049@shanmugha.edu.in",
+        "program": "CSE",
+        "program_label": "CSE",
+        "grades": {
+          "2": 34.5,
+          "3": 42.0
+        },
+        "assessments_done": 2,
+        "total": 76.5,
+        "avg": 38.25
+      },
+      {
+        "id": "E24CS073",
+        "name": "Aarthi M",
+        "email": "e24cs073@shanmugha.edu.in",
+        "program": "CSE",
+        "program_label": "CSE",
+        "grades": {
+          "2": 40.0,
+          "3": 35.5
+        },
+        "assessments_done": 2,
+        "total": 75.5,
+        "avg": 37.75
+      },
+      {
+        "id": "E24AI044",
+        "name": "Abinaya V",
+        "email": "e24ai044@shanmugha.edu.in",
+        "program": "AI-DS",
+        "program_label": "AI-DS",
+        "grades": {
+          "1": 19.0,
+          "2": 44.5
+        },
+        "assessments_done": 2,
+        "total": 63.5,
+        "avg": 31.75
+      },
+      {
+        "id": "E24AI053",
+        "name": "Harinisri K",
+        "email": "e24ai053@shanmugha.edu.in",
+        "program": "AI-DS",
+        "program_label": "AI-DS",
+        "grades": {
+          "1": 20.0,
+          "2": 34.0
+        },
+        "assessments_done": 2,
+        "total": 54.0,
+        "avg": 27.0
+      },
+      {
+        "id": "E24IT057",
+        "name": "Pavithra V",
+        "email": "e24it057@shanmugha.edu.in",
+        "program": "IT",
+        "program_label": "IT",
+        "grades": {
+          "1": 26.5,
+          "2": 23.0
+        },
+        "assessments_done": 2,
+        "total": 49.5,
+        "avg": 24.75
+      }
+    ],
+    "summary": {
+      "cohort_size": 50,
+      "students_attempted": 50,
+      "students_all_three": 41,
+      "all_three_pct": 82.0,
+      "all_three_avg": 29.56,
+      "series_mean": 30.88,
+      "total_finishes": 141,
+      "assessments": [
+        {
+          "assessment": 1,
+          "finished": 46,
+          "avg_grade": 30.54
+        },
+        {
+          "assessment": 2,
+          "finished": 50,
+          "avg_grade": 32.59
+        },
+        {
+          "assessment": 3,
+          "finished": 45,
+          "avg_grade": 28.12
+        }
+      ]
+    }
+  },
+  "all_three_top": [
+    {
+      "id": "E24AI011",
+      "name": "Ajay S",
+      "email": "e24ai011@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 70.0,
+        "2": 67.5,
+        "3": 62.0
+      },
+      "assessments_done": 3,
+      "total": 199.5,
+      "avg": 66.5
+    },
+    {
+      "id": "E24CY057",
+      "name": "KABILAN C",
+      "email": "e24cy057@shanmugha.edu.in",
+      "program": "CYBERSECURITY",
+      "program_label": "CYBERSECURITY",
+      "grades": {
+        "1": 64.5,
+        "2": 67.0,
+        "3": 64.0
+      },
+      "assessments_done": 3,
+      "total": 195.5,
+      "avg": 65.17
+    },
+    {
+      "id": "E24AI008",
+      "name": "Gunanithi R",
+      "email": "e24ai008@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 64.0,
+        "2": 67.0,
+        "3": 64.5
+      },
+      "assessments_done": 3,
+      "total": 195.5,
+      "avg": 65.17
+    },
+    {
+      "id": "E24AI077",
+      "name": "Abhi Jayakumar",
+      "email": "e24ai077@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 55.0,
+        "2": 69.5,
+        "3": 58.0
+      },
+      "assessments_done": 3,
+      "total": 182.5,
+      "avg": 60.83
+    },
+    {
+      "id": "E24CS085",
+      "name": "Jeevanandham S",
+      "email": "e24cs085@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 39.0,
+        "2": 63.5,
+        "3": 65.0
+      },
+      "assessments_done": 3,
+      "total": 167.5,
+      "avg": 55.83
+    },
+    {
+      "id": "E24AI089",
+      "name": "Godson M J",
+      "email": "e24ai089@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 52.0,
+        "2": 61.0,
+        "3": 50.5
+      },
+      "assessments_done": 3,
+      "total": 163.5,
+      "avg": 54.5
+    },
+    {
+      "id": "E24CS057",
+      "name": "Senthamil R",
+      "email": "e24cs057@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 31.0,
+        "2": 67.0,
+        "3": 62.5
+      },
+      "assessments_done": 3,
+      "total": 160.5,
+      "avg": 53.5
+    },
+    {
+      "id": "E24AI058",
+      "name": "Abhinand B R",
+      "email": "e24ai058@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 50.0,
+        "2": 55.0,
+        "3": 55.0
+      },
+      "assessments_done": 3,
+      "total": 160.0,
+      "avg": 53.33
+    },
+    {
+      "id": "E24CS074",
+      "name": "Bhavya S",
+      "email": "e24cs074@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 29.0,
+        "2": 67.0,
+        "3": 62.0
+      },
+      "assessments_done": 3,
+      "total": 158.0,
+      "avg": 52.67
+    },
+    {
+      "id": "E24AI063",
+      "name": "Abinath R",
+      "email": "e24ai063@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 55.5,
+        "2": 50.0,
+        "3": 51.0
+      },
+      "assessments_done": 3,
+      "total": 156.5,
+      "avg": 52.17
+    },
+    {
+      "id": "E24AI060",
+      "name": "Akash T",
+      "email": "e24ai060@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 53.5,
+        "2": 63.5,
+        "3": 35.0
+      },
+      "assessments_done": 3,
+      "total": 152.0,
+      "avg": 50.67
+    },
+    {
+      "id": "E24CS055",
+      "name": "Saminathan OM",
+      "email": "e24cs055@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 41.0,
+        "2": 62.0,
+        "3": 48.0
+      },
+      "assessments_done": 3,
+      "total": 151.0,
+      "avg": 50.33
+    },
+    {
+      "id": "E24CS024",
+      "name": "Kiran S",
+      "email": "e24cs024@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 21.0,
+        "2": 68.5,
+        "3": 58.5
+      },
+      "assessments_done": 3,
+      "total": 148.0,
+      "avg": 49.33
+    },
+    {
+      "id": "E24AI026",
+      "name": "Mohan Kumar J",
+      "email": "e24ai026@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 48.0,
+        "2": 48.0,
+        "3": 51.5
+      },
+      "assessments_done": 3,
+      "total": 147.5,
+      "avg": 49.17
+    },
+    {
+      "id": "E24CY023",
+      "name": "JANAPRIYA",
+      "email": "e24cy023@shanmugha.edu.in",
+      "program": "CYBERSECURITY",
+      "program_label": "CYBERSECURITY",
+      "grades": {
+        "1": 61.0,
+        "2": 46.0,
+        "3": 29.0
+      },
+      "assessments_done": 3,
+      "total": 136.0,
+      "avg": 45.33
+    },
+    {
+      "id": "E24AI069",
+      "name": "Kavin L",
+      "email": "e24ai069@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 16.0,
+        "2": 55.5,
+        "3": 63.0
+      },
+      "assessments_done": 3,
+      "total": 134.5,
+      "avg": 44.83
+    },
+    {
+      "id": "E24CS076",
+      "name": "Hariharan S",
+      "email": "e24cs076@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 34.0,
+        "2": 36.5,
+        "3": 61.0
+      },
+      "assessments_done": 3,
+      "total": 131.5,
+      "avg": 43.83
+    },
+    {
+      "id": "E24CS059",
+      "name": "Muhammad Nihal",
+      "email": "e24cs059@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 60.5,
+        "2": 44.5,
+        "3": 24.5
+      },
+      "assessments_done": 3,
+      "total": 129.5,
+      "avg": 43.17
+    },
+    {
+      "id": "E24AI037",
+      "name": "Hariharan G",
+      "email": "e24ai037@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 41.5,
+        "2": 52.5,
+        "3": 31.0
+      },
+      "assessments_done": 3,
+      "total": 125.0,
+      "avg": 41.67
+    },
+    {
+      "id": "E24CS056",
+      "name": "Saran V",
+      "email": "e24cs056@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 37.0,
+        "2": 50.0,
+        "3": 37.0
+      },
+      "assessments_done": 3,
+      "total": 124.0,
+      "avg": 41.33
+    }
+  ],
+  "declining": [
+    {
+      "id": "E24AI045",
+      "name": "Dharshini M",
+      "email": "e24ai045@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "2": 60.5,
+        "3": 24.5
+      },
+      "assessments_done": 2,
+      "total": 85.0,
+      "avg": 42.5,
+      "drop": 36.0
+    },
+    {
+      "id": "E24AI138",
+      "name": "Muniyappan P",
+      "email": "e24ai138@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "2": 50.0,
+        "3": 14.5
+      },
+      "assessments_done": 2,
+      "total": 64.5,
+      "avg": 32.25,
+      "drop": 35.5
+    },
+    {
+      "id": "E24AI134",
+      "name": "Komera Srikanth",
+      "email": "e24ai134@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 48.0,
+        "2": 12.0,
+        "3": 18.0
+      },
+      "assessments_done": 3,
+      "total": 78.0,
+      "avg": 26.0,
+      "drop": 33.0
+    },
+    {
+      "id": "E24AI047",
+      "name": "Bharath P",
+      "email": "e24ai047@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 54.0,
+        "2": 26.0,
+        "3": 23.5
+      },
+      "assessments_done": 3,
+      "total": 103.5,
+      "avg": 34.5,
+      "drop": 29.2
+    },
+    {
+      "id": "E24AI118",
+      "name": "Shaik Najeer",
+      "email": "e24ai118@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 40.0,
+        "2": 15.5,
+        "3": 9.0
+      },
+      "assessments_done": 3,
+      "total": 64.5,
+      "avg": 21.5,
+      "drop": 27.8
+    },
+    {
+      "id": "E24AI141",
+      "name": "Ganikha N",
+      "email": "e24ai141@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 42.5,
+        "2": 18.0,
+        "3": 14.0
+      },
+      "assessments_done": 3,
+      "total": 74.5,
+      "avg": 24.83,
+      "drop": 26.5
+    },
+    {
+      "id": "E24CS059",
+      "name": "Muhammad Nihal",
+      "email": "e24cs059@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 60.5,
+        "2": 44.5,
+        "3": 24.5
+      },
+      "assessments_done": 3,
+      "total": 129.5,
+      "avg": 43.17,
+      "drop": 26.0
+    },
+    {
+      "id": "E24CY023",
+      "name": "JANAPRIYA",
+      "email": "e24cy023@shanmugha.edu.in",
+      "program": "CYBERSECURITY",
+      "program_label": "CYBERSECURITY",
+      "grades": {
+        "1": 61.0,
+        "2": 46.0,
+        "3": 29.0
+      },
+      "assessments_done": 3,
+      "total": 136.0,
+      "avg": 45.33,
+      "drop": 23.5
+    },
+    {
+      "id": "E24AI102",
+      "name": "Madala Ayyappa",
+      "email": "e24ai102@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 41.0,
+        "2": 16.0,
+        "3": 20.5
+      },
+      "assessments_done": 3,
+      "total": 77.5,
+      "avg": 25.83,
+      "drop": 22.8
+    },
+    {
+      "id": "E24AI090",
+      "name": "Munthazir P",
+      "email": "e24ai090@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 36.0,
+        "3": 19.0
+      },
+      "assessments_done": 2,
+      "total": 55.0,
+      "avg": 27.5,
+      "drop": 17.0
+    },
+    {
+      "id": "E24AI127",
+      "name": "Boopathi R",
+      "email": "e24ai127@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 51.0,
+        "2": 37.5,
+        "3": 34.5
+      },
+      "assessments_done": 3,
+      "total": 123.0,
+      "avg": 41.0,
+      "drop": 15.0
+    },
+    {
+      "id": "E24AI133",
+      "name": "Subha shree N",
+      "email": "e24ai133@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 45.0,
+        "2": 42.5,
+        "3": 23.0
+      },
+      "assessments_done": 3,
+      "total": 110.5,
+      "avg": 36.83,
+      "drop": 12.2
+    },
+    {
+      "id": "E24AI028",
+      "name": "Barun C",
+      "email": "e24ai028@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 40.5,
+        "2": 33.0,
+        "3": 30.5
+      },
+      "assessments_done": 3,
+      "total": 104.0,
+      "avg": 34.67,
+      "drop": 8.8
+    },
+    {
+      "id": "E24AI035",
+      "name": "Visweswaran P",
+      "email": "e24ai035@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 35.0,
+        "2": 27.5,
+        "3": 26.0
+      },
+      "assessments_done": 3,
+      "total": 88.5,
+      "avg": 29.5,
+      "drop": 8.2
+    },
+    {
+      "id": "E24IT014",
+      "name": "Dhanush N L",
+      "email": "e24it014@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 28.0,
+        "2": 24.5,
+        "3": 15.0
+      },
+      "assessments_done": 3,
+      "total": 67.5,
+      "avg": 22.5,
+      "drop": 8.2
+    }
+  ],
+  "improving": [
+    {
+      "id": "E24CS022",
+      "name": "Naveen kumar R",
+      "email": "e24cs022@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 12.0,
+        "2": 56.5
+      },
+      "assessments_done": 2,
+      "total": 68.5,
+      "avg": 34.25,
+      "gain": 44.5
+    },
+    {
+      "id": "E24AI069",
+      "name": "Kavin L",
+      "email": "e24ai069@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 16.0,
+        "2": 55.5,
+        "3": 63.0
+      },
+      "assessments_done": 3,
+      "total": 134.5,
+      "avg": 44.83,
+      "gain": 43.2
+    },
+    {
+      "id": "E24CS024",
+      "name": "Kiran S",
+      "email": "e24cs024@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 21.0,
+        "2": 68.5,
+        "3": 58.5
+      },
+      "assessments_done": 3,
+      "total": 148.0,
+      "avg": 49.33,
+      "gain": 42.5
+    },
+    {
+      "id": "E24CS003",
+      "name": "Dharani M",
+      "email": "e24cs003@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 13.0,
+        "3": 53.5
+      },
+      "assessments_done": 2,
+      "total": 66.5,
+      "avg": 33.25,
+      "gain": 40.5
+    },
+    {
+      "id": "732724104304.0",
+      "name": "Sudhakar A",
+      "email": "e25csle02@shanmugha.edu.in",
+      "program": "?",
+      "program_label": "?",
+      "grades": {
+        "1": 13.0,
+        "2": 65.5,
+        "3": 38.0
+      },
+      "assessments_done": 3,
+      "total": 116.5,
+      "avg": 38.83,
+      "gain": 38.8
+    },
+    {
+      "id": "E24CS074",
+      "name": "Bhavya S",
+      "email": "e24cs074@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 29.0,
+        "2": 67.0,
+        "3": 62.0
+      },
+      "assessments_done": 3,
+      "total": 158.0,
+      "avg": 52.67,
+      "gain": 35.5
+    },
+    {
+      "id": "E24CS057",
+      "name": "Senthamil R",
+      "email": "e24cs057@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 31.0,
+        "2": 67.0,
+        "3": 62.5
+      },
+      "assessments_done": 3,
+      "total": 160.5,
+      "avg": 53.5,
+      "gain": 33.8
+    },
+    {
+      "id": "E24AI054",
+      "name": "Tamilmaran D",
+      "email": "e24ai054@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 11.0,
+        "2": 33.5,
+        "3": 41.5
+      },
+      "assessments_done": 3,
+      "total": 86.0,
+      "avg": 28.67,
+      "gain": 26.5
+    },
+    {
+      "id": "E24CS085",
+      "name": "Jeevanandham S",
+      "email": "e24cs085@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 39.0,
+        "2": 63.5,
+        "3": 65.0
+      },
+      "assessments_done": 3,
+      "total": 167.5,
+      "avg": 55.83,
+      "gain": 25.2
+    },
+    {
+      "id": "E24CS048",
+      "name": "Mohammed Rishal C K",
+      "email": "e24cs048@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 12.0,
+        "2": 47.5,
+        "3": 27.0
+      },
+      "assessments_done": 3,
+      "total": 86.5,
+      "avg": 28.83,
+      "gain": 25.2
+    },
+    {
+      "id": "E24IT041",
+      "name": "Gokul  K",
+      "email": "e24it041@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 7.0,
+        "2": 53.5,
+        "3": 7.5
+      },
+      "assessments_done": 3,
+      "total": 68.0,
+      "avg": 22.67,
+      "gain": 23.5
+    },
+    {
+      "id": "E24AI067",
+      "name": "Harshini S",
+      "email": "e24ai067@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 16.0,
+        "2": 37.0,
+        "3": 41.5
+      },
+      "assessments_done": 3,
+      "total": 94.5,
+      "avg": 31.5,
+      "gain": 23.2
+    },
+    {
+      "id": "E24AI013",
+      "name": "Vishal K.R",
+      "email": "e24ai013@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 20.0,
+        "2": 27.5,
+        "3": 58.0
+      },
+      "assessments_done": 3,
+      "total": 105.5,
+      "avg": 35.17,
+      "gain": 22.8
+    },
+    {
+      "id": "E24AI055",
+      "name": "Suthi D.L",
+      "email": "e24ai055@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 21.0,
+        "2": 56.5,
+        "3": 31.0
+      },
+      "assessments_done": 3,
+      "total": 108.5,
+      "avg": 36.17,
+      "gain": 22.8
+    },
+    {
+      "id": "E24IT032",
+      "name": "Venkatesh M",
+      "email": "e24it032@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 16.0,
+        "2": 36.0,
+        "3": 37.0
+      },
+      "assessments_done": 3,
+      "total": 89.0,
+      "avg": 29.67,
+      "gain": 20.5
+    }
+  ],
+  "missing": [
+    {
+      "id": "732724106025",
+      "name": "Menaga Gandhi N",
+      "email": "e24ec026@shanmugha.edu.in",
+      "program": "?",
+      "program_label": "?",
+      "grades": {
+        "3": 0.0
+      },
+      "assessments_done": 1,
+      "total": 0.0,
+      "avg": 0.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "732724106018",
+      "name": "G. P. Jayalakshmi",
+      "email": "e24ec071@shanmugha.edu.in",
+      "program": "?",
+      "program_label": "?",
+      "grades": {
+        "3": 0.0
+      },
+      "assessments_done": 1,
+      "total": 0.0,
+      "avg": 0.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24IT075",
+      "name": "GOKUL P",
+      "email": "e24it075@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 12.0
+      },
+      "assessments_done": 1,
+      "total": 12.0,
+      "avg": 12.0,
+      "missing_assessments": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "E24IT079",
+      "name": "Nallamuthu sanjay",
+      "email": "e24it079@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 13.0
+      },
+      "assessments_done": 1,
+      "total": 13.0,
+      "avg": 13.0,
+      "missing_assessments": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "E24CS066",
+      "name": "Haritha",
+      "email": "e24cs066@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "3": 13.0
+      },
+      "assessments_done": 1,
+      "total": 13.0,
+      "avg": 13.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24AI065",
+      "name": "Mufeed Ahammed",
+      "email": "e24ai065@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 14.0
+      },
+      "assessments_done": 1,
+      "total": 14.0,
+      "avg": 14.0,
+      "missing_assessments": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "E24IT037",
+      "name": "R Arivazhagan",
+      "email": "e24it037@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "3": 14.0
+      },
+      "assessments_done": 1,
+      "total": 14.0,
+      "avg": 14.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24AI105",
+      "name": "Mohammed Fady .V.P",
+      "email": "e24ai105@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 14.0
+      },
+      "assessments_done": 1,
+      "total": 14.0,
+      "avg": 14.0,
+      "missing_assessments": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "E24CS067",
+      "name": "D Pavan Varma",
+      "email": "e24cs067@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "3": 15.0
+      },
+      "assessments_done": 1,
+      "total": 15.0,
+      "avg": 15.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24AI007",
+      "name": "Santhosh S",
+      "email": "e24ai007@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "3": 15.5
+      },
+      "assessments_done": 1,
+      "total": 15.5,
+      "avg": 15.5,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24AI111",
+      "name": "Muhammed Shaheem KP",
+      "email": "e24ai111@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "3": 16.0
+      },
+      "assessments_done": 1,
+      "total": 16.0,
+      "avg": 16.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24AI140",
+      "name": "Prasanna M",
+      "email": "e24ai140@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "3": 16.0
+      },
+      "assessments_done": 1,
+      "total": 16.0,
+      "avg": 16.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24CY008",
+      "name": "DHILAKSHNA S",
+      "email": "e24cy008@shanmugha.edu.in",
+      "program": "CYBERSECURITY",
+      "program_label": "CYBERSECURITY",
+      "grades": {
+        "1": 17.0
+      },
+      "assessments_done": 1,
+      "total": 17.0,
+      "avg": 17.0,
+      "missing_assessments": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "E24AI092",
+      "name": "Mohammed Rizwan",
+      "email": "e24ai092@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 17.0
+      },
+      "assessments_done": 1,
+      "total": 17.0,
+      "avg": 17.0,
+      "missing_assessments": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "E24IT038",
+      "name": "Rathishkannan M",
+      "email": "e24it038@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 18.0
+      },
+      "assessments_done": 1,
+      "total": 18.0,
+      "avg": 18.0,
+      "missing_assessments": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "E24CS071",
+      "name": "Sandhya Rani",
+      "email": "e24cs071@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "3": 18.0
+      },
+      "assessments_done": 1,
+      "total": 18.0,
+      "avg": 18.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24AI048",
+      "name": "Fiza Noor Kolakkattil",
+      "email": "e24ai048@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "3": 19.0
+      },
+      "assessments_done": 1,
+      "total": 19.0,
+      "avg": 19.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24IT058",
+      "name": "Maneesh Babu K",
+      "email": "e24it058@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 19.0
+      },
+      "assessments_done": 1,
+      "total": 19.0,
+      "avg": 19.0,
+      "missing_assessments": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "E24AI130",
+      "name": "R",
+      "email": "e24ai130@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "3": 20.0
+      },
+      "assessments_done": 1,
+      "total": 20.0,
+      "avg": 20.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24AI082",
+      "name": "Tebin Joseph Roja",
+      "email": "e24ai082@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "3": 20.5
+      },
+      "assessments_done": 1,
+      "total": 20.5,
+      "avg": 20.5,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24AI059",
+      "name": "Niranjan M",
+      "email": "e24ai059@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "3": 26.5
+      },
+      "assessments_done": 1,
+      "total": 26.5,
+      "avg": 26.5,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24AI091",
+      "name": "Muhammed Razi",
+      "email": "e24ai091@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "3": 28.5
+      },
+      "assessments_done": 1,
+      "total": 28.5,
+      "avg": 28.5,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24CS007",
+      "name": "Raguprasath S",
+      "email": "e24cs007@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "3": 29.5
+      },
+      "assessments_done": 1,
+      "total": 29.5,
+      "avg": 29.5,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24AI022",
+      "name": "Velan K",
+      "email": "e24ai022@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "3": 30.0
+      },
+      "assessments_done": 1,
+      "total": 30.0,
+      "avg": 30.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24CY005",
+      "name": "GOWTHISWARAN B",
+      "email": "e24cy005@shanmugha.edu.in",
+      "program": "CYBERSECURITY",
+      "program_label": "CYBERSECURITY",
+      "grades": {
+        "1": 30.0
+      },
+      "assessments_done": 1,
+      "total": 30.0,
+      "avg": 30.0,
+      "missing_assessments": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "E24AI025",
+      "name": "Abishek",
+      "email": "e24ai025@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 32.0
+      },
+      "assessments_done": 1,
+      "total": 32.0,
+      "avg": 32.0,
+      "missing_assessments": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "E24AI099",
+      "name": "K Muhammed Shaz",
+      "email": "e24ai099@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 32.0
+      },
+      "assessments_done": 1,
+      "total": 32.0,
+      "avg": 32.0,
+      "missing_assessments": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "E24AI061",
+      "name": "V",
+      "email": "e24ai061@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "3": 45.5
+      },
+      "assessments_done": 1,
+      "total": 45.5,
+      "avg": 45.5,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24CS044",
+      "name": "S.Harish",
+      "email": "e24cs044@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "3": 47.5
+      },
+      "assessments_done": 1,
+      "total": 47.5,
+      "avg": 47.5,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24AI068",
+      "name": "Thiru Murugan K",
+      "email": "e24ai068@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "3": 49.0
+      },
+      "assessments_done": 1,
+      "total": 49.0,
+      "avg": 49.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24CS062",
+      "name": "T Tamilmurugan",
+      "email": "e24cs062@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "3": 51.0
+      },
+      "assessments_done": 1,
+      "total": 51.0,
+      "avg": 51.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24CS008",
+      "name": "S. Vishal",
+      "email": "e24cs008@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "3": 53.0
+      },
+      "assessments_done": 1,
+      "total": 53.0,
+      "avg": 53.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24CS084",
+      "name": "R PRAVINRAJ",
+      "email": "e24cs084@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "3": 57.0
+      },
+      "assessments_done": 1,
+      "total": 57.0,
+      "avg": 57.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24CS037",
+      "name": "S Logesh",
+      "email": "e24cs037@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "3": 58.0
+      },
+      "assessments_done": 1,
+      "total": 58.0,
+      "avg": 58.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24CS030",
+      "name": "ASHIK AHAMED",
+      "email": "e24cs030@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "3": 63.0
+      },
+      "assessments_done": 1,
+      "total": 63.0,
+      "avg": 63.0,
+      "missing_assessments": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "E24IT067",
+      "name": "Kishore D",
+      "email": "e24it067@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 11.0,
+        "3": 8.0
+      },
+      "assessments_done": 2,
+      "total": 19.0,
+      "avg": 9.5,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24IT055",
+      "name": "Bavan R",
+      "email": "e24it055@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 9.0,
+        "3": 10.5
+      },
+      "assessments_done": 2,
+      "total": 19.5,
+      "avg": 9.75,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24IT078",
+      "name": "Meha KB",
+      "email": "e24it078@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 12.0,
+        "2": 7.5
+      },
+      "assessments_done": 2,
+      "total": 19.5,
+      "avg": 9.75,
+      "missing_assessments": [
+        3
+      ]
+    },
+    {
+      "id": "E24IT073",
+      "name": "Tharun J D",
+      "email": "e24it073@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 13.0,
+        "3": 9.0
+      },
+      "assessments_done": 2,
+      "total": 22.0,
+      "avg": 11.0,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24IT033",
+      "name": "Sudharsan M",
+      "email": "e24it033@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 13.0,
+        "3": 12.5
+      },
+      "assessments_done": 2,
+      "total": 25.5,
+      "avg": 12.75,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24CY047",
+      "name": "KRISHNAVENI R",
+      "email": "e24cy047@shanmugha.edu.in",
+      "program": "CYBERSECURITY",
+      "program_label": "CYBERSECURITY",
+      "grades": {
+        "1": 17.0,
+        "2": 9.0
+      },
+      "assessments_done": 2,
+      "total": 26.0,
+      "avg": 13.0,
+      "missing_assessments": [
+        3
+      ]
+    },
+    {
+      "id": "E24CY051",
+      "name": "RITHIKA SRI",
+      "email": "e24cy051@shanmugha.edu.in",
+      "program": "CYBERSECURITY",
+      "program_label": "CYBERSECURITY",
+      "grades": {
+        "1": 15.0,
+        "2": 16.5
+      },
+      "assessments_done": 2,
+      "total": 31.5,
+      "avg": 15.75,
+      "missing_assessments": [
+        3
+      ]
+    },
+    {
+      "id": "E24CS046",
+      "name": "Sanjay K",
+      "email": "e24cs046@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 13.0,
+        "3": 18.5
+      },
+      "assessments_done": 2,
+      "total": 31.5,
+      "avg": 15.75,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24AI046",
+      "name": "Nandhini M.R",
+      "email": "e24ai046@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 14.0,
+        "2": 17.5
+      },
+      "assessments_done": 2,
+      "total": 31.5,
+      "avg": 15.75,
+      "missing_assessments": [
+        3
+      ]
+    },
+    {
+      "id": "E24IT056",
+      "name": "Jai Prabakaran G",
+      "email": "e24it056@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 15.0,
+        "3": 18.5
+      },
+      "assessments_done": 2,
+      "total": 33.5,
+      "avg": 16.75,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24AI122",
+      "name": "Mukesh T",
+      "email": "e24ai122@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 19.0,
+        "2": 14.5
+      },
+      "assessments_done": 2,
+      "total": 33.5,
+      "avg": 16.75,
+      "missing_assessments": [
+        3
+      ]
+    },
+    {
+      "id": "E24AI110",
+      "name": "Isha T K",
+      "email": "e24ai110@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 18.0,
+        "3": 17.0
+      },
+      "assessments_done": 2,
+      "total": 35.0,
+      "avg": 17.5,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24IT043",
+      "name": "Gopinath M",
+      "email": "e24it043@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 15.0,
+        "2": 20.5
+      },
+      "assessments_done": 2,
+      "total": 35.5,
+      "avg": 17.75,
+      "missing_assessments": [
+        3
+      ]
+    },
+    {
+      "id": "E24AI128",
+      "name": "Nisha begam M",
+      "email": "e24ai128@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 15.0,
+        "3": 25.0
+      },
+      "assessments_done": 2,
+      "total": 40.0,
+      "avg": 20.0,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24AI066",
+      "name": "Rashin Shaji",
+      "email": "e24ai066@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 23.0,
+        "3": 20.0
+      },
+      "assessments_done": 2,
+      "total": 43.0,
+      "avg": 21.5,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24CY025",
+      "name": "DEVADHARSHINI S",
+      "email": "e24cy025@shanmugha.edu.in",
+      "program": "CYBERSECURITY",
+      "program_label": "CYBERSECURITY",
+      "grades": {
+        "1": 17.0,
+        "2": 27.0
+      },
+      "assessments_done": 2,
+      "total": 44.0,
+      "avg": 22.0,
+      "missing_assessments": [
+        3
+      ]
+    },
+    {
+      "id": "E24IT044",
+      "name": "Monika R",
+      "email": "e24it044@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 25.0,
+        "2": 21.0
+      },
+      "assessments_done": 2,
+      "total": 46.0,
+      "avg": 23.0,
+      "missing_assessments": [
+        3
+      ]
+    },
+    {
+      "id": "E24AI107",
+      "name": "Muhammed Dilshad A",
+      "email": "e24ai107@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 27.0,
+        "3": 21.5
+      },
+      "assessments_done": 2,
+      "total": 48.5,
+      "avg": 24.25,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24AI057",
+      "name": "Muhammed Fahid N K",
+      "email": "e24ai057@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 25.0,
+        "3": 27.0
+      },
+      "assessments_done": 2,
+      "total": 52.0,
+      "avg": 26.0,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24AI090",
+      "name": "Munthazir P",
+      "email": "e24ai090@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 36.0,
+        "3": 19.0
+      },
+      "assessments_done": 2,
+      "total": 55.0,
+      "avg": 27.5,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24IT008",
+      "name": "Kavya Sri P",
+      "email": "e24it008@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 21.0,
+        "3": 34.0
+      },
+      "assessments_done": 2,
+      "total": 55.0,
+      "avg": 27.5,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24IT063",
+      "name": "Sri Naveena G",
+      "email": "e24it063@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 21.0,
+        "3": 35.0
+      },
+      "assessments_done": 2,
+      "total": 56.0,
+      "avg": 28.0,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24AI135",
+      "name": "Mohammed Waseefer Rahman",
+      "email": "e24ai135@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 31.0,
+        "2": 26.0
+      },
+      "assessments_done": 2,
+      "total": 57.0,
+      "avg": 28.5,
+      "missing_assessments": [
+        3
+      ]
+    },
+    {
+      "id": "E24AI138",
+      "name": "Muniyappan P",
+      "email": "e24ai138@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "2": 50.0,
+        "3": 14.5
+      },
+      "assessments_done": 2,
+      "total": 64.5,
+      "avg": 32.25,
+      "missing_assessments": [
+        1
+      ]
+    },
+    {
+      "id": "E24CS003",
+      "name": "Dharani M",
+      "email": "e24cs003@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 13.0,
+        "3": 53.5
+      },
+      "assessments_done": 2,
+      "total": 66.5,
+      "avg": 33.25,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24CS022",
+      "name": "Naveen kumar R",
+      "email": "e24cs022@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 12.0,
+        "2": 56.5
+      },
+      "assessments_done": 2,
+      "total": 68.5,
+      "avg": 34.25,
+      "missing_assessments": [
+        3
+      ]
+    },
+    {
+      "id": "E24AI003",
+      "name": "Gowtham M",
+      "email": "e24ai003@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 36.0,
+        "3": 38.0
+      },
+      "assessments_done": 2,
+      "total": 74.0,
+      "avg": 37.0,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24AI009",
+      "name": "Sewaag K",
+      "email": "e24ai009@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "2": 42.0,
+        "3": 40.0
+      },
+      "assessments_done": 2,
+      "total": 82.0,
+      "avg": 41.0,
+      "missing_assessments": [
+        1
+      ]
+    },
+    {
+      "id": "E24AI045",
+      "name": "Dharshini M",
+      "email": "e24ai045@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "2": 60.5,
+        "3": 24.5
+      },
+      "assessments_done": 2,
+      "total": 85.0,
+      "avg": 42.5,
+      "missing_assessments": [
+        1
+      ]
+    },
+    {
+      "id": "E24CS078",
+      "name": "Desikan S",
+      "email": "e24cs078@shanmugha.edu.in",
+      "program": "CSE",
+      "program_label": "CSE",
+      "grades": {
+        "1": 48.0,
+        "3": 52.5
+      },
+      "assessments_done": 2,
+      "total": 100.5,
+      "avg": 50.25,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24IT039",
+      "name": "Sanjay V",
+      "email": "e24it039@shanmugha.edu.in",
+      "program": "IT",
+      "program_label": "IT",
+      "grades": {
+        "1": 52.0,
+        "3": 66.0
+      },
+      "assessments_done": 2,
+      "total": 118.0,
+      "avg": 59.0,
+      "missing_assessments": [
+        2
+      ]
+    },
+    {
+      "id": "E24AI114",
+      "name": "Gowshik S.S",
+      "email": "e24ai114@shanmugha.edu.in",
+      "program": "AI-DS",
+      "program_label": "AI-DS",
+      "grades": {
+        "1": 64.0,
+        "2": 67.5
+      },
+      "assessments_done": 2,
+      "total": 131.5,
+      "avg": 65.75,
+      "missing_assessments": [
+        3
+      ]
+    }
+  ],
+  "insights": {
+    "best_assessment": "Assessment 2",
+    "best_mean": 32.95,
+    "worst_assessment": "Assessment 1",
+    "worst_mean": 25.51,
+    "best_completion": "Assessment 1",
+    "best_completion_rate": 99.3,
+    "worst_completion": "Assessment 2",
+    "worst_completion_rate": 99.2,
+    "participation_drop": -5
+  }
+}

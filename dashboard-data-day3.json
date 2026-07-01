@@ -1,0 +1,1605 @@
+{
+  "meta": {
+    "day": 3,
+    "date": "3 June 2026",
+    "topic1_name": "Permutation & Combination",
+    "topic2_name": "Averages",
+    "topic1_short": "PnC",
+    "topic2_short": "AVG",
+    "topics_line": "Permutation & Combination (10) \u00b7 Averages (10) \u00b7 Blood Relation (10)",
+    "source_file": "KPRCAS - Day 3 - Assessment Report.xlsx",
+    "topic_count": 3,
+    "topic_max": 10,
+    "topic3_name": "Blood Relation",
+    "topic3_short": "BR"
+  },
+  "summary": {
+    "total": 126,
+    "finished": 101,
+    "not_attempted": 25,
+    "completion_rate": 80.2,
+    "grade_mean": 23.7,
+    "grade_median": 25.0,
+    "grade_std": 2.96,
+    "grade_max": 27.0,
+    "tsd_mean": 9.03,
+    "cc_mean": 6.72,
+    "tsd_pct": 90.3,
+    "cc_pct": 67.2,
+    "duration_mean": 23.6,
+    "duration_median": 20.8,
+    "corr_grade_dur": -0.331,
+    "corr_tsd_cc": 0.45,
+    "q25": 23.0,
+    "q75": 26.0,
+    "pass_50": 99,
+    "pass_80": 68,
+    "br_mean": 7.95,
+    "br_pct": 79.5
+  },
+  "bands": {
+    "Good": 60,
+    "Average": 21,
+    "Below Average": 10,
+    "Excellent": 8,
+    "Critical": 2
+  },
+  "band_order": [
+    "Excellent",
+    "Good",
+    "Average",
+    "Below Average",
+    "Critical"
+  ],
+  "band_colors": {
+    "Excellent": "#22c55e",
+    "Good": "#3b82f6",
+    "Average": "#94a3b8",
+    "Below Average": "#f59e0b",
+    "Critical": "#ef4444"
+  },
+  "thresholds": [
+    {
+      "threshold": 15,
+      "count": 99,
+      "pct": 98.0
+    },
+    {
+      "threshold": 18,
+      "count": 97,
+      "pct": 96.0
+    },
+    {
+      "threshold": 21,
+      "count": 85,
+      "pct": 84.2
+    },
+    {
+      "threshold": 24,
+      "count": 68,
+      "pct": 67.3
+    },
+    {
+      "threshold": 27,
+      "count": 8,
+      "pct": 7.9
+    }
+  ],
+  "status": [
+    {
+      "label": "Completed",
+      "value": 101
+    },
+    {
+      "label": "Not Attempted",
+      "value": 25
+    }
+  ],
+  "grade_hist": {
+    "27": 8,
+    "26": 23,
+    "25": 23,
+    "24": 14,
+    "23": 10,
+    "22": 5,
+    "21": 2,
+    "20": 4,
+    "19": 3,
+    "18": 5,
+    "17": 1,
+    "16": 1,
+    "14": 1,
+    "13": 1
+  },
+  "tsd_dist": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 2,
+    "6": 4,
+    "7": 5,
+    "8": 12,
+    "9": 27,
+    "10": 50
+  },
+  "cc_dist": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 3,
+    "4": 3,
+    "5": 6,
+    "6": 27,
+    "7": 32,
+    "8": 28,
+    "9": 2,
+    "10": 0
+  },
+  "br_dist": {
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 3,
+    "5": 4,
+    "6": 3,
+    "7": 13,
+    "8": 32,
+    "9": 45,
+    "10": 0
+  },
+  "topic_compare": {
+    "tsd_stronger": 90,
+    "cc_stronger": 0,
+    "br_stronger": 11
+  },
+  "dur_performance": [
+    {
+      "dur_bucket": "10-20 min",
+      "avg_grade": 24.73,
+      "count": 37
+    },
+    {
+      "dur_bucket": "20-30 min",
+      "avg_grade": 23.83,
+      "count": 30
+    },
+    {
+      "dur_bucket": "30-40 min",
+      "avg_grade": 23.75,
+      "count": 12
+    },
+    {
+      "dur_bucket": "40+ min",
+      "avg_grade": 21.0,
+      "count": 15
+    },
+    {
+      "dur_bucket": "<10 min",
+      "avg_grade": 23.43,
+      "count": 7
+    }
+  ],
+  "hour_performance": [
+    {
+      "hour": 19,
+      "count": 37,
+      "avg": 24.08
+    },
+    {
+      "hour": 20,
+      "count": 61,
+      "avg": 23.57
+    },
+    {
+      "hour": 21,
+      "count": 3,
+      "avg": 21.67
+    }
+  ],
+  "programs": [
+    {
+      "program": "AA",
+      "enrolled": 44,
+      "finished": 41,
+      "not_attempted": 3,
+      "attempt_rate": 93.2,
+      "avg_grade": 23.15,
+      "avg_tsd": 8.68,
+      "avg_cc": 6.61,
+      "median_dur": 26.3,
+      "avg_br": 7.85
+    },
+    {
+      "program": "AB",
+      "enrolled": 29,
+      "finished": 27,
+      "not_attempted": 2,
+      "attempt_rate": 93.1,
+      "avg_grade": 23.67,
+      "avg_tsd": 9.11,
+      "avg_cc": 6.7,
+      "median_dur": 23.8,
+      "avg_br": 7.85
+    },
+    {
+      "program": "AD",
+      "enrolled": 19,
+      "finished": 7,
+      "not_attempted": 12,
+      "attempt_rate": 36.8,
+      "avg_grade": 25.14,
+      "avg_tsd": 10.0,
+      "avg_cc": 7.43,
+      "median_dur": 16.2,
+      "avg_br": 7.71
+    },
+    {
+      "program": "AJ",
+      "enrolled": 34,
+      "finished": 26,
+      "not_attempted": 8,
+      "attempt_rate": 76.5,
+      "avg_grade": 24.23,
+      "avg_tsd": 9.23,
+      "avg_cc": 6.73,
+      "median_dur": 15.1,
+      "avg_br": 8.27
+    }
+  ],
+  "top15": [
+    [
+      "242AJ0464",
+      "JANARTHANAN K",
+      27.0,
+      10.0,
+      8.0,
+      9.0,
+      "16 mins 5 secs",
+      "AJ"
+    ],
+    [
+      "242AA2356",
+      "KATHIR M S",
+      27.0,
+      10.0,
+      8.0,
+      9.0,
+      "14 mins 25 secs",
+      "AA"
+    ],
+    [
+      "242AD0047",
+      "KIRUBA S K",
+      27.0,
+      10.0,
+      8.0,
+      9.0,
+      "18 mins 50 secs",
+      "AD"
+    ],
+    [
+      "242AJ0477",
+      "MIDUN SHANKAR K",
+      27.0,
+      10.0,
+      8.0,
+      9.0,
+      "12 mins 15 secs",
+      "AJ"
+    ],
+    [
+      "242AB0233",
+      "RITHIKA M",
+      27.0,
+      10.0,
+      8.0,
+      9.0,
+      "19 mins 28 secs",
+      "AB"
+    ],
+    [
+      "242AA2405",
+      "RUBYSWEETLIN V",
+      27.0,
+      10.0,
+      8.0,
+      9.0,
+      "36 mins 15 secs",
+      "AA"
+    ],
+    [
+      "242AJ0505",
+      "VINITHA M",
+      27.0,
+      9.0,
+      9.0,
+      9.0,
+      "20 mins 39 secs",
+      "AJ"
+    ],
+    [
+      "242AA2443",
+      "VISHNUPRASATH S",
+      27.0,
+      10.0,
+      8.0,
+      9.0,
+      "27 mins 8 secs",
+      "AA"
+    ],
+    [
+      "242AJ0448",
+      "BRINDHA P",
+      26.0,
+      10.0,
+      7.0,
+      9.0,
+      "30 mins 23 secs",
+      "AJ"
+    ],
+    [
+      "242AJ0451",
+      "DARANISH KUMAR M",
+      26.0,
+      10.0,
+      7.0,
+      9.0,
+      "14 mins 38 secs",
+      "AJ"
+    ],
+    [
+      "242AB0194",
+      "DHARANEESWARAN P",
+      26.0,
+      10.0,
+      7.0,
+      9.0,
+      "16 mins 44 secs",
+      "AB"
+    ],
+    [
+      "242AB0197",
+      "DINESH KUMAR S",
+      26.0,
+      10.0,
+      8.0,
+      8.0,
+      "10 mins 15 secs",
+      "AB"
+    ],
+    [
+      "242AA2341",
+      "GOWTHAM S",
+      26.0,
+      10.0,
+      8.0,
+      8.0,
+      "27 mins 39 secs",
+      "AA"
+    ],
+    [
+      "242AA2354",
+      "KARISHMA N",
+      26.0,
+      10.0,
+      7.0,
+      9.0,
+      "25 mins 6 secs",
+      "AA"
+    ],
+    [
+      "242AJ0468",
+      "KAVYASRI S",
+      26.0,
+      9.0,
+      8.0,
+      9.0,
+      "8 mins 40 secs",
+      "AJ"
+    ]
+  ],
+  "bottom15": [
+    [
+      "242AA2377",
+      "MOHAMED IRFAN S",
+      13.0,
+      6.0,
+      6.0,
+      1.0,
+      "8 mins 27 secs",
+      "AA"
+    ],
+    [
+      "242AA2386",
+      "NIVETHA A",
+      14.0,
+      6.0,
+      3.0,
+      5.0,
+      "41 mins 54 secs",
+      "AA"
+    ],
+    [
+      "242AA2438",
+      "VIJAYA DHARSINI M",
+      16.0,
+      5.0,
+      4.0,
+      7.0,
+      "45 mins",
+      "AA"
+    ],
+    [
+      "242AJ0497",
+      "SOWMIYA M",
+      17.0,
+      8.0,
+      4.0,
+      5.0,
+      "14 mins 33 secs",
+      "AJ"
+    ],
+    [
+      "242AJ0454",
+      "DHARATHI G",
+      18.0,
+      8.0,
+      3.0,
+      7.0,
+      "44 mins 12 secs",
+      "AJ"
+    ],
+    [
+      "242AB0196",
+      "DHARSHINI V",
+      18.0,
+      8.0,
+      6.0,
+      4.0,
+      "26 mins 14 secs",
+      "AB"
+    ],
+    [
+      "242AB0212",
+      "KIRUTHICKRAJ S",
+      18.0,
+      10.0,
+      3.0,
+      5.0,
+      "29 mins 23 secs",
+      "AB"
+    ],
+    [
+      "242AB0219",
+      "MADHUMITHA G",
+      18.0,
+      4.0,
+      6.0,
+      8.0,
+      "41 mins 58 secs",
+      "AB"
+    ],
+    [
+      "242AA2391",
+      "PRAJNA P",
+      18.0,
+      7.0,
+      6.0,
+      5.0,
+      "45 mins 1 sec",
+      "AA"
+    ],
+    [
+      "242AA2343",
+      "HARINI V",
+      19.0,
+      5.0,
+      6.0,
+      8.0,
+      "31 mins 36 secs",
+      "AA"
+    ],
+    [
+      "242AB0205",
+      "INDHUMATHI P",
+      19.0,
+      7.0,
+      4.0,
+      8.0,
+      "25 mins 39 secs",
+      "AB"
+    ],
+    [
+      "242AJ0494",
+      "SHUBHAKARINI R",
+      19.0,
+      6.0,
+      5.0,
+      8.0,
+      "10 mins 54 secs",
+      "AJ"
+    ],
+    [
+      "242AA2331",
+      "DEVAKI L",
+      20.0,
+      6.0,
+      5.0,
+      9.0,
+      "33 mins 15 secs",
+      "AA"
+    ],
+    [
+      "242AA2382",
+      "NAVEENA K",
+      20.0,
+      9.0,
+      5.0,
+      6.0,
+      "20 mins 51 secs",
+      "AA"
+    ],
+    [
+      "242AA2396",
+      "PRIYADHARSHINI M",
+      20.0,
+      8.0,
+      5.0,
+      7.0,
+      "45 mins",
+      "AA"
+    ]
+  ],
+  "scatter": [
+    {
+      "x": 16.1,
+      "y": 27.0,
+      "gap": 2.0
+    },
+    {
+      "x": 14.4,
+      "y": 27.0,
+      "gap": 2.0
+    },
+    {
+      "x": 18.8,
+      "y": 27.0,
+      "gap": 2.0
+    },
+    {
+      "x": 12.2,
+      "y": 27.0,
+      "gap": 2.0
+    },
+    {
+      "x": 19.5,
+      "y": 27.0,
+      "gap": 2.0
+    },
+    {
+      "x": 36.2,
+      "y": 27.0,
+      "gap": 2.0
+    },
+    {
+      "x": 20.6,
+      "y": 27.0,
+      "gap": 0.0
+    },
+    {
+      "x": 27.1,
+      "y": 27.0,
+      "gap": 2.0
+    },
+    {
+      "x": 30.4,
+      "y": 26.0,
+      "gap": 3.0
+    },
+    {
+      "x": 14.6,
+      "y": 26.0,
+      "gap": 3.0
+    },
+    {
+      "x": 16.7,
+      "y": 26.0,
+      "gap": 3.0
+    },
+    {
+      "x": 10.2,
+      "y": 26.0,
+      "gap": 2.0
+    },
+    {
+      "x": 27.6,
+      "y": 26.0,
+      "gap": 2.0
+    },
+    {
+      "x": 25.1,
+      "y": 26.0,
+      "gap": 3.0
+    },
+    {
+      "x": 8.7,
+      "y": 26.0,
+      "gap": 1.0
+    },
+    {
+      "x": 13.8,
+      "y": 26.0,
+      "gap": 2.0
+    },
+    {
+      "x": 17.6,
+      "y": 26.0,
+      "gap": 1.0
+    },
+    {
+      "x": 13.3,
+      "y": 26.0,
+      "gap": 2.0
+    },
+    {
+      "x": 11.6,
+      "y": 26.0,
+      "gap": 1.0
+    },
+    {
+      "x": 15.7,
+      "y": 26.0,
+      "gap": 3.0
+    },
+    {
+      "x": 21.0,
+      "y": 26.0,
+      "gap": 3.0
+    },
+    {
+      "x": 9.9,
+      "y": 26.0,
+      "gap": 2.0
+    },
+    {
+      "x": 18.4,
+      "y": 26.0,
+      "gap": 1.0
+    },
+    {
+      "x": 16.2,
+      "y": 26.0,
+      "gap": 2.0
+    },
+    {
+      "x": 12.1,
+      "y": 26.0,
+      "gap": 3.0
+    },
+    {
+      "x": 45.0,
+      "y": 26.0,
+      "gap": 2.0
+    },
+    {
+      "x": 16.9,
+      "y": 26.0,
+      "gap": 2.0
+    },
+    {
+      "x": 23.8,
+      "y": 26.0,
+      "gap": 1.0
+    },
+    {
+      "x": 7.5,
+      "y": 26.0,
+      "gap": 3.0
+    },
+    {
+      "x": 10.1,
+      "y": 26.0,
+      "gap": 2.0
+    },
+    {
+      "x": 18.0,
+      "y": 26.0,
+      "gap": 3.0
+    },
+    {
+      "x": 24.7,
+      "y": 25.0,
+      "gap": 4.0
+    },
+    {
+      "x": 21.9,
+      "y": 25.0,
+      "gap": 3.0
+    },
+    {
+      "x": 13.2,
+      "y": 25.0,
+      "gap": 4.0
+    },
+    {
+      "x": 12.3,
+      "y": 25.0,
+      "gap": 4.0
+    },
+    {
+      "x": 20.8,
+      "y": 25.0,
+      "gap": 3.0
+    },
+    {
+      "x": 17.4,
+      "y": 25.0,
+      "gap": 2.0
+    },
+    {
+      "x": 31.9,
+      "y": 25.0,
+      "gap": 3.0
+    },
+    {
+      "x": 28.8,
+      "y": 25.0,
+      "gap": 2.0
+    },
+    {
+      "x": 20.8,
+      "y": 25.0,
+      "gap": 4.0
+    },
+    {
+      "x": 37.0,
+      "y": 25.0,
+      "gap": 3.0
+    },
+    {
+      "x": 15.3,
+      "y": 25.0,
+      "gap": 1.0
+    },
+    {
+      "x": 11.3,
+      "y": 25.0,
+      "gap": 4.0
+    },
+    {
+      "x": 26.1,
+      "y": 25.0,
+      "gap": 4.0
+    },
+    {
+      "x": 33.0,
+      "y": 25.0,
+      "gap": 2.0
+    },
+    {
+      "x": 9.1,
+      "y": 25.0,
+      "gap": 3.0
+    },
+    {
+      "x": 20.2,
+      "y": 25.0,
+      "gap": 2.0
+    },
+    {
+      "x": 12.1,
+      "y": 25.0,
+      "gap": 1.0
+    },
+    {
+      "x": 31.9,
+      "y": 25.0,
+      "gap": 3.0
+    },
+    {
+      "x": 11.6,
+      "y": 25.0,
+      "gap": 3.0
+    },
+    {
+      "x": 22.9,
+      "y": 25.0,
+      "gap": 2.0
+    },
+    {
+      "x": 36.1,
+      "y": 25.0,
+      "gap": 4.0
+    },
+    {
+      "x": 42.2,
+      "y": 25.0,
+      "gap": 2.0
+    },
+    {
+      "x": 12.1,
+      "y": 25.0,
+      "gap": 4.0
+    },
+    {
+      "x": 38.2,
+      "y": 24.0,
+      "gap": 3.0
+    },
+    {
+      "x": 29.4,
+      "y": 24.0,
+      "gap": 4.0
+    },
+    {
+      "x": 28.9,
+      "y": 24.0,
+      "gap": 3.0
+    },
+    {
+      "x": 8.2,
+      "y": 24.0,
+      "gap": 3.0
+    },
+    {
+      "x": 13.7,
+      "y": 24.0,
+      "gap": 3.0
+    },
+    {
+      "x": 25.4,
+      "y": 24.0,
+      "gap": 0.0
+    },
+    {
+      "x": 8.0,
+      "y": 24.0,
+      "gap": 0.0
+    },
+    {
+      "x": 24.0,
+      "y": 24.0,
+      "gap": 2.0
+    },
+    {
+      "x": 28.6,
+      "y": 24.0,
+      "gap": 2.0
+    },
+    {
+      "x": 27.1,
+      "y": 24.0,
+      "gap": 2.0
+    },
+    {
+      "x": 10.6,
+      "y": 24.0,
+      "gap": 4.0
+    },
+    {
+      "x": 20.3,
+      "y": 24.0,
+      "gap": 5.0
+    },
+    {
+      "x": 43.1,
+      "y": 24.0,
+      "gap": 4.0
+    },
+    {
+      "x": 40.8,
+      "y": 24.0,
+      "gap": 3.0
+    },
+    {
+      "x": 20.6,
+      "y": 23.0,
+      "gap": 4.0
+    },
+    {
+      "x": 14.5,
+      "y": 23.0,
+      "gap": 2.0
+    },
+    {
+      "x": 10.9,
+      "y": 23.0,
+      "gap": 1.0
+    },
+    {
+      "x": 13.1,
+      "y": 23.0,
+      "gap": 3.0
+    },
+    {
+      "x": 20.5,
+      "y": 23.0,
+      "gap": 2.0
+    },
+    {
+      "x": 45.0,
+      "y": 23.0,
+      "gap": 3.0
+    },
+    {
+      "x": 26.3,
+      "y": 23.0,
+      "gap": 3.0
+    },
+    {
+      "x": 29.0,
+      "y": 23.0,
+      "gap": 1.0
+    },
+    {
+      "x": 45.0,
+      "y": 23.0,
+      "gap": 2.0
+    },
+    {
+      "x": 41.6,
+      "y": 23.0,
+      "gap": 3.0
+    },
+    {
+      "x": 14.2,
+      "y": 22.0,
+      "gap": 3.0
+    },
+    {
+      "x": 25.0,
+      "y": 22.0,
+      "gap": 3.0
+    },
+    {
+      "x": 32.8,
+      "y": 22.0,
+      "gap": 3.0
+    },
+    {
+      "x": 44.9,
+      "y": 22.0,
+      "gap": 2.0
+    },
+    {
+      "x": 37.0,
+      "y": 22.0,
+      "gap": 1.0
+    },
+    {
+      "x": 10.7,
+      "y": 21.0,
+      "gap": 6.0
+    },
+    {
+      "x": 40.3,
+      "y": 21.0,
+      "gap": 4.0
+    },
+    {
+      "x": 33.2,
+      "y": 20.0,
+      "gap": 4.0
+    },
+    {
+      "x": 20.9,
+      "y": 20.0,
+      "gap": 4.0
+    },
+    {
+      "x": 45.0,
+      "y": 20.0,
+      "gap": 3.0
+    },
+    {
+      "x": 19.5,
+      "y": 20.0,
+      "gap": 6.0
+    },
+    {
+      "x": 31.6,
+      "y": 19.0,
+      "gap": 3.0
+    },
+    {
+      "x": 25.6,
+      "y": 19.0,
+      "gap": 4.0
+    },
+    {
+      "x": 10.9,
+      "y": 19.0,
+      "gap": 3.0
+    },
+    {
+      "x": 44.2,
+      "y": 18.0,
+      "gap": 5.0
+    },
+    {
+      "x": 26.2,
+      "y": 18.0,
+      "gap": 4.0
+    },
+    {
+      "x": 29.4,
+      "y": 18.0,
+      "gap": 7.0
+    },
+    {
+      "x": 42.0,
+      "y": 18.0,
+      "gap": 4.0
+    },
+    {
+      "x": 45.0,
+      "y": 18.0,
+      "gap": 2.0
+    },
+    {
+      "x": 14.6,
+      "y": 17.0,
+      "gap": 4.0
+    },
+    {
+      "x": 45.0,
+      "y": 16.0,
+      "gap": 3.0
+    },
+    {
+      "x": 41.9,
+      "y": 14.0,
+      "gap": 3.0
+    },
+    {
+      "x": 8.4,
+      "y": 13.0,
+      "gap": 5.0
+    }
+  ],
+  "watch_list": [
+    {
+      "reg": "242AA2377",
+      "name": "MOHAMED IRFAN S",
+      "grade": 13.0,
+      "tsd": 6.0,
+      "cc": 6.0,
+      "br": 1.0,
+      "issue": "PnC >> BR \u2014 focus Blood Relation"
+    },
+    {
+      "reg": "242AA2386",
+      "name": "NIVETHA A",
+      "grade": 14.0,
+      "tsd": 6.0,
+      "cc": 3.0,
+      "br": 5.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AA2438",
+      "name": "VIJAYA DHARSINI M",
+      "grade": 16.0,
+      "tsd": 5.0,
+      "cc": 4.0,
+      "br": 7.0,
+      "issue": "BR >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AJ0497",
+      "name": "SOWMIYA M",
+      "grade": 17.0,
+      "tsd": 8.0,
+      "cc": 4.0,
+      "br": 5.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AB0219",
+      "name": "MADHUMITHA G",
+      "grade": 18.0,
+      "tsd": 4.0,
+      "cc": 6.0,
+      "br": 8.0,
+      "issue": "BR >> PnC \u2014 focus Permutation & Combination"
+    },
+    {
+      "reg": "242AB0212",
+      "name": "KIRUTHICKRAJ S",
+      "grade": 18.0,
+      "tsd": 10.0,
+      "cc": 3.0,
+      "br": 5.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AB0196",
+      "name": "DHARSHINI V",
+      "grade": 18.0,
+      "tsd": 8.0,
+      "cc": 6.0,
+      "br": 4.0,
+      "issue": "PnC >> BR \u2014 focus Blood Relation"
+    },
+    {
+      "reg": "242AJ0454",
+      "name": "DHARATHI G",
+      "grade": 18.0,
+      "tsd": 8.0,
+      "cc": 3.0,
+      "br": 7.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AJ0494",
+      "name": "SHUBHAKARINI R",
+      "grade": 19.0,
+      "tsd": 6.0,
+      "cc": 5.0,
+      "br": 8.0,
+      "issue": "BR >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AB0205",
+      "name": "INDHUMATHI P",
+      "grade": 19.0,
+      "tsd": 7.0,
+      "cc": 4.0,
+      "br": 8.0,
+      "issue": "BR >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AA2343",
+      "name": "HARINI V",
+      "grade": 19.0,
+      "tsd": 5.0,
+      "cc": 6.0,
+      "br": 8.0,
+      "issue": "BR >> PnC \u2014 focus Permutation & Combination"
+    },
+    {
+      "reg": "242AA2414",
+      "name": "SARADA DEVI S",
+      "grade": 20.0,
+      "tsd": 10.0,
+      "cc": 6.0,
+      "br": 4.0,
+      "issue": "PnC >> BR \u2014 focus Blood Relation"
+    },
+    {
+      "reg": "242AA2396",
+      "name": "PRIYADHARSHINI M",
+      "grade": 20.0,
+      "tsd": 8.0,
+      "cc": 5.0,
+      "br": 7.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AA2382",
+      "name": "NAVEENA K",
+      "grade": 20.0,
+      "tsd": 9.0,
+      "cc": 5.0,
+      "br": 6.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AA2331",
+      "name": "DEVAKI L",
+      "grade": 20.0,
+      "tsd": 6.0,
+      "cc": 5.0,
+      "br": 9.0,
+      "issue": "BR >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AD0038",
+      "name": "GOWSIK A K",
+      "grade": 21.0,
+      "tsd": 10.0,
+      "cc": 7.0,
+      "br": 4.0,
+      "issue": "PnC >> BR \u2014 focus Blood Relation"
+    },
+    {
+      "reg": "242AA2383",
+      "name": "NAVEENA B",
+      "grade": 21.0,
+      "tsd": 7.0,
+      "cc": 5.0,
+      "br": 9.0,
+      "issue": "BR >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AA2379",
+      "name": "MIRUTHULAA K",
+      "grade": 22.0,
+      "tsd": 7.0,
+      "cc": 6.0,
+      "br": 9.0,
+      "issue": "BR >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AJ0446",
+      "name": "BALA GAYATHRI S",
+      "grade": 22.0,
+      "tsd": 9.0,
+      "cc": 6.0,
+      "br": 7.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AJ0442",
+      "name": "ABIKSHA K",
+      "grade": 22.0,
+      "tsd": 9.0,
+      "cc": 6.0,
+      "br": 7.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AA2439",
+      "name": "VIJAYALATHA S",
+      "grade": 23.0,
+      "tsd": 8.0,
+      "cc": 6.0,
+      "br": 9.0,
+      "issue": "BR >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AA2413",
+      "name": "SARANYAN K",
+      "grade": 23.0,
+      "tsd": 9.0,
+      "cc": 8.0,
+      "br": 6.0,
+      "issue": "PnC >> BR \u2014 focus Blood Relation"
+    },
+    {
+      "reg": "242AJ0491",
+      "name": "REVATHI T",
+      "grade": 23.0,
+      "tsd": 9.0,
+      "cc": 6.0,
+      "br": 8.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AJ0471",
+      "name": "LAKSHANA K",
+      "grade": 23.0,
+      "tsd": 9.0,
+      "cc": 6.0,
+      "br": 8.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AB0186",
+      "name": "ANUKIRUTHIKA J",
+      "grade": 23.0,
+      "tsd": 10.0,
+      "cc": 6.0,
+      "br": 7.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AJ0502",
+      "name": "UDAYAKEERTHI K",
+      "grade": 24.0,
+      "tsd": 9.0,
+      "cc": 6.0,
+      "br": 9.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AB0236",
+      "name": "SARAVANAPRIYA M",
+      "grade": 24.0,
+      "tsd": 10.0,
+      "cc": 6.0,
+      "br": 8.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AA2400",
+      "name": "REVATHI P",
+      "grade": 24.0,
+      "tsd": 10.0,
+      "cc": 5.0,
+      "br": 9.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AB0231",
+      "name": "RAKSHAYA C",
+      "grade": 24.0,
+      "tsd": 10.0,
+      "cc": 8.0,
+      "br": 6.0,
+      "issue": "PnC >> BR \u2014 focus Blood Relation"
+    },
+    {
+      "reg": "242AJ0461",
+      "name": "HARIPRASATH N",
+      "grade": 24.0,
+      "tsd": 9.0,
+      "cc": 6.0,
+      "br": 9.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AB0200",
+      "name": "ESHWARAN G R",
+      "grade": 24.0,
+      "tsd": 9.0,
+      "cc": 6.0,
+      "br": 9.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AB0198",
+      "name": "DINESHKUMAR K",
+      "grade": 24.0,
+      "tsd": 10.0,
+      "cc": 6.0,
+      "br": 8.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AB0189",
+      "name": "BOOPANA R",
+      "grade": 24.0,
+      "tsd": 10.0,
+      "cc": 7.0,
+      "br": 7.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AA2339",
+      "name": "GOKUL S S",
+      "grade": 24.0,
+      "tsd": 10.0,
+      "cc": 7.0,
+      "br": 7.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AA2319",
+      "name": "AKSHAYA R",
+      "grade": 25.0,
+      "tsd": 10.0,
+      "cc": 6.0,
+      "br": 9.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AD0027",
+      "name": "ANAKHA SANTHOSH S",
+      "grade": 25.0,
+      "tsd": 10.0,
+      "cc": 8.0,
+      "br": 7.0,
+      "issue": "PnC >> BR \u2014 focus Blood Relation"
+    },
+    {
+      "reg": "242AD0037",
+      "name": "GOPALAKRISHNAN P",
+      "grade": 25.0,
+      "tsd": 10.0,
+      "cc": 6.0,
+      "br": 9.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AB0204",
+      "name": "HARIPRASANTH S",
+      "grade": 25.0,
+      "tsd": 10.0,
+      "cc": 6.0,
+      "br": 9.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AA2358",
+      "name": "KAVIN T",
+      "grade": 25.0,
+      "tsd": 10.0,
+      "cc": 8.0,
+      "br": 7.0,
+      "issue": "PnC >> BR \u2014 focus Blood Relation"
+    },
+    {
+      "reg": "242AA2362",
+      "name": "KEERTHIVASAN T",
+      "grade": 25.0,
+      "tsd": 10.0,
+      "cc": 6.0,
+      "br": 9.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AB0206",
+      "name": "KALAIVANI K",
+      "grade": 25.0,
+      "tsd": 10.0,
+      "cc": 7.0,
+      "br": 8.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AA2381",
+      "name": "NAREN V",
+      "grade": 25.0,
+      "tsd": 10.0,
+      "cc": 6.0,
+      "br": 9.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AA2389",
+      "name": "PAVITHRA A",
+      "grade": 25.0,
+      "tsd": 10.0,
+      "cc": 6.0,
+      "br": 9.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AB0228",
+      "name": "PRATHAP D",
+      "grade": 25.0,
+      "tsd": 10.0,
+      "cc": 7.0,
+      "br": 8.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AA2416",
+      "name": "SIVADHARSHINI S",
+      "grade": 25.0,
+      "tsd": 10.0,
+      "cc": 7.0,
+      "br": 8.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AJ0498",
+      "name": "SOWNDARYA J R",
+      "grade": 25.0,
+      "tsd": 10.0,
+      "cc": 7.0,
+      "br": 8.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AA2433",
+      "name": "VEERA KUMAR N",
+      "grade": 25.0,
+      "tsd": 10.0,
+      "cc": 6.0,
+      "br": 9.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AJ0506",
+      "name": "VISHNU PRASAD V",
+      "grade": 25.0,
+      "tsd": 10.0,
+      "cc": 6.0,
+      "br": 9.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AJ0475",
+      "name": "MALARVIZHI K",
+      "grade": 25.0,
+      "tsd": 10.0,
+      "cc": 7.0,
+      "br": 8.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AJ0451",
+      "name": "DARANISH KUMAR M",
+      "grade": 26.0,
+      "tsd": 10.0,
+      "cc": 7.0,
+      "br": 9.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AB0194",
+      "name": "DHARANEESWARAN P",
+      "grade": 26.0,
+      "tsd": 10.0,
+      "cc": 7.0,
+      "br": 9.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AA2354",
+      "name": "KARISHMA N",
+      "grade": 26.0,
+      "tsd": 10.0,
+      "cc": 7.0,
+      "br": 9.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AB0244",
+      "name": "VAISHNAVI C",
+      "grade": 26.0,
+      "tsd": 10.0,
+      "cc": 7.0,
+      "br": 9.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AJ0485",
+      "name": "NITHARSHANA B",
+      "grade": 26.0,
+      "tsd": 10.0,
+      "cc": 7.0,
+      "br": 9.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AD0065",
+      "name": "SAMEERA H",
+      "grade": 26.0,
+      "tsd": 10.0,
+      "cc": 7.0,
+      "br": 9.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AA2441",
+      "name": "VISALI K",
+      "grade": 26.0,
+      "tsd": 10.0,
+      "cc": 7.0,
+      "br": 9.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AJ0484",
+      "name": "NIKHIL K",
+      "grade": 26.0,
+      "tsd": 10.0,
+      "cc": 7.0,
+      "br": 9.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    },
+    {
+      "reg": "242AJ0448",
+      "name": "BRINDHA P",
+      "grade": 26.0,
+      "tsd": 10.0,
+      "cc": 7.0,
+      "br": 9.0,
+      "issue": "PnC >> AVG \u2014 focus Averages"
+    }
+  ],
+  "flags": {
+    "cc_zero": 0,
+    "zero_topic_short": "AVG",
+    "rush_attempts": 0,
+    "rush_low": 0,
+    "critical": 2,
+    "topic_imbalance": 58
+  },
+  "insights": {
+    "stronger_topic": "Permutation & Combination",
+    "stronger_count": 90,
+    "weaker_topic": "Averages",
+    "weaker_mean": 6.72,
+    "weaker_count": 0,
+    "topic_gap_pts": 2.31,
+    "ad_attempt_rate": 36.8,
+    "ad_not_attempted": 12
+  }
+}

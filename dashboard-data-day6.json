@@ -1,0 +1,1196 @@
+{
+  "meta": {
+    "day": 6,
+    "date": "6 June 2026",
+    "topic1_name": "Data Interpretation",
+    "topic2_name": "Number & Letter Series",
+    "topic1_short": "DI",
+    "topic2_short": "NLS",
+    "topics_line": "Data Interpretation (15) \u00b7 Number & Letter Series (15)",
+    "source_file": "KPRCAS - Day 6 - Assessment Report.xlsx",
+    "topic_count": 2,
+    "topic_max": 15
+  },
+  "summary": {
+    "total": 126,
+    "finished": 86,
+    "not_attempted": 40,
+    "completion_rate": 68.3,
+    "grade_mean": 20.77,
+    "grade_median": 23.0,
+    "grade_std": 4.93,
+    "grade_max": 26.0,
+    "tsd_mean": 8.57,
+    "cc_mean": 12.2,
+    "tsd_pct": 57.1,
+    "cc_pct": 81.3,
+    "duration_mean": 24.8,
+    "duration_median": 23.4,
+    "corr_grade_dur": -0.219,
+    "corr_tsd_cc": 0.451,
+    "q25": 19.0,
+    "q75": 24.0,
+    "pass_50": 77,
+    "pass_80": 28
+  },
+  "bands": {
+    "Average": 35,
+    "Good": 28,
+    "Below Average": 14,
+    "Critical": 9
+  },
+  "band_order": [
+    "Excellent",
+    "Good",
+    "Average",
+    "Below Average",
+    "Critical"
+  ],
+  "band_colors": {
+    "Excellent": "#22c55e",
+    "Good": "#3b82f6",
+    "Average": "#94a3b8",
+    "Below Average": "#f59e0b",
+    "Critical": "#ef4444"
+  },
+  "thresholds": [
+    {
+      "threshold": 15,
+      "count": 77,
+      "pct": 89.5
+    },
+    {
+      "threshold": 18,
+      "count": 70,
+      "pct": 81.4
+    },
+    {
+      "threshold": 21,
+      "count": 60,
+      "pct": 69.8
+    },
+    {
+      "threshold": 24,
+      "count": 28,
+      "pct": 32.6
+    },
+    {
+      "threshold": 27,
+      "count": 0,
+      "pct": 0.0
+    }
+  ],
+  "status": [
+    {
+      "label": "Completed",
+      "value": 86
+    },
+    {
+      "label": "Not Attempted",
+      "value": 40
+    }
+  ],
+  "grade_hist": {
+    "26": 3,
+    "25": 11,
+    "24": 14,
+    "23": 16,
+    "22": 7,
+    "21": 9,
+    "20": 3,
+    "19": 2,
+    "18": 5,
+    "17": 4,
+    "16": 2,
+    "15": 1,
+    "14": 1,
+    "13": 2,
+    "12": 2,
+    "8": 1,
+    "6": 1,
+    "3": 1,
+    "2": 1
+  },
+  "tsd_dist": {
+    "0": 1,
+    "1": 0,
+    "2": 3,
+    "3": 5,
+    "4": 3,
+    "5": 3,
+    "6": 3,
+    "7": 6,
+    "8": 7,
+    "9": 12,
+    "10": 17,
+    "11": 17,
+    "12": 9,
+    "13": 0,
+    "14": 0,
+    "15": 0
+  },
+  "cc_dist": {
+    "0": 3,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 1,
+    "7": 1,
+    "8": 2,
+    "9": 0,
+    "10": 4,
+    "11": 6,
+    "12": 11,
+    "13": 30,
+    "14": 28,
+    "15": 0
+  },
+  "br_dist": null,
+  "topic_compare": {
+    "tsd_stronger": 5,
+    "cc_stronger": 77,
+    "equal": 4
+  },
+  "dur_performance": [
+    {
+      "dur_bucket": "10-20 min",
+      "avg_grade": 22.1,
+      "count": 31
+    },
+    {
+      "dur_bucket": "20-30 min",
+      "avg_grade": 22.14,
+      "count": 21
+    },
+    {
+      "dur_bucket": "30-40 min",
+      "avg_grade": 21.3,
+      "count": 20
+    },
+    {
+      "dur_bucket": "40+ min",
+      "avg_grade": 15.0,
+      "count": 10
+    },
+    {
+      "dur_bucket": "<10 min",
+      "avg_grade": 15.0,
+      "count": 4
+    }
+  ],
+  "hour_performance": [
+    {
+      "hour": 19,
+      "count": 35,
+      "avg": 21.74
+    },
+    {
+      "hour": 20,
+      "count": 48,
+      "avg": 20.1
+    },
+    {
+      "hour": 21,
+      "count": 3,
+      "avg": 20.0
+    }
+  ],
+  "programs": [
+    {
+      "program": "AA",
+      "enrolled": 44,
+      "finished": 41,
+      "not_attempted": 3,
+      "attempt_rate": 93.2,
+      "avg_grade": 19.56,
+      "avg_tsd": 7.68,
+      "avg_cc": 11.88,
+      "median_dur": 19.4
+    },
+    {
+      "program": "AB",
+      "enrolled": 29,
+      "finished": 23,
+      "not_attempted": 6,
+      "attempt_rate": 79.3,
+      "avg_grade": 21.3,
+      "avg_tsd": 9.09,
+      "avg_cc": 12.22,
+      "median_dur": 30.1
+    },
+    {
+      "program": "AD",
+      "enrolled": 19,
+      "finished": 4,
+      "not_attempted": 15,
+      "attempt_rate": 21.1,
+      "avg_grade": 17.75,
+      "avg_tsd": 7.5,
+      "avg_cc": 10.25,
+      "median_dur": 25.9
+    },
+    {
+      "program": "AJ",
+      "enrolled": 34,
+      "finished": 18,
+      "not_attempted": 16,
+      "attempt_rate": 52.9,
+      "avg_grade": 23.5,
+      "avg_tsd": 10.17,
+      "avg_cc": 13.33,
+      "median_dur": 23.2
+    }
+  ],
+  "top15": [
+    [
+      "242AJ0452",
+      "DHANUSH K",
+      26.0,
+      12.0,
+      14.0,
+      "18 mins 19 secs",
+      "AJ"
+    ],
+    [
+      "242AJ0505",
+      "VINITHA M",
+      26.0,
+      12.0,
+      14.0,
+      "20 mins 59 secs",
+      "AJ"
+    ],
+    [
+      "242AA2441",
+      "VISALI K",
+      26.0,
+      12.0,
+      14.0,
+      "17 mins 45 secs",
+      "AA"
+    ],
+    [
+      "242AA2319",
+      "AKSHAYA R",
+      25.0,
+      11.0,
+      14.0,
+      "17 mins 57 secs",
+      "AA"
+    ],
+    [
+      "242AJ0448",
+      "BRINDHA P",
+      25.0,
+      11.0,
+      14.0,
+      "27 mins 23 secs",
+      "AJ"
+    ],
+    [
+      "242AD0038",
+      "GOWSIK A K",
+      25.0,
+      11.0,
+      14.0,
+      "18 mins 59 secs",
+      "AD"
+    ],
+    [
+      "242AA2354",
+      "KARISHMA N",
+      25.0,
+      12.0,
+      13.0,
+      "30 mins 13 secs",
+      "AA"
+    ],
+    [
+      "242AA2359",
+      "KAVINAYA J",
+      25.0,
+      11.0,
+      14.0,
+      "14 mins 33 secs",
+      "AA"
+    ],
+    [
+      "242AB0214",
+      "KOWSALYA T",
+      25.0,
+      12.0,
+      13.0,
+      "35 mins 44 secs",
+      "AB"
+    ],
+    [
+      "242AB0224",
+      "NAVEEN KUMAR V",
+      25.0,
+      11.0,
+      14.0,
+      "15 mins 36 secs",
+      "AB"
+    ],
+    [
+      "242AJ0485",
+      "NITHARSHANA B",
+      25.0,
+      11.0,
+      14.0,
+      "21 mins 20 secs",
+      "AJ"
+    ],
+    [
+      "242AB0233",
+      "RITHIKA M",
+      25.0,
+      11.0,
+      14.0,
+      "22 mins 57 secs",
+      "AB"
+    ],
+    [
+      "242AJ0499",
+      "SRIDHAR S",
+      25.0,
+      11.0,
+      14.0,
+      "26 mins 18 secs",
+      "AJ"
+    ],
+    [
+      "242AJ0501",
+      "THARNIKA SRI V",
+      25.0,
+      12.0,
+      13.0,
+      "13 mins 49 secs",
+      "AJ"
+    ],
+    [
+      "242AB0196",
+      "DHARSHINI V",
+      24.0,
+      11.0,
+      13.0,
+      "31 mins 8 secs",
+      "AB"
+    ]
+  ],
+  "bottom15": [
+    [
+      "242AA2358",
+      "KAVIN T",
+      2.0,
+      2.0,
+      0.0,
+      "45 mins",
+      "AA"
+    ],
+    [
+      "242AA2350",
+      "JAYAGANESH R",
+      3.0,
+      3.0,
+      0.0,
+      "45 mins",
+      "AA"
+    ],
+    [
+      "242AD0045",
+      "KEERTHIKA N",
+      6.0,
+      6.0,
+      0.0,
+      "45 mins",
+      "AD"
+    ],
+    [
+      "242AA2443",
+      "VISHNUPRASATH S",
+      8.0,
+      2.0,
+      6.0,
+      "3 mins 32 secs",
+      "AA"
+    ],
+    [
+      "242AB0199",
+      "EBINEZER C",
+      12.0,
+      2.0,
+      10.0,
+      "29 mins 10 secs",
+      "AB"
+    ],
+    [
+      "242AA2389",
+      "PAVITHRA A",
+      12.0,
+      4.0,
+      8.0,
+      "3 mins 44 secs",
+      "AA"
+    ],
+    [
+      "242AA2343",
+      "HARINI V",
+      13.0,
+      3.0,
+      10.0,
+      "34 mins 24 secs",
+      "AA"
+    ],
+    [
+      "242AA2382",
+      "NAVEENA K",
+      13.0,
+      3.0,
+      10.0,
+      "10 mins 29 secs",
+      "AA"
+    ],
+    [
+      "242AA2355",
+      "KARTHIKEYAN K",
+      14.0,
+      0.0,
+      14.0,
+      "10 mins 57 secs",
+      "AA"
+    ],
+    [
+      "242AB0236",
+      "SARAVANAPRIYA M",
+      15.0,
+      8.0,
+      7.0,
+      "45 mins 2 secs",
+      "AB"
+    ],
+    [
+      "242AJ0464",
+      "JANARTHANAN K",
+      16.0,
+      3.0,
+      13.0,
+      "18 mins 2 secs",
+      "AJ"
+    ],
+    [
+      "242AA2374",
+      "MANOJ K S",
+      16.0,
+      8.0,
+      8.0,
+      "7 mins 49 secs",
+      "AA"
+    ],
+    [
+      "242AA2379",
+      "MIRUTHULAA K",
+      17.0,
+      3.0,
+      14.0,
+      "34 mins 18 secs",
+      "AA"
+    ],
+    [
+      "242AA2377",
+      "MOHAMED IRFAN S",
+      17.0,
+      4.0,
+      13.0,
+      "15 mins 43 secs",
+      "AA"
+    ],
+    [
+      "242AD0065",
+      "SAMEERA H",
+      17.0,
+      4.0,
+      13.0,
+      "24 mins 26 secs",
+      "AD"
+    ]
+  ],
+  "scatter": [
+    {
+      "x": 18.3,
+      "y": 26.0,
+      "gap": 2.0
+    },
+    {
+      "x": 21.0,
+      "y": 26.0,
+      "gap": 2.0
+    },
+    {
+      "x": 17.8,
+      "y": 26.0,
+      "gap": 2.0
+    },
+    {
+      "x": 17.9,
+      "y": 25.0,
+      "gap": 3.0
+    },
+    {
+      "x": 27.4,
+      "y": 25.0,
+      "gap": 3.0
+    },
+    {
+      "x": 19.0,
+      "y": 25.0,
+      "gap": 3.0
+    },
+    {
+      "x": 30.2,
+      "y": 25.0,
+      "gap": 1.0
+    },
+    {
+      "x": 14.6,
+      "y": 25.0,
+      "gap": 3.0
+    },
+    {
+      "x": 35.7,
+      "y": 25.0,
+      "gap": 1.0
+    },
+    {
+      "x": 15.6,
+      "y": 25.0,
+      "gap": 3.0
+    },
+    {
+      "x": 21.3,
+      "y": 25.0,
+      "gap": 3.0
+    },
+    {
+      "x": 22.9,
+      "y": 25.0,
+      "gap": 3.0
+    },
+    {
+      "x": 26.3,
+      "y": 25.0,
+      "gap": 3.0
+    },
+    {
+      "x": 13.8,
+      "y": 25.0,
+      "gap": 1.0
+    },
+    {
+      "x": 31.1,
+      "y": 24.0,
+      "gap": 2.0
+    },
+    {
+      "x": 31.3,
+      "y": 24.0,
+      "gap": 2.0
+    },
+    {
+      "x": 20.4,
+      "y": 24.0,
+      "gap": 2.0
+    },
+    {
+      "x": 29.2,
+      "y": 24.0,
+      "gap": 2.0
+    },
+    {
+      "x": 25.1,
+      "y": 24.0,
+      "gap": 4.0
+    },
+    {
+      "x": 18.2,
+      "y": 24.0,
+      "gap": 2.0
+    },
+    {
+      "x": 14.8,
+      "y": 24.0,
+      "gap": 4.0
+    },
+    {
+      "x": 42.1,
+      "y": 24.0,
+      "gap": 4.0
+    },
+    {
+      "x": 10.1,
+      "y": 24.0,
+      "gap": 4.0
+    },
+    {
+      "x": 8.7,
+      "y": 24.0,
+      "gap": 2.0
+    },
+    {
+      "x": 30.4,
+      "y": 24.0,
+      "gap": 0.0
+    },
+    {
+      "x": 45.0,
+      "y": 24.0,
+      "gap": 4.0
+    },
+    {
+      "x": 16.5,
+      "y": 24.0,
+      "gap": 2.0
+    },
+    {
+      "x": 16.9,
+      "y": 24.0,
+      "gap": 0.0
+    },
+    {
+      "x": 32.5,
+      "y": 23.0,
+      "gap": 3.0
+    },
+    {
+      "x": 27.3,
+      "y": 23.0,
+      "gap": 5.0
+    },
+    {
+      "x": 33.5,
+      "y": 23.0,
+      "gap": 3.0
+    },
+    {
+      "x": 18.3,
+      "y": 23.0,
+      "gap": 3.0
+    },
+    {
+      "x": 32.4,
+      "y": 23.0,
+      "gap": 3.0
+    },
+    {
+      "x": 15.9,
+      "y": 23.0,
+      "gap": 5.0
+    },
+    {
+      "x": 20.4,
+      "y": 23.0,
+      "gap": -1.0
+    },
+    {
+      "x": 12.5,
+      "y": 23.0,
+      "gap": 3.0
+    },
+    {
+      "x": 24.4,
+      "y": 23.0,
+      "gap": 3.0
+    },
+    {
+      "x": 11.3,
+      "y": 23.0,
+      "gap": 5.0
+    },
+    {
+      "x": 29.2,
+      "y": 23.0,
+      "gap": 3.0
+    },
+    {
+      "x": 32.1,
+      "y": 23.0,
+      "gap": 5.0
+    },
+    {
+      "x": 18.5,
+      "y": 23.0,
+      "gap": 5.0
+    },
+    {
+      "x": 15.5,
+      "y": 23.0,
+      "gap": 5.0
+    },
+    {
+      "x": 18.7,
+      "y": 23.0,
+      "gap": 3.0
+    },
+    {
+      "x": 32.3,
+      "y": 23.0,
+      "gap": 1.0
+    },
+    {
+      "x": 27.7,
+      "y": 22.0,
+      "gap": 2.0
+    },
+    {
+      "x": 36.1,
+      "y": 22.0,
+      "gap": 2.0
+    },
+    {
+      "x": 12.0,
+      "y": 22.0,
+      "gap": 0.0
+    },
+    {
+      "x": 33.1,
+      "y": 22.0,
+      "gap": 4.0
+    },
+    {
+      "x": 11.3,
+      "y": 22.0,
+      "gap": 6.0
+    },
+    {
+      "x": 23.6,
+      "y": 22.0,
+      "gap": 4.0
+    },
+    {
+      "x": 14.2,
+      "y": 22.0,
+      "gap": 6.0
+    },
+    {
+      "x": 30.6,
+      "y": 21.0,
+      "gap": 1.0
+    },
+    {
+      "x": 21.7,
+      "y": 21.0,
+      "gap": 5.0
+    },
+    {
+      "x": 22.9,
+      "y": 21.0,
+      "gap": 1.0
+    },
+    {
+      "x": 23.2,
+      "y": 21.0,
+      "gap": 3.0
+    },
+    {
+      "x": 17.4,
+      "y": 21.0,
+      "gap": 7.0
+    },
+    {
+      "x": 27.4,
+      "y": 21.0,
+      "gap": 7.0
+    },
+    {
+      "x": 45.0,
+      "y": 21.0,
+      "gap": 3.0
+    },
+    {
+      "x": 18.9,
+      "y": 21.0,
+      "gap": 3.0
+    },
+    {
+      "x": 19.4,
+      "y": 21.0,
+      "gap": 5.0
+    },
+    {
+      "x": 35.5,
+      "y": 20.0,
+      "gap": 6.0
+    },
+    {
+      "x": 45.0,
+      "y": 20.0,
+      "gap": 2.0
+    },
+    {
+      "x": 17.4,
+      "y": 20.0,
+      "gap": 4.0
+    },
+    {
+      "x": 31.2,
+      "y": 19.0,
+      "gap": 5.0
+    },
+    {
+      "x": 32.8,
+      "y": 19.0,
+      "gap": 7.0
+    },
+    {
+      "x": 30.1,
+      "y": 18.0,
+      "gap": 8.0
+    },
+    {
+      "x": 41.3,
+      "y": 18.0,
+      "gap": 8.0
+    },
+    {
+      "x": 13.0,
+      "y": 18.0,
+      "gap": 8.0
+    },
+    {
+      "x": 29.1,
+      "y": 18.0,
+      "gap": 6.0
+    },
+    {
+      "x": 36.2,
+      "y": 18.0,
+      "gap": 4.0
+    },
+    {
+      "x": 34.3,
+      "y": 17.0,
+      "gap": 11.0
+    },
+    {
+      "x": 15.7,
+      "y": 17.0,
+      "gap": 9.0
+    },
+    {
+      "x": 24.4,
+      "y": 17.0,
+      "gap": 9.0
+    },
+    {
+      "x": 45.0,
+      "y": 17.0,
+      "gap": 3.0
+    },
+    {
+      "x": 18.0,
+      "y": 16.0,
+      "gap": 10.0
+    },
+    {
+      "x": 7.8,
+      "y": 16.0,
+      "gap": 0.0
+    },
+    {
+      "x": 45.0,
+      "y": 15.0,
+      "gap": -1.0
+    },
+    {
+      "x": 10.9,
+      "y": 14.0,
+      "gap": 14.0
+    },
+    {
+      "x": 34.4,
+      "y": 13.0,
+      "gap": 7.0
+    },
+    {
+      "x": 10.5,
+      "y": 13.0,
+      "gap": 7.0
+    },
+    {
+      "x": 29.2,
+      "y": 12.0,
+      "gap": 8.0
+    },
+    {
+      "x": 3.7,
+      "y": 12.0,
+      "gap": 4.0
+    },
+    {
+      "x": 3.5,
+      "y": 8.0,
+      "gap": 4.0
+    },
+    {
+      "x": 45.0,
+      "y": 6.0,
+      "gap": -6.0
+    },
+    {
+      "x": 45.0,
+      "y": 3.0,
+      "gap": -3.0
+    },
+    {
+      "x": 45.0,
+      "y": 2.0,
+      "gap": -2.0
+    }
+  ],
+  "watch_list": [
+    {
+      "reg": "242AD0045",
+      "name": "KEERTHIKA N",
+      "grade": 6.0,
+      "tsd": 6.0,
+      "cc": 0.0,
+      "issue": "DI >> NLS \u2014 focus Number & Letter Series"
+    },
+    {
+      "reg": "242AB0199",
+      "name": "EBINEZER C",
+      "grade": 12.0,
+      "tsd": 2.0,
+      "cc": 10.0,
+      "issue": "NLS >> DI \u2014 focus Data Interpretation"
+    },
+    {
+      "reg": "242AA2343",
+      "name": "HARINI V",
+      "grade": 13.0,
+      "tsd": 3.0,
+      "cc": 10.0,
+      "issue": "NLS >> DI \u2014 focus Data Interpretation"
+    },
+    {
+      "reg": "242AA2382",
+      "name": "NAVEENA K",
+      "grade": 13.0,
+      "tsd": 3.0,
+      "cc": 10.0,
+      "issue": "NLS >> DI \u2014 focus Data Interpretation"
+    },
+    {
+      "reg": "242AA2355",
+      "name": "KARTHIKEYAN K",
+      "grade": 14.0,
+      "tsd": 0.0,
+      "cc": 14.0,
+      "issue": "NLS >> DI \u2014 focus Data Interpretation"
+    },
+    {
+      "reg": "242AJ0464",
+      "name": "JANARTHANAN K",
+      "grade": 16.0,
+      "tsd": 3.0,
+      "cc": 13.0,
+      "issue": "NLS >> DI \u2014 focus Data Interpretation"
+    },
+    {
+      "reg": "242AD0065",
+      "name": "SAMEERA H",
+      "grade": 17.0,
+      "tsd": 4.0,
+      "cc": 13.0,
+      "issue": "NLS >> DI \u2014 focus Data Interpretation"
+    },
+    {
+      "reg": "242AA2377",
+      "name": "MOHAMED IRFAN S",
+      "grade": 17.0,
+      "tsd": 4.0,
+      "cc": 13.0,
+      "issue": "NLS >> DI \u2014 focus Data Interpretation"
+    },
+    {
+      "reg": "242AA2379",
+      "name": "MIRUTHULAA K",
+      "grade": 17.0,
+      "tsd": 3.0,
+      "cc": 14.0,
+      "issue": "NLS >> DI \u2014 focus Data Interpretation"
+    },
+    {
+      "reg": "242AA2414",
+      "name": "SARADA DEVI S",
+      "grade": 18.0,
+      "tsd": 6.0,
+      "cc": 12.0,
+      "issue": "NLS >> DI \u2014 focus Data Interpretation"
+    },
+    {
+      "reg": "242AA2402",
+      "name": "RITHANYA S J",
+      "grade": 18.0,
+      "tsd": 5.0,
+      "cc": 13.0,
+      "issue": "NLS >> DI \u2014 focus Data Interpretation"
+    },
+    {
+      "reg": "242AB0219",
+      "name": "MADHUMITHA G",
+      "grade": 18.0,
+      "tsd": 5.0,
+      "cc": 13.0,
+      "issue": "NLS >> DI \u2014 focus Data Interpretation"
+    },
+    {
+      "reg": "242AB0210",
+      "name": "KAVYA R",
+      "grade": 18.0,
+      "tsd": 5.0,
+      "cc": 13.0,
+      "issue": "NLS >> DI \u2014 focus Data Interpretation"
+    },
+    {
+      "reg": "242AA2416",
+      "name": "SIVADHARSHINI S",
+      "grade": 19.0,
+      "tsd": 6.0,
+      "cc": 13.0,
+      "issue": "NLS >> DI \u2014 focus Data Interpretation"
+    },
+    {
+      "reg": "242AA2396",
+      "name": "PRIYADHARSHINI M",
+      "grade": 19.0,
+      "tsd": 7.0,
+      "cc": 12.0,
+      "issue": "NLS >> DI \u2014 focus Data Interpretation"
+    },
+    {
+      "reg": "242AA2386",
+      "name": "NIVETHA A",
+      "grade": 20.0,
+      "tsd": 7.0,
+      "cc": 13.0,
+      "issue": "NLS >> DI \u2014 focus Data Interpretation"
+    },
+    {
+      "reg": "242AA2413",
+      "name": "SARANYAN K",
+      "grade": 21.0,
+      "tsd": 8.0,
+      "cc": 13.0,
+      "issue": "NLS >> DI \u2014 focus Data Interpretation"
+    },
+    {
+      "reg": "242AJ0470",
+      "name": "KOWSIKA K",
+      "grade": 21.0,
+      "tsd": 7.0,
+      "cc": 14.0,
+      "issue": "NLS >> DI \u2014 focus Data Interpretation"
+    },
+    {
+      "reg": "242AA2362",
+      "name": "KEERTHIVASAN T",
+      "grade": 21.0,
+      "tsd": 7.0,
+      "cc": 14.0,
+      "issue": "NLS >> DI \u2014 focus Data Interpretation"
+    },
+    {
+      "reg": "242AA2341",
+      "name": "GOWTHAM S",
+      "grade": 21.0,
+      "tsd": 8.0,
+      "cc": 13.0,
+      "issue": "NLS >> DI \u2014 focus Data Interpretation"
+    },
+    {
+      "reg": "242AA2439",
+      "name": "VIJAYALATHA S",
+      "grade": 22.0,
+      "tsd": 8.0,
+      "cc": 14.0,
+      "issue": "NLS >> DI \u2014 focus Data Interpretation"
+    },
+    {
+      "reg": "242AA2428",
+      "name": "THARRIKA K",
+      "grade": 22.0,
+      "tsd": 8.0,
+      "cc": 14.0,
+      "issue": "NLS >> DI \u2014 focus Data Interpretation"
+    },
+    {
+      "reg": "242AA2431",
+      "name": "VAISHNAVI C",
+      "grade": 23.0,
+      "tsd": 9.0,
+      "cc": 14.0,
+      "issue": "NLS >> DI \u2014 focus Data Interpretation"
+    },
+    {
+      "reg": "242AJ0498",
+      "name": "SOWNDARYA J R",
+      "grade": 23.0,
+      "tsd": 9.0,
+      "cc": 14.0,
+      "issue": "NLS >> DI \u2014 focus Data Interpretation"
+    },
+    {
+      "reg": "242AA2417",
+      "name": "SHOBIKA A",
+      "grade": 23.0,
+      "tsd": 9.0,
+      "cc": 14.0,
+      "issue": "NLS >> DI \u2014 focus Data Interpretation"
+    },
+    {
+      "reg": "242AA2387",
+      "name": "OM PRANAVI S",
+      "grade": 23.0,
+      "tsd": 9.0,
+      "cc": 14.0,
+      "issue": "NLS >> DI \u2014 focus Data Interpretation"
+    },
+    {
+      "reg": "242AA2345",
+      "name": "HARISHMITHA K",
+      "grade": 23.0,
+      "tsd": 9.0,
+      "cc": 14.0,
+      "issue": "NLS >> DI \u2014 focus Data Interpretation"
+    },
+    {
+      "reg": "242AD0027",
+      "name": "ANAKHA SANTHOSH S",
+      "grade": 23.0,
+      "tsd": 9.0,
+      "cc": 14.0,
+      "issue": "NLS >> DI \u2014 focus Data Interpretation"
+    }
+  ],
+  "flags": {
+    "cc_zero": 3,
+    "zero_topic_short": "NLS",
+    "rush_attempts": 2,
+    "rush_low": 2,
+    "critical": 9,
+    "topic_imbalance": 28
+  },
+  "insights": {
+    "stronger_topic": "Number & Letter Series",
+    "stronger_count": 77,
+    "weaker_topic": "Data Interpretation",
+    "weaker_mean": 8.57,
+    "weaker_count": 5,
+    "topic_gap_pts": 3.63,
+    "ad_attempt_rate": 21.1,
+    "ad_not_attempted": 15
+  }
+}

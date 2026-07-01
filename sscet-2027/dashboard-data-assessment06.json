@@ -1,0 +1,2260 @@
+{
+  "meta": {
+    "college": "Sri Shanmugha College of Engineering and Technology (SSCET)",
+    "batch": "2027 Batch A",
+    "title": "Assessment 6",
+    "subtitle": "Assessment 2 \u00b7 23 June 2026",
+    "date": "23 June 2026",
+    "assessment_num": 6,
+    "assessment_key": "assessment06",
+    "grade_max": 100,
+    "topics": [
+      {
+        "col": "DBMS /50.00",
+        "name": "DBMS",
+        "domain": "DBMS",
+        "short": "DBMS",
+        "max": 50.0,
+        "key": "dbms"
+      },
+      {
+        "col": "Pseudocode /50.00",
+        "name": "Pseudocode",
+        "domain": "Pseudocode",
+        "short": "PSD",
+        "max": 50.0,
+        "key": "pseudocode"
+      }
+    ],
+    "topics_line": "DBMS (50) \u00b7 Pseudocode (50)",
+    "source_file": "SSCET - 2027 - Batch A-23-06-2026 - Assessment 2-marks-per-section.csv"
+  },
+  "summary": {
+    "total": 58,
+    "finished": 58,
+    "not_attempted": 0,
+    "completion_rate": 100.0,
+    "grade_mean": 47.16,
+    "grade_median": 42.085,
+    "grade_max": 75.83,
+    "grade_min": 20.83,
+    "pass_60": 16,
+    "pass_80": 0
+  },
+  "topic_stats": [
+    {
+      "col": "DBMS /50.00",
+      "name": "DBMS",
+      "domain": "DBMS",
+      "short": "DBMS",
+      "max": 50.0,
+      "key": "dbms",
+      "mean": 23.45,
+      "mean_pct": 46.9,
+      "median": 22.5,
+      "max_score": 38.325,
+      "zero_count": 0
+    },
+    {
+      "col": "Pseudocode /50.00",
+      "name": "Pseudocode",
+      "domain": "Pseudocode",
+      "short": "PSD",
+      "max": 50.0,
+      "key": "pseudocode",
+      "mean": 23.71,
+      "mean_pct": 47.4,
+      "median": 20.0,
+      "max_score": 45.0,
+      "zero_count": 0
+    }
+  ],
+  "topic_domains": [
+    {
+      "domain": "DBMS",
+      "sections": [
+        {
+          "col": "DBMS /50.00",
+          "name": "DBMS",
+          "domain": "DBMS",
+          "short": "DBMS",
+          "max": 50.0,
+          "key": "dbms",
+          "mean": 23.45,
+          "mean_pct": 46.9,
+          "median": 22.5,
+          "max_score": 38.325,
+          "zero_count": 0
+        }
+      ]
+    },
+    {
+      "domain": "Pseudocode",
+      "sections": [
+        {
+          "col": "Pseudocode /50.00",
+          "name": "Pseudocode",
+          "domain": "Pseudocode",
+          "short": "PSD",
+          "max": 50.0,
+          "key": "pseudocode",
+          "mean": 23.71,
+          "mean_pct": 47.4,
+          "median": 20.0,
+          "max_score": 45.0,
+          "zero_count": 0
+        }
+      ]
+    }
+  ],
+  "student_feedback": [
+    {
+      "id": "E23AI031",
+      "name": "Priyadharshini Rangadurai",
+      "email": "e23ai031@shanmugha.edu.in",
+      "grade": 75.83,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 38.325,
+          "max": 50.0,
+          "pct": 76.7,
+          "band": "Good",
+          "feedback": "Good (76.7% of 50.0). Well above class average. Strong foundation \u2014 aim for excellence with timed practice."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 37.5,
+          "max": 50.0,
+          "pct": 75.0,
+          "band": "Good",
+          "feedback": "Good (75.0% of 50.0). Well above class average. Strong foundation \u2014 aim for excellence with timed practice."
+        }
+      ],
+      "overall_feedback": "Overall 75.83/100. Strongest domain: DBMS (76.7%). Focus area: Pseudocode (75.0%) \u2014 Good."
+    },
+    {
+      "id": "E23CS016",
+      "name": "Aiswaraya M T",
+      "email": "e23cs016@shanmugha.edu.in",
+      "grade": 75.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 37.5,
+          "max": 50.0,
+          "pct": 75.0,
+          "band": "Good",
+          "feedback": "Good (75.0% of 50.0). Well above class average. Strong foundation \u2014 aim for excellence with timed practice."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 37.5,
+          "max": 50.0,
+          "pct": 75.0,
+          "band": "Good",
+          "feedback": "Good (75.0% of 50.0). Well above class average. Strong foundation \u2014 aim for excellence with timed practice."
+        }
+      ],
+      "overall_feedback": "Overall 75.0/100. Strongest domain: DBMS (75.0%). Focus area: DBMS (75.0%) \u2014 Good."
+    },
+    {
+      "id": "E23IT032",
+      "name": "Madhumitha D",
+      "email": "e23it032@shanmugha.edu.in",
+      "grade": 74.17,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 29.175,
+          "max": 50.0,
+          "pct": 58.4,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (58.4% of 50.0). Well above class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 45.0,
+          "max": 50.0,
+          "pct": 90.0,
+          "band": "Excellent",
+          "feedback": "Excellent (90.0% of 50.0). Well above class average. Maintain consistency and mentor peers."
+        }
+      ],
+      "overall_feedback": "Overall 74.17/100. Strongest domain: Pseudocode (90.0%). Focus area: DBMS (58.4%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "E23IT020",
+      "name": "Ariprakash N",
+      "email": "e23it020@shanmugha.edu.in",
+      "grade": 73.33,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 28.325,
+          "max": 50.0,
+          "pct": 56.6,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (56.6% of 50.0). At or above class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 45.0,
+          "max": 50.0,
+          "pct": 90.0,
+          "band": "Excellent",
+          "feedback": "Excellent (90.0% of 50.0). Well above class average. Maintain consistency and mentor peers."
+        }
+      ],
+      "overall_feedback": "Overall 73.33/100. Strongest domain: Pseudocode (90.0%). Focus area: DBMS (56.6%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "E23CS003",
+      "name": "Nivetha Somu",
+      "email": "e23cs003@shanmugha.edu.in",
+      "grade": 71.67,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 36.675,
+          "max": 50.0,
+          "pct": 73.3,
+          "band": "Average",
+          "feedback": "Average (73.3% of 50.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 35.0,
+          "max": 50.0,
+          "pct": 70.0,
+          "band": "Average",
+          "feedback": "Average (70.0% of 50.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        }
+      ],
+      "overall_feedback": "Overall 71.67/100. Strongest domain: DBMS (73.3%). Focus area: Pseudocode (70.0%) \u2014 Average."
+    },
+    {
+      "id": "E23IT038",
+      "name": "Pragadeeshwaran S",
+      "email": "e23it038@shanmugha.edu.in",
+      "grade": 71.67,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 31.675,
+          "max": 50.0,
+          "pct": 63.4,
+          "band": "Average",
+          "feedback": "Average (63.4% of 50.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 40.0,
+          "max": 50.0,
+          "pct": 80.0,
+          "band": "Good",
+          "feedback": "Good (80.0% of 50.0). Well above class average. Strong foundation \u2014 aim for excellence with timed practice."
+        }
+      ],
+      "overall_feedback": "Overall 71.67/100. Strongest domain: Pseudocode (80.0%). Focus area: DBMS (63.4%) \u2014 Average."
+    },
+    {
+      "id": "E23AI048",
+      "name": "Abinaya K",
+      "email": "e23ai048@shanmugha.edu.in",
+      "grade": 70.83,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 33.325,
+          "max": 50.0,
+          "pct": 66.7,
+          "band": "Average",
+          "feedback": "Average (66.7% of 50.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 37.5,
+          "max": 50.0,
+          "pct": 75.0,
+          "band": "Good",
+          "feedback": "Good (75.0% of 50.0). Well above class average. Strong foundation \u2014 aim for excellence with timed practice."
+        }
+      ],
+      "overall_feedback": "Overall 70.83/100. Strongest domain: Pseudocode (75.0%). Focus area: DBMS (66.7%) \u2014 Average."
+    },
+    {
+      "id": "E23AI002",
+      "name": "Aishwarya S",
+      "email": "e23ai002@shanmugha.edu.in",
+      "grade": 70.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 32.5,
+          "max": 50.0,
+          "pct": 65.0,
+          "band": "Average",
+          "feedback": "Average (65.0% of 50.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 37.5,
+          "max": 50.0,
+          "pct": 75.0,
+          "band": "Good",
+          "feedback": "Good (75.0% of 50.0). Well above class average. Strong foundation \u2014 aim for excellence with timed practice."
+        }
+      ],
+      "overall_feedback": "Overall 70.0/100. Strongest domain: Pseudocode (75.0%). Focus area: DBMS (65.0%) \u2014 Average."
+    },
+    {
+      "id": "E23IT059",
+      "name": "Deepa J",
+      "email": "e23it059@shanmugha.edu.in",
+      "grade": 67.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 32.5,
+          "max": 50.0,
+          "pct": 65.0,
+          "band": "Average",
+          "feedback": "Average (65.0% of 50.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 35.0,
+          "max": 50.0,
+          "pct": 70.0,
+          "band": "Average",
+          "feedback": "Average (70.0% of 50.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        }
+      ],
+      "overall_feedback": "Overall 67.5/100. Strongest domain: Pseudocode (70.0%). Focus area: DBMS (65.0%) \u2014 Average."
+    },
+    {
+      "id": "E23IT048",
+      "name": "Boomika Nallasivam",
+      "email": "e23it048@shanmugha.edu.in",
+      "grade": 66.67,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 26.675,
+          "max": 50.0,
+          "pct": 53.3,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (53.3% of 50.0). At or above class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 40.0,
+          "max": 50.0,
+          "pct": 80.0,
+          "band": "Good",
+          "feedback": "Good (80.0% of 50.0). Well above class average. Strong foundation \u2014 aim for excellence with timed practice."
+        }
+      ],
+      "overall_feedback": "Overall 66.67/100. Strongest domain: Pseudocode (80.0%). Focus area: DBMS (53.3%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "E23AI008",
+      "name": "Karishni M",
+      "email": "e23ai008@shanmugha.edu.in",
+      "grade": 65.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 32.5,
+          "max": 50.0,
+          "pct": 65.0,
+          "band": "Average",
+          "feedback": "Average (65.0% of 50.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 32.5,
+          "max": 50.0,
+          "pct": 65.0,
+          "band": "Average",
+          "feedback": "Average (65.0% of 50.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        }
+      ],
+      "overall_feedback": "Overall 65.0/100. Strongest domain: DBMS (65.0%). Focus area: DBMS (65.0%) \u2014 Average."
+    },
+    {
+      "id": "E23IT052",
+      "name": "Venkatesan K",
+      "email": "e23it052@shanmugha.edu.in",
+      "grade": 65.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 22.5,
+          "max": 50.0,
+          "pct": 45.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (45.0% of 50.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 42.5,
+          "max": 50.0,
+          "pct": 85.0,
+          "band": "Good",
+          "feedback": "Good (85.0% of 50.0). Well above class average. Strong foundation \u2014 aim for excellence with timed practice."
+        }
+      ],
+      "overall_feedback": "Overall 65.0/100. Strongest domain: Pseudocode (85.0%). Focus area: DBMS (45.0%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "E23CS041",
+      "name": "Rathnasri M",
+      "email": "e23cs041@shanmugha.edu.in",
+      "grade": 64.17,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 31.675,
+          "max": 50.0,
+          "pct": 63.4,
+          "band": "Average",
+          "feedback": "Average (63.4% of 50.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 32.5,
+          "max": 50.0,
+          "pct": 65.0,
+          "band": "Average",
+          "feedback": "Average (65.0% of 50.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        }
+      ],
+      "overall_feedback": "Overall 64.17/100. Strongest domain: Pseudocode (65.0%). Focus area: DBMS (63.4%) \u2014 Average."
+    },
+    {
+      "id": "E23AI046",
+      "name": "Dharani Sri R.K",
+      "email": "e23ai046@shanmugha.edu.in",
+      "grade": 64.17,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 31.675,
+          "max": 50.0,
+          "pct": 63.4,
+          "band": "Average",
+          "feedback": "Average (63.4% of 50.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 32.5,
+          "max": 50.0,
+          "pct": 65.0,
+          "band": "Average",
+          "feedback": "Average (65.0% of 50.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        }
+      ],
+      "overall_feedback": "Overall 64.17/100. Strongest domain: Pseudocode (65.0%). Focus area: DBMS (63.4%) \u2014 Average."
+    },
+    {
+      "id": "E23IT028",
+      "name": "Nandhak kishore D",
+      "email": "e23it028@shanmugha.edu.in",
+      "grade": 61.67,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 24.175,
+          "max": 50.0,
+          "pct": 48.4,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (48.4% of 50.0). At or above class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 37.5,
+          "max": 50.0,
+          "pct": 75.0,
+          "band": "Good",
+          "feedback": "Good (75.0% of 50.0). Well above class average. Strong foundation \u2014 aim for excellence with timed practice."
+        }
+      ],
+      "overall_feedback": "Overall 61.67/100. Strongest domain: Pseudocode (75.0%). Focus area: DBMS (48.4%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "E23CS035",
+      "name": "Meghasri S",
+      "email": "e23cs035@shanmugha.edu.in",
+      "grade": 60.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 30.0,
+          "max": 50.0,
+          "pct": 60.0,
+          "band": "Average",
+          "feedback": "Average (60.0% of 50.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 30.0,
+          "max": 50.0,
+          "pct": 60.0,
+          "band": "Average",
+          "feedback": "Average (60.0% of 50.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        }
+      ],
+      "overall_feedback": "Overall 60.0/100. Strongest domain: DBMS (60.0%). Focus area: DBMS (60.0%) \u2014 Average."
+    },
+    {
+      "id": "E23AI072",
+      "name": "Santhi Subramanian",
+      "email": "e23ai072@shanmugha.edu.in",
+      "grade": 59.17,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 26.675,
+          "max": 50.0,
+          "pct": 53.3,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (53.3% of 50.0). At or above class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 32.5,
+          "max": 50.0,
+          "pct": 65.0,
+          "band": "Average",
+          "feedback": "Average (65.0% of 50.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        }
+      ],
+      "overall_feedback": "Overall 59.17/100. Strongest domain: Pseudocode (65.0%). Focus area: DBMS (53.3%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "E23IT004",
+      "name": "Devasri A",
+      "email": "e23it004@shanmugha.edu.in",
+      "grade": 58.33,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 28.325,
+          "max": 50.0,
+          "pct": 56.6,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (56.6% of 50.0). At or above class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 30.0,
+          "max": 50.0,
+          "pct": 60.0,
+          "band": "Average",
+          "feedback": "Average (60.0% of 50.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        }
+      ],
+      "overall_feedback": "Overall 58.33/100. Strongest domain: Pseudocode (60.0%). Focus area: DBMS (56.6%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "E23AI007",
+      "name": "Priyanka Saktheeswaran",
+      "email": "e23ai007@shanmugha.edu.in",
+      "grade": 57.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 27.5,
+          "max": 50.0,
+          "pct": 55.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (55.0% of 50.0). At or above class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 30.0,
+          "max": 50.0,
+          "pct": 60.0,
+          "band": "Average",
+          "feedback": "Average (60.0% of 50.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        }
+      ],
+      "overall_feedback": "Overall 57.5/100. Strongest domain: Pseudocode (60.0%). Focus area: DBMS (55.0%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "E23IT027",
+      "name": "Dharshini Vasu",
+      "email": "e23it027@shanmugha.edu.in",
+      "grade": 55.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 35.0,
+          "max": 50.0,
+          "pct": 70.0,
+          "band": "Average",
+          "feedback": "Average (70.0% of 50.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 20.0,
+          "max": 50.0,
+          "pct": 40.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (40.0% of 50.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        }
+      ],
+      "overall_feedback": "Overall 55.0/100. Strongest domain: DBMS (70.0%). Focus area: Pseudocode (40.0%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "E23CS032",
+      "name": "Gokulnath K",
+      "email": "e23cs032@shanmugha.edu.in",
+      "grade": 54.17,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 36.675,
+          "max": 50.0,
+          "pct": 73.3,
+          "band": "Average",
+          "feedback": "Average (73.3% of 50.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 17.5,
+          "max": 50.0,
+          "pct": 35.0,
+          "band": "Critical",
+          "feedback": "Critical (35.0% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 54.17/100. Strongest domain: DBMS (73.3%). Focus area: Pseudocode (35.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS053",
+      "name": "Sulochanadevi A",
+      "email": "e23cs053@shanmugha.edu.in",
+      "grade": 49.17,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 21.675,
+          "max": 50.0,
+          "pct": 43.4,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (43.4% of 50.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 27.5,
+          "max": 50.0,
+          "pct": 55.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (55.0% of 50.0). At or above class average. Priority revision area \u2014 review notes and seek mentor support."
+        }
+      ],
+      "overall_feedback": "Overall 49.17/100. Strongest domain: Pseudocode (55.0%). Focus area: DBMS (43.4%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "E23AI012",
+      "name": "Dharshana Ganesan",
+      "email": "e23ai012@shanmugha.edu.in",
+      "grade": 49.17,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 21.675,
+          "max": 50.0,
+          "pct": 43.4,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (43.4% of 50.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 27.5,
+          "max": 50.0,
+          "pct": 55.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (55.0% of 50.0). At or above class average. Priority revision area \u2014 review notes and seek mentor support."
+        }
+      ],
+      "overall_feedback": "Overall 49.17/100. Strongest domain: Pseudocode (55.0%). Focus area: DBMS (43.4%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "E23IT034",
+      "name": "Divya Dharshini J",
+      "email": "e23it034@shanmugha.edu.in",
+      "grade": 46.67,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 21.675,
+          "max": 50.0,
+          "pct": 43.4,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (43.4% of 50.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 25.0,
+          "max": 50.0,
+          "pct": 50.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (50.0% of 50.0). At or above class average. Priority revision area \u2014 review notes and seek mentor support."
+        }
+      ],
+      "overall_feedback": "Overall 46.67/100. Strongest domain: Pseudocode (50.0%). Focus area: DBMS (43.4%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "E23IT010",
+      "name": "Thavimathi JP",
+      "email": "e23it010@shanmugha.edu.in",
+      "grade": 46.67,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 21.675,
+          "max": 50.0,
+          "pct": 43.4,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (43.4% of 50.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 25.0,
+          "max": 50.0,
+          "pct": 50.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (50.0% of 50.0). At or above class average. Priority revision area \u2014 review notes and seek mentor support."
+        }
+      ],
+      "overall_feedback": "Overall 46.67/100. Strongest domain: Pseudocode (50.0%). Focus area: DBMS (43.4%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "E23AI030",
+      "name": "Durga G",
+      "email": "e23ai030@shanmugha.edu.in",
+      "grade": 45.83,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 18.325,
+          "max": 50.0,
+          "pct": 36.6,
+          "band": "Critical",
+          "feedback": "Critical (36.6% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 27.5,
+          "max": 50.0,
+          "pct": 55.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (55.0% of 50.0). At or above class average. Priority revision area \u2014 review notes and seek mentor support."
+        }
+      ],
+      "overall_feedback": "Overall 45.83/100. Strongest domain: Pseudocode (55.0%). Focus area: DBMS (36.6%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS001",
+      "name": "Pirravina DR",
+      "email": "e23cs001@shanmugha.edu.in",
+      "grade": 45.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 35.0,
+          "max": 50.0,
+          "pct": 70.0,
+          "band": "Average",
+          "feedback": "Average (70.0% of 50.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 10.0,
+          "max": 50.0,
+          "pct": 20.0,
+          "band": "Critical",
+          "feedback": "Critical (20.0% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 45.0/100. Strongest domain: DBMS (70.0%). Focus area: Pseudocode (20.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT001",
+      "name": "Varshini M",
+      "email": "e23it001@shanmugha.edu.in",
+      "grade": 44.17,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 24.175,
+          "max": 50.0,
+          "pct": 48.4,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (48.4% of 50.0). At or above class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 20.0,
+          "max": 50.0,
+          "pct": 40.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (40.0% of 50.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        }
+      ],
+      "overall_feedback": "Overall 44.17/100. Strongest domain: DBMS (48.4%). Focus area: Pseudocode (40.0%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "E23AI045",
+      "name": "Vishal Murugavel",
+      "email": "e23ai045@shanmugha.edu.in",
+      "grade": 42.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 25.0,
+          "max": 50.0,
+          "pct": 50.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (50.0% of 50.0). At or above class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 17.5,
+          "max": 50.0,
+          "pct": 35.0,
+          "band": "Critical",
+          "feedback": "Critical (35.0% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 42.5/100. Strongest domain: DBMS (50.0%). Focus area: Pseudocode (35.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS026",
+      "name": "Vinothika M",
+      "email": "e23cs026@shanmugha.edu.in",
+      "grade": 41.67,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 11.675,
+          "max": 50.0,
+          "pct": 23.4,
+          "band": "Critical",
+          "feedback": "Critical (23.4% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 30.0,
+          "max": 50.0,
+          "pct": 60.0,
+          "band": "Average",
+          "feedback": "Average (60.0% of 50.0). Well above class average. Revise core concepts and solve more section-wise problems."
+        }
+      ],
+      "overall_feedback": "Overall 41.67/100. Strongest domain: Pseudocode (60.0%). Focus area: DBMS (23.4%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI064",
+      "name": "Thavin G P",
+      "email": "e23ai064@shanmugha.edu.in",
+      "grade": 40.83,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 20.825,
+          "max": 50.0,
+          "pct": 41.6,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (41.6% of 50.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 20.0,
+          "max": 50.0,
+          "pct": 40.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (40.0% of 50.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        }
+      ],
+      "overall_feedback": "Overall 40.83/100. Strongest domain: DBMS (41.6%). Focus area: Pseudocode (40.0%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "E23IT030",
+      "name": "Meenakshi N",
+      "email": "e23it030@shanmugha.edu.in",
+      "grade": 40.83,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 15.825,
+          "max": 50.0,
+          "pct": 31.6,
+          "band": "Critical",
+          "feedback": "Critical (31.6% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 25.0,
+          "max": 50.0,
+          "pct": 50.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (50.0% of 50.0). At or above class average. Priority revision area \u2014 review notes and seek mentor support."
+        }
+      ],
+      "overall_feedback": "Overall 40.83/100. Strongest domain: Pseudocode (50.0%). Focus area: DBMS (31.6%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI010",
+      "name": "Vinothini S",
+      "email": "e23ai010@shanmugha.edu.in",
+      "grade": 40.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 20.0,
+          "max": 50.0,
+          "pct": 40.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (40.0% of 50.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 20.0,
+          "max": 50.0,
+          "pct": 40.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (40.0% of 50.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        }
+      ],
+      "overall_feedback": "Overall 40.0/100. Strongest domain: DBMS (40.0%). Focus area: DBMS (40.0%) \u2014 Needs Improvement."
+    },
+    {
+      "id": "E23CS021",
+      "name": "sanjay v",
+      "email": "e23cs021@shanmugha.edu.in",
+      "grade": 39.17,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 26.675,
+          "max": 50.0,
+          "pct": 53.3,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (53.3% of 50.0). At or above class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 12.5,
+          "max": 50.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 39.17/100. Strongest domain: DBMS (53.3%). Focus area: Pseudocode (25.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT055",
+      "name": "SHARMITHA BALAKUMAR",
+      "email": "e23it055@shanmugha.edu.in",
+      "grade": 38.33,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 23.325,
+          "max": 50.0,
+          "pct": 46.6,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (46.6% of 50.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 15.0,
+          "max": 50.0,
+          "pct": 30.0,
+          "band": "Critical",
+          "feedback": "Critical (30.0% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 38.33/100. Strongest domain: DBMS (46.6%). Focus area: Pseudocode (30.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS010",
+      "name": "Aswinraj D",
+      "email": "e23cs010@shanmugha.edu.in",
+      "grade": 38.33,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 23.325,
+          "max": 50.0,
+          "pct": 46.6,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (46.6% of 50.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 15.0,
+          "max": 50.0,
+          "pct": 30.0,
+          "band": "Critical",
+          "feedback": "Critical (30.0% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 38.33/100. Strongest domain: DBMS (46.6%). Focus area: Pseudocode (30.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI017",
+      "name": "Gowtham G",
+      "email": "e23ai017@shanmugha.edu.in",
+      "grade": 37.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 22.5,
+          "max": 50.0,
+          "pct": 45.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (45.0% of 50.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 15.0,
+          "max": 50.0,
+          "pct": 30.0,
+          "band": "Critical",
+          "feedback": "Critical (30.0% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 37.5/100. Strongest domain: DBMS (45.0%). Focus area: Pseudocode (30.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS063",
+      "name": "Harshit K",
+      "email": "e23cs063@shanmugha.edu.in",
+      "grade": 37.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 22.5,
+          "max": 50.0,
+          "pct": 45.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (45.0% of 50.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 15.0,
+          "max": 50.0,
+          "pct": 30.0,
+          "band": "Critical",
+          "feedback": "Critical (30.0% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 37.5/100. Strongest domain: DBMS (45.0%). Focus area: Pseudocode (30.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI073",
+      "name": "Pachiyammal D",
+      "email": "e23ai073@shanmugha.edu.in",
+      "grade": 37.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 20.0,
+          "max": 50.0,
+          "pct": 40.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (40.0% of 50.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 17.5,
+          "max": 50.0,
+          "pct": 35.0,
+          "band": "Critical",
+          "feedback": "Critical (35.0% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 37.5/100. Strongest domain: DBMS (40.0%). Focus area: Pseudocode (35.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS040",
+      "name": "Maickelraj S",
+      "email": "e23cs040@shanmugha.edu.in",
+      "grade": 37.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 22.5,
+          "max": 50.0,
+          "pct": 45.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (45.0% of 50.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 15.0,
+          "max": 50.0,
+          "pct": 30.0,
+          "band": "Critical",
+          "feedback": "Critical (30.0% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 37.5/100. Strongest domain: DBMS (45.0%). Focus area: Pseudocode (30.0%) \u2014 Critical."
+    },
+    {
+      "id": "Kalaiarasu",
+      "name": "Kalaiarasu Murugesan",
+      "email": "e23cso48@shanmugha.edu.in",
+      "grade": 35.83,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 20.825,
+          "max": 50.0,
+          "pct": 41.6,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (41.6% of 50.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 15.0,
+          "max": 50.0,
+          "pct": 30.0,
+          "band": "Critical",
+          "feedback": "Critical (30.0% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 35.83/100. Strongest domain: DBMS (41.6%). Focus area: Pseudocode (30.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI025",
+      "name": "Hari E",
+      "email": "e23ai025@shanmugha.edu.in",
+      "grade": 35.83,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 23.325,
+          "max": 50.0,
+          "pct": 46.6,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (46.6% of 50.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 12.5,
+          "max": 50.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 35.83/100. Strongest domain: DBMS (46.6%). Focus area: Pseudocode (25.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS039",
+      "name": "Rasindra Venkatachalam",
+      "email": "e23cs039@shanmugha.edu.in",
+      "grade": 35.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 22.5,
+          "max": 50.0,
+          "pct": 45.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (45.0% of 50.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 12.5,
+          "max": 50.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 35.0/100. Strongest domain: DBMS (45.0%). Focus area: Pseudocode (25.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI033",
+      "name": "Pravin K",
+      "email": "e23ai033@shanmugha.edu.in",
+      "grade": 35.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 20.0,
+          "max": 50.0,
+          "pct": 40.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (40.0% of 50.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 15.0,
+          "max": 50.0,
+          "pct": 30.0,
+          "band": "Critical",
+          "feedback": "Critical (30.0% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 35.0/100. Strongest domain: DBMS (40.0%). Focus area: Pseudocode (30.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS013",
+      "name": "Padmadharshini K",
+      "email": "e23cs013@shanmugha.edu.in",
+      "grade": 35.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 17.5,
+          "max": 50.0,
+          "pct": 35.0,
+          "band": "Critical",
+          "feedback": "Critical (35.0% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 17.5,
+          "max": 50.0,
+          "pct": 35.0,
+          "band": "Critical",
+          "feedback": "Critical (35.0% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 35.0/100. Strongest domain: DBMS (35.0%). Focus area: DBMS (35.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS027",
+      "name": "Dhanushya M",
+      "email": "e23cs027@shanmugha.edu.in",
+      "grade": 34.17,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 14.175,
+          "max": 50.0,
+          "pct": 28.4,
+          "band": "Critical",
+          "feedback": "Critical (28.4% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 20.0,
+          "max": 50.0,
+          "pct": 40.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (40.0% of 50.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        }
+      ],
+      "overall_feedback": "Overall 34.17/100. Strongest domain: Pseudocode (40.0%). Focus area: DBMS (28.4%) \u2014 Critical."
+    },
+    {
+      "id": "Abhiman Kumar Jha",
+      "name": "Abhiman Kumar Jha G",
+      "email": "abhimankumarg@gmail.com",
+      "grade": 34.17,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 14.175,
+          "max": 50.0,
+          "pct": 28.4,
+          "band": "Critical",
+          "feedback": "Critical (28.4% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 20.0,
+          "max": 50.0,
+          "pct": 40.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (40.0% of 50.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        }
+      ],
+      "overall_feedback": "Overall 34.17/100. Strongest domain: Pseudocode (40.0%). Focus area: DBMS (28.4%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI020",
+      "name": "Dharunkumar S",
+      "email": "e23ai020@shanmugha.edu.in",
+      "grade": 33.33,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 25.825,
+          "max": 50.0,
+          "pct": 51.6,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (51.6% of 50.0). At or above class average. Priority revision area \u2014 review notes and seek mentor support."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 7.5,
+          "max": 50.0,
+          "pct": 15.0,
+          "band": "Critical",
+          "feedback": "Critical (15.0% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 33.33/100. Strongest domain: DBMS (51.6%). Focus area: Pseudocode (15.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT023",
+      "name": "Kaarthi S",
+      "email": "e23it023@shanmugha.edu.in",
+      "grade": 32.5,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 15.0,
+          "max": 50.0,
+          "pct": 30.0,
+          "band": "Critical",
+          "feedback": "Critical (30.0% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 17.5,
+          "max": 50.0,
+          "pct": 35.0,
+          "band": "Critical",
+          "feedback": "Critical (35.0% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 32.5/100. Strongest domain: Pseudocode (35.0%). Focus area: DBMS (30.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS019",
+      "name": "Janani R S",
+      "email": "e23cs019@shanmugha.edu.in",
+      "grade": 31.67,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 16.675,
+          "max": 50.0,
+          "pct": 33.4,
+          "band": "Critical",
+          "feedback": "Critical (33.4% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 15.0,
+          "max": 50.0,
+          "pct": 30.0,
+          "band": "Critical",
+          "feedback": "Critical (30.0% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 31.67/100. Strongest domain: DBMS (33.4%). Focus area: Pseudocode (30.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT024",
+      "name": "Cibiarasi Ramesh",
+      "email": "e23it024@shanmugha.edu.in",
+      "grade": 30.83,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 8.325,
+          "max": 50.0,
+          "pct": 16.6,
+          "band": "Critical",
+          "feedback": "Critical (16.6% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 22.5,
+          "max": 50.0,
+          "pct": 45.0,
+          "band": "Needs Improvement",
+          "feedback": "Needs Improvement (45.0% of 50.0). Slightly below class average. Priority revision area \u2014 review notes and seek mentor support."
+        }
+      ],
+      "overall_feedback": "Overall 30.83/100. Strongest domain: Pseudocode (45.0%). Focus area: DBMS (16.6%) \u2014 Critical."
+    },
+    {
+      "id": "mohammed",
+      "name": "mohammed farshin",
+      "email": "farshinmangalath@gmail.com",
+      "grade": 30.83,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 13.325,
+          "max": 50.0,
+          "pct": 26.6,
+          "band": "Critical",
+          "feedback": "Critical (26.6% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 17.5,
+          "max": 50.0,
+          "pct": 35.0,
+          "band": "Critical",
+          "feedback": "Critical (35.0% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 30.83/100. Strongest domain: Pseudocode (35.0%). Focus area: DBMS (26.6%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS015",
+      "name": "Haridevi J",
+      "email": "e23cs015@shanmugha.edu.in",
+      "grade": 30.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 15.0,
+          "max": 50.0,
+          "pct": 30.0,
+          "band": "Critical",
+          "feedback": "Critical (30.0% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 15.0,
+          "max": 50.0,
+          "pct": 30.0,
+          "band": "Critical",
+          "feedback": "Critical (30.0% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 30.0/100. Strongest domain: DBMS (30.0%). Focus area: DBMS (30.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS042",
+      "name": "Ajmal P",
+      "email": "e23cs042@shanmugha.edu.in",
+      "grade": 29.17,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 16.675,
+          "max": 50.0,
+          "pct": 33.4,
+          "band": "Critical",
+          "feedback": "Critical (33.4% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 12.5,
+          "max": 50.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 29.17/100. Strongest domain: DBMS (33.4%). Focus area: Pseudocode (25.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23CS074",
+      "name": "Manisha M",
+      "email": "e23cs074@shanmugha.edu.in",
+      "grade": 25.83,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 13.325,
+          "max": 50.0,
+          "pct": 26.6,
+          "band": "Critical",
+          "feedback": "Critical (26.6% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 12.5,
+          "max": 50.0,
+          "pct": 25.0,
+          "band": "Critical",
+          "feedback": "Critical (25.0% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 25.83/100. Strongest domain: DBMS (26.6%). Focus area: Pseudocode (25.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23AI036",
+      "name": "fathima jinan",
+      "email": "e23ai036@shanmugha.edu.in",
+      "grade": 25.0,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 17.5,
+          "max": 50.0,
+          "pct": 35.0,
+          "band": "Critical",
+          "feedback": "Critical (35.0% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 7.5,
+          "max": 50.0,
+          "pct": 15.0,
+          "band": "Critical",
+          "feedback": "Critical (15.0% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 25.0/100. Strongest domain: DBMS (35.0%). Focus area: Pseudocode (15.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT025",
+      "name": "Prakash p",
+      "email": "e23it025@shanmugha.edu.in",
+      "grade": 20.83,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 10.825,
+          "max": 50.0,
+          "pct": 21.6,
+          "band": "Critical",
+          "feedback": "Critical (21.6% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 10.0,
+          "max": 50.0,
+          "pct": 20.0,
+          "band": "Critical",
+          "feedback": "Critical (20.0% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 20.83/100. Strongest domain: DBMS (21.6%). Focus area: Pseudocode (20.0%) \u2014 Critical."
+    },
+    {
+      "id": "E23IT056",
+      "name": "Manjula R",
+      "email": "e23it056@shanmugha.edu.in",
+      "grade": 20.83,
+      "topics": [
+        {
+          "domain": "DBMS",
+          "section": "DBMS",
+          "score": 3.325,
+          "max": 50.0,
+          "pct": 6.7,
+          "band": "Critical",
+          "feedback": "Critical (6.7% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        },
+        {
+          "domain": "Pseudocode",
+          "section": "Pseudocode",
+          "score": 17.5,
+          "max": 50.0,
+          "pct": 35.0,
+          "band": "Critical",
+          "feedback": "Critical (35.0% of 50.0). Significantly below class average. Immediate intervention \u2014 revisit fundamentals and attend remedial sessions."
+        }
+      ],
+      "overall_feedback": "Overall 20.83/100. Strongest domain: Pseudocode (35.0%). Focus area: DBMS (6.7%) \u2014 Critical."
+    }
+  ],
+  "all_students": [
+    {
+      "id": "E23AI031",
+      "name": "Priyadharshini Rangadurai",
+      "email": "e23ai031@shanmugha.edu.in",
+      "grade": 75.83,
+      "scores": {
+        "dbms": 38.325,
+        "pseudocode": 37.5
+      }
+    },
+    {
+      "id": "E23CS016",
+      "name": "Aiswaraya M T",
+      "email": "e23cs016@shanmugha.edu.in",
+      "grade": 75.0,
+      "scores": {
+        "dbms": 37.5,
+        "pseudocode": 37.5
+      }
+    },
+    {
+      "id": "E23IT032",
+      "name": "Madhumitha D",
+      "email": "e23it032@shanmugha.edu.in",
+      "grade": 74.17,
+      "scores": {
+        "dbms": 29.175,
+        "pseudocode": 45.0
+      }
+    },
+    {
+      "id": "E23IT020",
+      "name": "Ariprakash N",
+      "email": "e23it020@shanmugha.edu.in",
+      "grade": 73.33,
+      "scores": {
+        "dbms": 28.325,
+        "pseudocode": 45.0
+      }
+    },
+    {
+      "id": "E23CS003",
+      "name": "Nivetha Somu",
+      "email": "e23cs003@shanmugha.edu.in",
+      "grade": 71.67,
+      "scores": {
+        "dbms": 36.675,
+        "pseudocode": 35.0
+      }
+    },
+    {
+      "id": "E23IT038",
+      "name": "Pragadeeshwaran S",
+      "email": "e23it038@shanmugha.edu.in",
+      "grade": 71.67,
+      "scores": {
+        "dbms": 31.675,
+        "pseudocode": 40.0
+      }
+    },
+    {
+      "id": "E23AI048",
+      "name": "Abinaya K",
+      "email": "e23ai048@shanmugha.edu.in",
+      "grade": 70.83,
+      "scores": {
+        "dbms": 33.325,
+        "pseudocode": 37.5
+      }
+    },
+    {
+      "id": "E23AI002",
+      "name": "Aishwarya S",
+      "email": "e23ai002@shanmugha.edu.in",
+      "grade": 70.0,
+      "scores": {
+        "dbms": 32.5,
+        "pseudocode": 37.5
+      }
+    },
+    {
+      "id": "E23IT059",
+      "name": "Deepa J",
+      "email": "e23it059@shanmugha.edu.in",
+      "grade": 67.5,
+      "scores": {
+        "dbms": 32.5,
+        "pseudocode": 35.0
+      }
+    },
+    {
+      "id": "E23IT048",
+      "name": "Boomika Nallasivam",
+      "email": "e23it048@shanmugha.edu.in",
+      "grade": 66.67,
+      "scores": {
+        "dbms": 26.675,
+        "pseudocode": 40.0
+      }
+    },
+    {
+      "id": "E23AI008",
+      "name": "Karishni M",
+      "email": "e23ai008@shanmugha.edu.in",
+      "grade": 65.0,
+      "scores": {
+        "dbms": 32.5,
+        "pseudocode": 32.5
+      }
+    },
+    {
+      "id": "E23IT052",
+      "name": "Venkatesan K",
+      "email": "e23it052@shanmugha.edu.in",
+      "grade": 65.0,
+      "scores": {
+        "dbms": 22.5,
+        "pseudocode": 42.5
+      }
+    },
+    {
+      "id": "E23CS041",
+      "name": "Rathnasri M",
+      "email": "e23cs041@shanmugha.edu.in",
+      "grade": 64.17,
+      "scores": {
+        "dbms": 31.675,
+        "pseudocode": 32.5
+      }
+    },
+    {
+      "id": "E23AI046",
+      "name": "Dharani Sri R.K",
+      "email": "e23ai046@shanmugha.edu.in",
+      "grade": 64.17,
+      "scores": {
+        "dbms": 31.675,
+        "pseudocode": 32.5
+      }
+    },
+    {
+      "id": "E23IT028",
+      "name": "Nandhak kishore D",
+      "email": "e23it028@shanmugha.edu.in",
+      "grade": 61.67,
+      "scores": {
+        "dbms": 24.175,
+        "pseudocode": 37.5
+      }
+    },
+    {
+      "id": "E23CS035",
+      "name": "Meghasri S",
+      "email": "e23cs035@shanmugha.edu.in",
+      "grade": 60.0,
+      "scores": {
+        "dbms": 30.0,
+        "pseudocode": 30.0
+      }
+    },
+    {
+      "id": "E23AI072",
+      "name": "Santhi Subramanian",
+      "email": "e23ai072@shanmugha.edu.in",
+      "grade": 59.17,
+      "scores": {
+        "dbms": 26.675,
+        "pseudocode": 32.5
+      }
+    },
+    {
+      "id": "E23IT004",
+      "name": "Devasri A",
+      "email": "e23it004@shanmugha.edu.in",
+      "grade": 58.33,
+      "scores": {
+        "dbms": 28.325,
+        "pseudocode": 30.0
+      }
+    },
+    {
+      "id": "E23AI007",
+      "name": "Priyanka Saktheeswaran",
+      "email": "e23ai007@shanmugha.edu.in",
+      "grade": 57.5,
+      "scores": {
+        "dbms": 27.5,
+        "pseudocode": 30.0
+      }
+    },
+    {
+      "id": "E23IT027",
+      "name": "Dharshini Vasu",
+      "email": "e23it027@shanmugha.edu.in",
+      "grade": 55.0,
+      "scores": {
+        "dbms": 35.0,
+        "pseudocode": 20.0
+      }
+    },
+    {
+      "id": "E23CS032",
+      "name": "Gokulnath K",
+      "email": "e23cs032@shanmugha.edu.in",
+      "grade": 54.17,
+      "scores": {
+        "dbms": 36.675,
+        "pseudocode": 17.5
+      }
+    },
+    {
+      "id": "E23CS053",
+      "name": "Sulochanadevi A",
+      "email": "e23cs053@shanmugha.edu.in",
+      "grade": 49.17,
+      "scores": {
+        "dbms": 21.675,
+        "pseudocode": 27.5
+      }
+    },
+    {
+      "id": "E23AI012",
+      "name": "Dharshana Ganesan",
+      "email": "e23ai012@shanmugha.edu.in",
+      "grade": 49.17,
+      "scores": {
+        "dbms": 21.675,
+        "pseudocode": 27.5
+      }
+    },
+    {
+      "id": "E23IT034",
+      "name": "Divya Dharshini J",
+      "email": "e23it034@shanmugha.edu.in",
+      "grade": 46.67,
+      "scores": {
+        "dbms": 21.675,
+        "pseudocode": 25.0
+      }
+    },
+    {
+      "id": "E23IT010",
+      "name": "Thavimathi JP",
+      "email": "e23it010@shanmugha.edu.in",
+      "grade": 46.67,
+      "scores": {
+        "dbms": 21.675,
+        "pseudocode": 25.0
+      }
+    },
+    {
+      "id": "E23AI030",
+      "name": "Durga G",
+      "email": "e23ai030@shanmugha.edu.in",
+      "grade": 45.83,
+      "scores": {
+        "dbms": 18.325,
+        "pseudocode": 27.5
+      }
+    },
+    {
+      "id": "E23CS001",
+      "name": "Pirravina DR",
+      "email": "e23cs001@shanmugha.edu.in",
+      "grade": 45.0,
+      "scores": {
+        "dbms": 35.0,
+        "pseudocode": 10.0
+      }
+    },
+    {
+      "id": "E23IT001",
+      "name": "Varshini M",
+      "email": "e23it001@shanmugha.edu.in",
+      "grade": 44.17,
+      "scores": {
+        "dbms": 24.175,
+        "pseudocode": 20.0
+      }
+    },
+    {
+      "id": "E23AI045",
+      "name": "Vishal Murugavel",
+      "email": "e23ai045@shanmugha.edu.in",
+      "grade": 42.5,
+      "scores": {
+        "dbms": 25.0,
+        "pseudocode": 17.5
+      }
+    },
+    {
+      "id": "E23CS026",
+      "name": "Vinothika M",
+      "email": "e23cs026@shanmugha.edu.in",
+      "grade": 41.67,
+      "scores": {
+        "dbms": 11.675,
+        "pseudocode": 30.0
+      }
+    },
+    {
+      "id": "E23AI064",
+      "name": "Thavin G P",
+      "email": "e23ai064@shanmugha.edu.in",
+      "grade": 40.83,
+      "scores": {
+        "dbms": 20.825,
+        "pseudocode": 20.0
+      }
+    },
+    {
+      "id": "E23IT030",
+      "name": "Meenakshi N",
+      "email": "e23it030@shanmugha.edu.in",
+      "grade": 40.83,
+      "scores": {
+        "dbms": 15.825,
+        "pseudocode": 25.0
+      }
+    },
+    {
+      "id": "E23AI010",
+      "name": "Vinothini S",
+      "email": "e23ai010@shanmugha.edu.in",
+      "grade": 40.0,
+      "scores": {
+        "dbms": 20.0,
+        "pseudocode": 20.0
+      }
+    },
+    {
+      "id": "E23CS021",
+      "name": "sanjay v",
+      "email": "e23cs021@shanmugha.edu.in",
+      "grade": 39.17,
+      "scores": {
+        "dbms": 26.675,
+        "pseudocode": 12.5
+      }
+    },
+    {
+      "id": "E23IT055",
+      "name": "SHARMITHA BALAKUMAR",
+      "email": "e23it055@shanmugha.edu.in",
+      "grade": 38.33,
+      "scores": {
+        "dbms": 23.325,
+        "pseudocode": 15.0
+      }
+    },
+    {
+      "id": "E23CS010",
+      "name": "Aswinraj D",
+      "email": "e23cs010@shanmugha.edu.in",
+      "grade": 38.33,
+      "scores": {
+        "dbms": 23.325,
+        "pseudocode": 15.0
+      }
+    },
+    {
+      "id": "E23AI017",
+      "name": "Gowtham G",
+      "email": "e23ai017@shanmugha.edu.in",
+      "grade": 37.5,
+      "scores": {
+        "dbms": 22.5,
+        "pseudocode": 15.0
+      }
+    },
+    {
+      "id": "E23CS063",
+      "name": "Harshit K",
+      "email": "e23cs063@shanmugha.edu.in",
+      "grade": 37.5,
+      "scores": {
+        "dbms": 22.5,
+        "pseudocode": 15.0
+      }
+    },
+    {
+      "id": "E23AI073",
+      "name": "Pachiyammal D",
+      "email": "e23ai073@shanmugha.edu.in",
+      "grade": 37.5,
+      "scores": {
+        "dbms": 20.0,
+        "pseudocode": 17.5
+      }
+    },
+    {
+      "id": "E23CS040",
+      "name": "Maickelraj S",
+      "email": "e23cs040@shanmugha.edu.in",
+      "grade": 37.5,
+      "scores": {
+        "dbms": 22.5,
+        "pseudocode": 15.0
+      }
+    },
+    {
+      "id": "Kalaiarasu",
+      "name": "Kalaiarasu Murugesan",
+      "email": "e23cso48@shanmugha.edu.in",
+      "grade": 35.83,
+      "scores": {
+        "dbms": 20.825,
+        "pseudocode": 15.0
+      }
+    },
+    {
+      "id": "E23AI025",
+      "name": "Hari E",
+      "email": "e23ai025@shanmugha.edu.in",
+      "grade": 35.83,
+      "scores": {
+        "dbms": 23.325,
+        "pseudocode": 12.5
+      }
+    },
+    {
+      "id": "E23CS039",
+      "name": "Rasindra Venkatachalam",
+      "email": "e23cs039@shanmugha.edu.in",
+      "grade": 35.0,
+      "scores": {
+        "dbms": 22.5,
+        "pseudocode": 12.5
+      }
+    },
+    {
+      "id": "E23AI033",
+      "name": "Pravin K",
+      "email": "e23ai033@shanmugha.edu.in",
+      "grade": 35.0,
+      "scores": {
+        "dbms": 20.0,
+        "pseudocode": 15.0
+      }
+    },
+    {
+      "id": "E23CS013",
+      "name": "Padmadharshini K",
+      "email": "e23cs013@shanmugha.edu.in",
+      "grade": 35.0,
+      "scores": {
+        "dbms": 17.5,
+        "pseudocode": 17.5
+      }
+    },
+    {
+      "id": "E23CS027",
+      "name": "Dhanushya M",
+      "email": "e23cs027@shanmugha.edu.in",
+      "grade": 34.17,
+      "scores": {
+        "dbms": 14.175,
+        "pseudocode": 20.0
+      }
+    },
+    {
+      "id": "Abhiman Kumar Jha",
+      "name": "Abhiman Kumar Jha G",
+      "email": "abhimankumarg@gmail.com",
+      "grade": 34.17,
+      "scores": {
+        "dbms": 14.175,
+        "pseudocode": 20.0
+      }
+    },
+    {
+      "id": "E23AI020",
+      "name": "Dharunkumar S",
+      "email": "e23ai020@shanmugha.edu.in",
+      "grade": 33.33,
+      "scores": {
+        "dbms": 25.825,
+        "pseudocode": 7.5
+      }
+    },
+    {
+      "id": "E23IT023",
+      "name": "Kaarthi S",
+      "email": "e23it023@shanmugha.edu.in",
+      "grade": 32.5,
+      "scores": {
+        "dbms": 15.0,
+        "pseudocode": 17.5
+      }
+    },
+    {
+      "id": "E23CS019",
+      "name": "Janani R S",
+      "email": "e23cs019@shanmugha.edu.in",
+      "grade": 31.67,
+      "scores": {
+        "dbms": 16.675,
+        "pseudocode": 15.0
+      }
+    },
+    {
+      "id": "E23IT024",
+      "name": "Cibiarasi Ramesh",
+      "email": "e23it024@shanmugha.edu.in",
+      "grade": 30.83,
+      "scores": {
+        "dbms": 8.325,
+        "pseudocode": 22.5
+      }
+    },
+    {
+      "id": "mohammed",
+      "name": "mohammed farshin",
+      "email": "farshinmangalath@gmail.com",
+      "grade": 30.83,
+      "scores": {
+        "dbms": 13.325,
+        "pseudocode": 17.5
+      }
+    },
+    {
+      "id": "E23CS015",
+      "name": "Haridevi J",
+      "email": "e23cs015@shanmugha.edu.in",
+      "grade": 30.0,
+      "scores": {
+        "dbms": 15.0,
+        "pseudocode": 15.0
+      }
+    },
+    {
+      "id": "E23CS042",
+      "name": "Ajmal P",
+      "email": "e23cs042@shanmugha.edu.in",
+      "grade": 29.17,
+      "scores": {
+        "dbms": 16.675,
+        "pseudocode": 12.5
+      }
+    },
+    {
+      "id": "E23CS074",
+      "name": "Manisha M",
+      "email": "e23cs074@shanmugha.edu.in",
+      "grade": 25.83,
+      "scores": {
+        "dbms": 13.325,
+        "pseudocode": 12.5
+      }
+    },
+    {
+      "id": "E23AI036",
+      "name": "fathima jinan",
+      "email": "e23ai036@shanmugha.edu.in",
+      "grade": 25.0,
+      "scores": {
+        "dbms": 17.5,
+        "pseudocode": 7.5
+      }
+    },
+    {
+      "id": "E23IT025",
+      "name": "Prakash p",
+      "email": "e23it025@shanmugha.edu.in",
+      "grade": 20.83,
+      "scores": {
+        "dbms": 10.825,
+        "pseudocode": 10.0
+      }
+    },
+    {
+      "id": "E23IT056",
+      "name": "Manjula R",
+      "email": "e23it056@shanmugha.edu.in",
+      "grade": 20.83,
+      "scores": {
+        "dbms": 3.325,
+        "pseudocode": 17.5
+      }
+    }
+  ]
+}

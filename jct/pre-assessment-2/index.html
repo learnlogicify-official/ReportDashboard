@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>JCT Pre Assessment — Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+:root {
+  --brand: #304FFE;
+  --brand-dark: #1a2fd4;
+  --brand-mid: #3B44F6;
+  --brand-light: #5b6eff;
+  --brand-soft: #e8ecff;
+  --bg: #f4f6ff;
+  --surface: #ffffff;
+  --surface2: #f8f9ff;
+  --border: #dde3ff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --accent: var(--brand);
+  --accent-soft: var(--brand-soft);
+  --green: #059669;
+  --green-soft: #ecfdf5;
+  --amber: #d97706;
+  --amber-soft: #fffbeb;
+  --red: #dc2626;
+  --red-soft: #fef2f2;
+  --radius: 12px;
+  --shadow: 0 1px 3px rgba(48,79,254,.06), 0 4px 16px rgba(48,79,254,.05);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'DM Sans', system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.55; min-height: 100vh; }
+.mono { font-family: 'JetBrains Mono', monospace; font-size: 0.85em; }
+.logo-bar { background: var(--brand); padding: 20px 32px; display: flex; align-items: center; justify-content: center; }
+.logo-bar a { display: flex; align-items: center; justify-content: center; text-decoration: none; }
+.logo-bar img { height: 72px; width: auto; display: block; max-width: min(520px, 90vw); object-fit: contain; }
+.header { background: linear-gradient(135deg, var(--brand-dark) 0%, var(--brand) 45%, var(--brand-light) 100%); color: #fff; padding: 24px 32px 0; }
+.header-inner { max-width: 1280px; margin: 0 auto; }
+.header h1 { font-size: 1.65rem; font-weight: 700; letter-spacing: -0.02em; }
+.header .college { opacity: .92; font-size: 0.95rem; margin-top: 4px; }
+.header .meta { opacity: .88; font-size: 0.9rem; margin-top: 10px; }
+.header .meta span { margin-right: 16px; }
+.nav { max-width: 1280px; margin: 20px auto 0; display: flex; gap: 4px; flex-wrap: wrap; background: rgba(255,255,255,.14); border-radius: 10px; padding: 4px; width: fit-content; }
+.nav button { background: transparent; border: none; color: rgba(255,255,255,.8); padding: 10px 18px; border-radius: 8px; cursor: pointer; font-family: inherit; font-size: 0.875rem; font-weight: 500; transition: all .2s; }
+.nav button:hover { color: #fff; background: rgba(255,255,255,.12); }
+.nav button.active { background: #fff; color: var(--brand); }
+.main { max-width: 1280px; margin: 0 auto; padding: 24px 32px 48px; }
+.panel { display: none; animation: fadeIn .3s ease; }
+.panel.active { display: block; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(155px, 1fr)); gap: 14px; margin-bottom: 24px; }
+.kpi { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 20px; box-shadow: var(--shadow); }
+.kpi .val { font-size: 1.75rem; font-weight: 700; letter-spacing: -0.03em; color: var(--accent); }
+.kpi .val.green { color: var(--green); }
+.kpi .val.amber { color: var(--amber); }
+.kpi .val.red { color: var(--red); }
+.kpi .lbl { font-size: 0.78rem; color: var(--muted); margin-top: 4px; font-weight: 500; }
+.kpi .sub { font-size: 0.72rem; color: var(--muted); margin-top: 2px; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px 24px; box-shadow: var(--shadow); margin-bottom: 20px; }
+.card h2 { font-size: 1rem; font-weight: 600; margin-bottom: 4px; }
+.card .desc { font-size: 0.8rem; color: var(--muted); margin-bottom: 16px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+@media (max-width: 900px) { .grid2, .grid3 { grid-template-columns: 1fr; } }
+.insight-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin-bottom: 24px; }
+.insight { border-radius: var(--radius); padding: 16px 18px; border: 1px solid var(--border); font-size: 0.875rem; }
+.insight.info { background: var(--accent-soft); border-color: #b8c4ff; }
+.insight.warn { background: var(--amber-soft); border-color: #fde68a; }
+.insight.danger { background: var(--red-soft); border-color: #fecaca; }
+.insight.success { background: var(--green-soft); border-color: #a7f3d0; }
+.insight strong { display: block; margin-bottom: 4px; font-size: 0.8rem; text-transform: uppercase; letter-spacing: .04em; }
+.dept-card { background: var(--surface2); border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
+.dept-card .badge { display: inline-block; background: var(--accent); color: #fff; font-weight: 700; font-size: 0.75rem; padding: 4px 10px; border-radius: 6px; margin-bottom: 10px; }
+.dept-card .row { display: flex; justify-content: space-between; font-size: 0.82rem; padding: 4px 0; border-bottom: 1px solid var(--border); }
+.dept-card .row:last-child { border: none; }
+.dept-card .row span:last-child { font-weight: 600; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
+th { text-align: left; padding: 10px 12px; color: var(--muted); font-weight: 600; font-size: 0.72rem; text-transform: uppercase; letter-spacing: .04em; border-bottom: 2px solid var(--border); background: var(--surface2); }
+td { padding: 10px 12px; border-bottom: 1px solid var(--border); }
+tr:hover td { background: var(--surface2); }
+.badge-pill { display: inline-block; padding: 2px 8px; border-radius: 99px; font-size: 0.7rem; font-weight: 600; background: var(--accent-soft); color: var(--accent); }
+.score-high { color: var(--green); font-weight: 700; }
+.score-low { color: var(--red); font-weight: 700; }
+.search { width: 100%; max-width: 320px; padding: 10px 14px; border: 1px solid var(--border); border-radius: 8px; font-family: inherit; margin-bottom: 14px; font-size: 0.875rem; }
+.chart-box { position: relative; height: 280px; }
+.chart-box.sm { height: 220px; }
+.chart-box.lg { height: 320px; }
+.funnel { display: flex; flex-direction: column; gap: 8px; }
+.funnel-row { display: flex; align-items: center; gap: 12px; }
+.funnel-label { width: 110px; font-size: 0.8rem; font-weight: 600; text-align: right; color: var(--muted); }
+.funnel-bar-wrap { flex: 1; height: 32px; background: var(--surface2); border-radius: 6px; overflow: hidden; }
+.funnel-bar { height: 100%; border-radius: 6px; display: flex; align-items: center; padding-left: 10px; font-size: 0.75rem; font-weight: 600; color: #fff; min-width: 40px; }
+.funnel-pct { width: 48px; font-size: 0.8rem; font-weight: 600; color: var(--muted); }
+footer { text-align: center; padding: 32px 24px; color: var(--muted); font-size: 0.8rem; background: var(--surface); border-top: 1px solid var(--border); }
+footer .footer-logo { height: 56px; width: auto; margin-bottom: 12px; display: inline-block; max-width: 320px; }
+footer a { color: var(--brand); font-weight: 600; text-decoration: none; }
+footer a:hover { text-decoration: underline; }
+@media (max-width: 600px) {
+  .logo-bar { padding: 16px 20px; }
+  .logo-bar img { height: 52px; }
+}
+</style>
+</head>
+<body>
+
+<div class="logo-bar">
+  <a href="https://learnlogicify.com" target="_blank" rel="noopener noreferrer" aria-label="LearnLogicify">
+    <img src="/assets/learnlogicify-logo.png" alt="LearnLogicify"/>
+  </a>
+</div>
+<header class="header">
+  <div class="header-inner">
+    <h1 id="page-title">JCT Pre Assessment</h1>
+    <p class="college" id="college-name"></p>
+    <p class="meta" id="meta-line"></p>
+    <nav class="nav" id="nav">
+      <button class="active" data-panel="overview">Overview</button>
+      <button data-panel="topics">Topic Analysis</button>
+      <button data-panel="departments">Departments</button>
+      <button data-panel="students">Students</button>
+      <button data-panel="insights">Insights & Actions</button>
+    </nav>
+  </div>
+</header>
+
+<main class="main">
+<section class="panel active" id="overview">
+  <div class="kpi-grid" id="kpi-overview"></div>
+  <div class="insight-grid" id="insight-cards"></div>
+  <div class="grid2">
+    <div class="card"><h2>Participation</h2><p class="desc" id="participation-desc"></p><div class="chart-box sm"><canvas id="chartStatus"></canvas></div></div>
+    <div class="card"><h2>Performance bands</h2><p class="desc">Distribution among completed students</p><div class="chart-box sm"><canvas id="chartBands"></canvas></div></div>
+  </div>
+  <div class="card"><h2>Score distribution</h2><p class="desc" id="grade-desc"></p><div class="chart-box"><canvas id="chartGrades"></canvas></div></div>
+  <div class="grid2">
+    <div class="card"><h2>Score vs time spent</h2><p class="desc">Each dot = one student · color = topic spread %</p><div class="chart-box lg"><canvas id="chartScatter"></canvas></div></div>
+    <div class="card"><h2>Score threshold funnel</h2><p class="desc">% of finishers reaching each minimum score</p><div id="funnel"></div></div>
+  </div>
+</section>
+
+<section class="panel" id="topics">
+  <div class="kpi-grid" id="kpi-topics"></div>
+  <div class="grid2">
+    <div class="card"><h2>Topic mastery comparison</h2><p class="desc">Class average score per topic (scaled to each topic max)</p><div class="chart-box sm"><canvas id="chartTopicAvg"></canvas></div></div>
+    <div class="card"><h2>Strongest topic per student</h2><p class="desc">Count of students whose highest % score was in each topic</p><div class="chart-box sm"><canvas id="chartTopicWin"></canvas></div></div>
+  </div>
+  <div class="grid2" id="topic-dist-grid"></div>
+</section>
+
+<section class="panel" id="departments">
+  <div class="card"><h2>Department comparison</h2><p class="desc">Average scores by engineering department</p><div class="chart-box lg"><canvas id="chartDepts"></canvas></div></div>
+  <div class="grid3" id="dept-cards"></div>
+  <div class="grid2">
+    <div class="card"><h2>Avg score by time bucket</h2><p class="desc">Does longer time = better score?</p><div class="chart-box sm"><canvas id="chartDurPerf"></canvas></div></div>
+    <div class="card"><h2>Performance by start hour</h2><p class="desc">Performance by hour of test start</p><div class="chart-box sm"><canvas id="chartHour"></canvas></div></div>
+  </div>
+</section>
+
+<section class="panel" id="students">
+  <div class="card">
+    <h2>Top 15 performers</h2>
+    <input type="text" class="search" id="searchTop" placeholder="Search name or student ID…"/>
+    <div class="table-wrap"><table id="tableTop"><thead><tr id="table-head"></tr></thead><tbody></tbody></table></div>
+  </div>
+  <div class="card">
+    <h2>Students needing intervention (bottom 15)</h2>
+    <div class="table-wrap"><table id="tableBottom"><thead><tr id="table-head2"></tr></thead><tbody></tbody></table></div>
+  </div>
+  <div class="card" id="watch-card" style="display:none">
+    <h2>Topic imbalance alerts</h2>
+    <p class="desc">Large gap between strongest and weakest topic — needs targeted practice</p>
+    <div class="table-wrap"><table id="tableWatch"><thead><tr id="watch-head"></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<section class="panel" id="insights">
+  <div class="insight-grid" id="action-insights"></div>
+  <div class="card"><h2>Diagnostic flags</h2><div class="kpi-grid" id="flags-kpi"></div></div>
+  <div class="card"><h2>Statistical summary</h2><div class="table-wrap"><table id="stats-table"><tbody></tbody></table></div></div>
+</section>
+</main>
+<footer id="footer"></footer>
+
+<script>
+const D = {"meta": {"college": "JCT College of Engineering and Technology", "title": "JCT Pre Assessment 2", "assessment": "Course Pre Assessment 2", "date": "12 June 2026", "grade_max": 100, "topics": [{"key": "eng", "col": "English Ability /10.00", "name": "English Ability", "short": "ENG", "max": 10}, {"key": "pseudo", "col": "Pseudocode /30.00", "name": "Pseudocode", "short": "PSD", "max": 30}, {"key": "coding", "col": "Coding /60.00", "name": "Coding", "short": "COD", "max": 60}], "topics_line": "English Ability (10) · Pseudocode (30) · Coding (60)", "source_file": "JCT Assessment Course-Pre Assessment 2.xlsx"}, "summary": {"total": 240, "finished": 240, "not_attempted": 0, "completion_rate": 100.0, "grade_mean": 17.61, "grade_median": 14.0, "grade_std": 13.25, "grade_max": 90.0, "grade_min": 3.0, "topic_means": {"eng": 3.99, "pseudo": 11.23, "coding": 2.39}, "topic_pcts": {"eng": 39.9, "pseudo": 37.4, "coding": 4.0}, "duration_mean": 68.0, "duration_median": 69.0, "corr_grade_dur": -0.101, "q25": 10.0, "q75": 19.0, "pass_60": 7, "pass_80": 1}, "bands": {"Critical": 233, "Average": 5, "Excellent": 1, "Below Average": 1}, "band_order": ["Excellent", "Good", "Average", "Below Average", "Critical"], "band_colors": {"Excellent": "#22c55e", "Good": "#3b82f6", "Average": "#94a3b8", "Below Average": "#f59e0b", "Critical": "#ef4444"}, "thresholds": [{"threshold": 50.0, "pct": 50, "count": 11, "rate": 4.6}, {"threshold": 60.0, "pct": 60, "count": 7, "rate": 2.9}, {"threshold": 70.0, "pct": 70, "count": 6, "rate": 2.5}, {"threshold": 80.0, "pct": 80, "count": 1, "rate": 0.4}, {"threshold": 90.0, "pct": 90, "count": 1, "rate": 0.4}], "status": [{"label": "Completed", "value": 240}, {"label": "Not Attempted", "value": 0}], "grade_hist": {"90": 1, "76": 1, "74": 2, "72": 1, "71": 1, "61": 1, "59": 2, "58": 1, "53": 1, "48": 2, "39": 1, "34": 1, "33": 1, "32": 1, "31": 3, "30": 3, "29": 1, "28": 2, "27": 4, "26": 3, "25": 2, "24": 3, "23": 5, "22": 5, "21": 3, "20": 5, "19": 12, "18": 6, "17": 10, "16": 13, "15": 14, "14": 16, "13": 20, "12": 18, "11": 14, "10": 15, "9": 21, "8": 12, "7": 1, "6": 5, "5": 5, "4": 1, "3": 1}, "topic_dists": {"eng": {"0": 10, "1": 24, "2": 32, "3": 47, "4": 35, "5": 35, "6": 15, "7": 21, "8": 12, "9": 9, "10": 0}, "pseudo": {"0": 0, "1": 1, "2": 1, "3": 0, "4": 7, "5": 9, "6": 21, "7": 20, "8": 25, "9": 22, "10": 19, "11": 21, "12": 20, "13": 9, "14": 11, "15": 13, "16": 4, "17": 5, "18": 4, "19": 4, "20": 7, "21": 3, "22": 3, "23": 4, "24": 4, "25": 3, "26": 0, "27": 0, "28": 0, "29": 0, "30": 0}, "coding": {"0": 226, "1": 0, "2": 0, "3": 0, "4": 0, "5": 0, "6": 0, "7": 0, "8": 0, "9": 0, "10": 0, "11": 0, "12": 0, "13": 0, "14": 0, "15": 0, "16": 0, "17": 0, "18": 0, "19": 0, "20": 0, "21": 0, "22": 0, "23": 0, "24": 0, "25": 0, "26": 0, "27": 3, "28": 0, "29": 0, "30": 5, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 1, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 3, "58": 0, "59": 0, "60": 2}}, "topic_winners": {"eng": 6, "pseudo": 220, "coding": 14}, "dur_performance": [{"dur_bucket": "20-40 min", "avg_grade": 21.33, "count": 24}, {"dur_bucket": "40-60 min", "avg_grade": 18.29, "count": 49}, {"dur_bucket": "60-80 min", "avg_grade": 17.54, "count": 74}, {"dur_bucket": "80+ min", "avg_grade": 16.12, "count": 86}, {"dur_bucket": "<20 min", "avg_grade": 19.29, "count": 7}], "hour_performance": [{"hour": 10, "count": 217, "avg": 17.93}, {"hour": 11, "count": 23, "avg": 14.65}], "departments": [{"dept": "Artificial Intelligence and Data Science", "short": "AI & DS", "enrolled": 68, "finished": 68, "not_attempted": 0, "attempt_rate": 100.0, "avg_grade": 14.34, "median_dur": 82.5, "avg_eng": 3.5, "avg_pseudo": 9.96, "avg_coding": 0.88}, {"dept": "Computer Science and Business Systems", "short": "CSBS", "enrolled": 31, "finished": 31, "not_attempted": 0, "attempt_rate": 100.0, "avg_grade": 12.77, "median_dur": 75.0, "avg_eng": 3.16, "avg_pseudo": 9.61, "avg_coding": 0.0}, {"dept": "Computer Science and Engineering", "short": "CSE", "enrolled": 77, "finished": 77, "not_attempted": 0, "attempt_rate": 100.0, "avg_grade": 22.53, "median_dur": 65.0, "avg_eng": 4.9, "avg_pseudo": 12.81, "avg_coding": 4.83}, {"dept": "Electrical and Electronics Engineering", "short": "EEE", "enrolled": 32, "finished": 32, "not_attempted": 0, "attempt_rate": 100.0, "avg_grade": 20.72, "median_dur": 63.5, "avg_eng": 4.41, "avg_pseudo": 12.75, "avg_coding": 3.56}, {"dept": "Electronics and Communication Engineering", "short": "ECE", "enrolled": 32, "finished": 32, "not_attempted": 0, "attempt_rate": 100.0, "avg_grade": 14.31, "median_dur": 63.0, "avg_eng": 3.25, "avg_pseudo": 10.22, "avg_coding": 0.84}], "top15": [{"id": "720923104008", "name": "AKASH S", "dept": "CSE", "grade": 90.0, "scores": {"eng": 8.0, "pseudo": 25.0, "coding": 57.0}, "duration": "29 mins 5 secs"}, {"id": "720923104071", "name": "Prithika M", "dept": "CSE", "grade": 76.0, "scores": {"eng": 7.0, "pseudo": 9.0, "coding": 60.0}, "duration": "1 hour 39 mins"}, {"id": "720923104051", "name": "MARUTHA VALAVAN P", "dept": "CSE", "grade": 74.0, "scores": {"eng": 9.0, "pseudo": 14.0, "coding": 51.0}, "duration": "51 mins 43 secs"}, {"id": "720923243085", "name": "VASUDEVAN G", "dept": "AI & DS", "grade": 74.0, "scores": {"eng": 6.0, "pseudo": 8.0, "coding": 60.0}, "duration": "1 hour 15 mins"}, {"id": "720923104068", "name": "Naresh", "dept": "CSE", "grade": 72.0, "scores": {"eng": 5.0, "pseudo": 10.0, "coding": 57.0}, "duration": "1 hour 24 mins"}, {"id": "720923105001", "name": "Ajay Kumar A", "dept": "EEE", "grade": 71.0, "scores": {"eng": 8.0, "pseudo": 6.0, "coding": 57.0}, "duration": "1 hour 8 mins"}, {"id": "720923105005", "name": "Arunkumar P", "dept": "EEE", "grade": 61.0, "scores": {"eng": 9.0, "pseudo": 25.0, "coding": 27.0}, "duration": "40 mins 36 secs"}, {"id": "720923104017", "name": "Ayyanathan S", "dept": "CSE", "grade": 59.0, "scores": {"eng": 8.0, "pseudo": 24.0, "coding": 27.0}, "duration": "1 hour 19 mins"}, {"id": "720923104019", "name": "Balasubramaniyan.s", "dept": "CSE", "grade": 59.0, "scores": {"eng": 8.0, "pseudo": 21.0, "coding": 30.0}, "duration": "31 mins 3 secs"}, {"id": "720923105036", "name": "Visvanath S", "dept": "EEE", "grade": 58.0, "scores": {"eng": 7.0, "pseudo": 21.0, "coding": 30.0}, "duration": "41 mins 30 secs"}, {"id": "720923104088", "name": "Shanmugapriya R", "dept": "CSE", "grade": 53.0, "scores": {"eng": 6.0, "pseudo": 17.0, "coding": 30.0}, "duration": "1 hour 3 mins"}, {"id": "720923104007", "name": "Aiswarya ms", "dept": "CSE", "grade": 48.0, "scores": {"eng": 7.0, "pseudo": 11.0, "coding": 30.0}, "duration": "49 mins 43 secs"}, {"id": "720923104026", "name": "Fahad J", "dept": "CSE", "grade": 48.0, "scores": {"eng": 4.0, "pseudo": 14.0, "coding": 30.0}, "duration": "1 hour 15 mins"}, {"id": "720923106018", "name": "JANAPRIYAN C", "dept": "ECE", "grade": 39.0, "scores": {"eng": 3.0, "pseudo": 9.0, "coding": 27.0}, "duration": "50 mins 53 secs"}, {"id": "720923104089", "name": "Sharmi. K", "dept": "CSE", "grade": 34.0, "scores": {"eng": 9.0, "pseudo": 25.0, "coding": 0.0}, "duration": "1 hour 12 mins"}], "bottom15": [{"id": "720923243037", "name": "keerthana B", "dept": "AI & DS", "grade": 3.0, "scores": {"eng": 1.0, "pseudo": 2.0, "coding": 0.0}, "duration": "1 hour 42 mins"}, {"id": "720923104067", "name": "MUTHAMIZHAN M", "dept": "CSE", "grade": 4.0, "scores": {"eng": 0.0, "pseudo": 4.0, "coding": 0.0}, "duration": "30 mins 25 secs"}, {"id": "720923104001", "name": "Aathithya.s", "dept": "CSE", "grade": 5.0, "scores": {"eng": 1.0, "pseudo": 4.0, "coding": 0.0}, "duration": "1 hour 31 mins"}, {"id": "720923104079", "name": "Ruksana k", "dept": "CSE", "grade": 5.0, "scores": {"eng": 0.0, "pseudo": 5.0, "coding": 0.0}, "duration": "48 mins 50 secs"}, {"id": "720923106009", "name": "BENSHIJO B S", "dept": "ECE", "grade": 5.0, "scores": {"eng": 4.0, "pseudo": 1.0, "coding": 0.0}, "duration": "23 mins 41 secs"}, {"id": "720923106010", "name": "DEVISRI R", "dept": "ECE", "grade": 5.0, "scores": {"eng": 1.0, "pseudo": 4.0, "coding": 0.0}, "duration": "1 hour 4 mins"}, {"id": "720923106017", "name": "JAISURYA G", "dept": "ECE", "grade": 5.0, "scores": {"eng": 0.0, "pseudo": 5.0, "coding": 0.0}, "duration": "1 hour 4 mins"}, {"id": "720923104105", "name": "Varshini.V", "dept": "CSE", "grade": 6.0, "scores": {"eng": 0.0, "pseudo": 6.0, "coding": 0.0}, "duration": "50 mins 34 secs"}, {"id": "720923104112", "name": "YUVARAJ V", "dept": "CSE", "grade": 6.0, "scores": {"eng": 2.0, "pseudo": 4.0, "coding": 0.0}, "duration": "1 hour 32 mins"}, {"id": "720923105025", "name": "Muhammedanas K P", "dept": "EEE", "grade": 6.0, "scores": {"eng": 1.0, "pseudo": 5.0, "coding": 0.0}, "duration": "48 mins 55 secs"}, {"id": "720923243026", "name": "Harish R", "dept": "AI & DS", "grade": 6.0, "scores": {"eng": 2.0, "pseudo": 4.0, "coding": 0.0}, "duration": "43 mins 17 secs"}, {"id": "720923244040", "name": "NIMISHA.K.S", "dept": "CSBS", "grade": 6.0, "scores": {"eng": 1.0, "pseudo": 5.0, "coding": 0.0}, "duration": "1 hour 15 mins"}, {"id": "720923104302", "name": "Manickaselvam.P", "dept": "CSE", "grade": 7.0, "scores": {"eng": 1.0, "pseudo": 6.0, "coding": 0.0}, "duration": "27 mins 20 secs"}, {"id": "720923105024", "name": "S Monish", "dept": "EEE", "grade": 8.0, "scores": {"eng": 2.0, "pseudo": 6.0, "coding": 0.0}, "duration": "59 mins 24 secs"}, {"id": "720923105035", "name": "Vishnu V", "dept": "EEE", "grade": 8.0, "scores": {"eng": 1.0, "pseudo": 7.0, "coding": 0.0}, "duration": "1 hour 3 mins"}], "scatter": [{"x": 91.0, "y": 5.0, "gap": 13.3}, {"x": 82.0, "y": 20.0, "gap": 50.0}, {"x": 57.9, "y": 29.0, "gap": 90.0}, {"x": 49.7, "y": 48.0, "gap": 33.3}, {"x": 29.1, "y": 90.0, "gap": 15.0}, {"x": 23.2, "y": 28.0, "gap": 80.0}, {"x": 21.4, "y": 23.0, "gap": 80.0}, {"x": 90.0, "y": 9.0, "gap": 30.0}, {"x": 40.6, "y": 33.0, "gap": 90.0}, {"x": 27.7, "y": 14.0, "gap": 36.7}, {"x": 79.0, "y": 59.0, "gap": 35.0}, {"x": 87.0, "y": 17.0, "gap": 60.0}, {"x": 31.1, "y": 59.0, "gap": 30.0}, {"x": 65.0, "y": 12.0, "gap": 33.3}, {"x": 82.0, "y": 16.0, "gap": 60.0}, {"x": 90.0, "y": 25.0, "gap": 70.0}, {"x": 75.0, "y": 48.0, "gap": 10.0}, {"x": 93.0, "y": 13.0, "gap": 40.0}, {"x": 19.8, "y": 14.0, "gap": 50.0}, {"x": 97.0, "y": 13.0, "gap": 33.3}, {"x": 58.3, "y": 23.0, "gap": 70.0}, {"x": 76.0, "y": 11.0, "gap": 30.0}, {"x": 103.0, "y": 20.0, "gap": 60.0}, {"x": 61.0, "y": 9.0, "gap": 30.0}, {"x": 18.1, "y": 27.0, "gap": 80.0}, {"x": 78.0, "y": 13.0, "gap": 40.0}, {"x": 19.5, "y": 30.0, "gap": 76.7}, {"x": 22.7, "y": 14.0, "gap": 40.0}, {"x": 85.0, "y": 13.0, "gap": 40.0}, {"x": 91.0, "y": 13.0, "gap": 60.0}, {"x": 89.0, "y": 13.0, "gap": 70.0}, {"x": 78.0, "y": 11.0, "gap": 40.0}, {"x": 61.0, "y": 13.0, "gap": 33.3}, {"x": 51.7, "y": 74.0, "gap": 43.3}, {"x": 85.0, "y": 16.0, "gap": 50.0}, {"x": 86.0, "y": 17.0, "gap": 50.0}, {"x": 82.0, "y": 20.0, "gap": 70.0}, {"x": 39.4, "y": 10.0, "gap": 40.0}, {"x": 69.0, "y": 16.0, "gap": 43.3}, {"x": 39.0, "y": 27.0, "gap": 70.0}, {"x": 24.2, "y": 30.0, "gap": 76.7}, {"x": 77.0, "y": 11.0, "gap": 30.0}, {"x": 30.4, "y": 4.0, "gap": 13.3}, {"x": 84.0, "y": 72.0, "gap": 61.7}, {"x": 37.4, "y": 20.0, "gap": 80.0}, {"x": 82.0, "y": 21.0, "gap": 60.0}, {"x": 99.0, "y": 76.0, "gap": 70.0}, {"x": 43.8, "y": 13.0, "gap": 50.0}, {"x": 23.9, "y": 25.0, "gap": 73.3}, {"x": 51.6, "y": 9.0, "gap": 26.7}, {"x": 100.0, "y": 12.0, "gap": 30.0}, {"x": 58.2, "y": 19.0, "gap": 60.0}, {"x": 48.8, "y": 21.0, "gap": 60.0}, {"x": 48.8, "y": 5.0, "gap": 16.7}, {"x": 85.0, "y": 20.0, "gap": 60.0}, {"x": 47.3, "y": 26.0, "gap": 70.0}, {"x": 84.0, "y": 16.0, "gap": 50.0}, {"x": 23.1, "y": 31.0, "gap": 90.0}, {"x": 63.0, "y": 53.0, "gap": 10.0}, {"x": 72.0, "y": 34.0, "gap": 90.0}, {"x": 104.0, "y": 18.0, "gap": 50.0}, {"x": 74.0, "y": 17.0, "gap": 46.7}, {"x": 17.3, "y": 32.0, "gap": 90.0}, {"x": 40.5, "y": 11.0, "gap": 30.0}, {"x": 87.0, "y": 15.0, "gap": 40.0}, {"x": 94.0, "y": 12.0, "gap": 30.0}, {"x": 39.4, "y": 15.0, "gap": 70.0}, {"x": 19.0, "y": 9.0, "gap": 26.7}, {"x": 50.6, "y": 6.0, "gap": 20.0}, {"x": 28.2, "y": 28.0, "gap": 73.3}, {"x": 97.0, "y": 19.0, "gap": 50.0}, {"x": 98.0, "y": 15.0, "gap": 50.0}, {"x": 96.0, "y": 15.0, "gap": 70.0}, {"x": 92.0, "y": 6.0, "gap": 20.0}, {"x": 27.3, "y": 7.0, "gap": 20.0}, {"x": 20.8, "y": 12.0, "gap": 33.3}, {"x": 73.0, "y": 15.0, "gap": 40.0}, {"x": 68.0, "y": 71.0, "gap": 75.0}, {"x": 60.0, "y": 13.0, "gap": 40.0}, {"x": 40.6, "y": 61.0, "gap": 45.0}, {"x": 59.2, "y": 14.0, "gap": 40.0}, {"x": 60.0, "y": 11.0, "gap": 33.3}, {"x": 70.0, "y": 31.0, "gap": 80.0}, {"x": 57.8, "y": 24.0, "gap": 63.3}, {"x": 64.0, "y": 26.0, "gap": 70.0}, {"x": 57.5, "y": 12.0, "gap": 40.0}, {"x": 65.0, "y": 22.0, "gap": 80.0}, {"x": 69.0, "y": 23.0, "gap": 66.7}, {"x": 65.0, "y": 23.0, "gap": 80.0}, {"x": 59.4, "y": 8.0, "gap": 20.0}, {"x": 48.9, "y": 6.0, "gap": 16.7}, {"x": 54.9, "y": 31.0, "gap": 80.0}, {"x": 72.0, "y": 27.0, "gap": 90.0}, {"x": 69.0, "y": 10.0, "gap": 30.0}, {"x": 70.0, "y": 22.0, "gap": 56.7}, {"x": 68.0, "y": 19.0, "gap": 80.0}, {"x": 72.0, "y": 14.0, "gap": 50.0}, {"x": 63.0, "y": 8.0, "gap": 23.3}, {"x": 41.5, "y": 58.0, "gap": 20.0}, {"x": 58.4, "y": 19.0, "gap": 50.0}, {"x": 59.2, "y": 15.0, "gap": 43.3}, {"x": 64.0, "y": 10.0, "gap": 26.7}, {"x": 52.0, "y": 30.0, "gap": 76.7}, {"x": 64.0, "y": 11.0, "gap": 50.0}, {"x": 67.0, "y": 8.0, "gap": 30.0}, {"x": 72.0, "y": 8.0, "gap": 23.3}, {"x": 43.8, "y": 9.0, "gap": 30.0}, {"x": 57.4, "y": 10.0, "gap": 26.7}, {"x": 64.0, "y": 9.0, "gap": 30.0}, {"x": 80.0, "y": 14.0, "gap": 50.0}, {"x": 69.0, "y": 19.0, "gap": 50.0}, {"x": 82.0, "y": 16.0, "gap": 40.0}, {"x": 41.6, "y": 11.0, "gap": 50.0}, {"x": 40.4, "y": 9.0, "gap": 23.3}, {"x": 91.0, "y": 16.0, "gap": 40.0}, {"x": 23.7, "y": 5.0, "gap": 40.0}, {"x": 64.0, "y": 5.0, "gap": 13.3}, {"x": 44.7, "y": 8.0, "gap": 30.0}, {"x": 80.0, "y": 14.0, "gap": 40.0}, {"x": 64.0, "y": 5.0, "gap": 16.7}, {"x": 50.9, "y": 39.0, "gap": 15.0}, {"x": 43.6, "y": 13.0, "gap": 36.7}, {"x": 80.0, "y": 19.0, "gap": 50.0}, {"x": 56.7, "y": 10.0, "gap": 30.0}, {"x": 38.0, "y": 8.0, "gap": 23.3}, {"x": 62.0, "y": 14.0, "gap": 36.7}, {"x": 86.0, "y": 14.0, "gap": 43.3}, {"x": 64.0, "y": 19.0, "gap": 70.0}, {"x": 61.0, "y": 15.0, "gap": 43.3}, {"x": 57.3, "y": 22.0, "gap": 66.7}, {"x": 50.0, "y": 10.0, "gap": 40.0}, {"x": 63.0, "y": 12.0, "gap": 33.3}, {"x": 58.9, "y": 8.0, "gap": 26.7}, {"x": 52.7, "y": 12.0, "gap": 30.0}, {"x": 92.0, "y": 21.0, "gap": 53.3}, {"x": 65.0, "y": 16.0, "gap": 40.0}, {"x": 64.0, "y": 27.0, "gap": 70.0}, {"x": 64.0, "y": 22.0, "gap": 70.0}, {"x": 63.0, "y": 12.0, "gap": 40.0}, {"x": 50.8, "y": 13.0, "gap": 33.3}, {"x": 81.0, "y": 10.0, "gap": 30.0}, {"x": 90.0, "y": 13.0, "gap": 50.0}, {"x": 65.0, "y": 9.0, "gap": 30.0}, {"x": 89.0, "y": 13.0, "gap": 50.0}, {"x": 61.0, "y": 10.0, "gap": 30.0}, {"x": 47.0, "y": 18.0, "gap": 50.0}, {"x": 96.0, "y": 10.0, "gap": 30.0}, {"x": 63.0, "y": 14.0, "gap": 50.0}, {"x": 58.0, "y": 9.0, "gap": 30.0}, {"x": 95.0, "y": 13.0, "gap": 36.7}, {"x": 48.2, "y": 11.0, "gap": 50.0}, {"x": 65.0, "y": 16.0, "gap": 60.0}, {"x": 88.0, "y": 10.0, "gap": 30.0}, {"x": 70.0, "y": 10.0, "gap": 30.0}, {"x": 76.0, "y": 18.0, "gap": 70.0}, {"x": 94.0, "y": 9.0, "gap": 30.0}, {"x": 23.8, "y": 19.0, "gap": 50.0}, {"x": 60.0, "y": 9.0, "gap": 30.0}, {"x": 115.0, "y": 17.0, "gap": 50.0}, {"x": 43.3, "y": 6.0, "gap": 20.0}, {"x": 105.0, "y": 13.0, "gap": 36.7}, {"x": 65.0, "y": 12.0, "gap": 40.0}, {"x": 86.0, "y": 12.0, "gap": 33.3}, {"x": 83.0, "y": 12.0, "gap": 30.0}, {"x": 86.0, "y": 14.0, "gap": 40.0}, {"x": 81.0, "y": 13.0, "gap": 43.3}, {"x": 101.0, "y": 11.0, "gap": 30.0}, {"x": 102.0, "y": 3.0, "gap": 10.0}, {"x": 56.8, "y": 9.0, "gap": 26.7}, {"x": 93.0, "y": 22.0, "gap": 56.7}, {"x": 79.0, "y": 12.0, "gap": 30.0}, {"x": 98.0, "y": 9.0, "gap": 23.3}, {"x": 79.0, "y": 11.0, "gap": 30.0}, {"x": 92.0, "y": 15.0, "gap": 40.0}, {"x": 76.0, "y": 17.0, "gap": 50.0}, {"x": 91.0, "y": 14.0, "gap": 40.0}, {"x": 84.0, "y": 8.0, "gap": 40.0}, {"x": 66.0, "y": 14.0, "gap": 36.7}, {"x": 58.0, "y": 9.0, "gap": 26.7}, {"x": 82.0, "y": 8.0, "gap": 40.0}, {"x": 87.0, "y": 16.0, "gap": 40.0}, {"x": 16.2, "y": 13.0, "gap": 36.7}, {"x": 48.3, "y": 11.0, "gap": 33.3}, {"x": 74.0, "y": 15.0, "gap": 40.0}, {"x": 67.0, "y": 13.0, "gap": 50.0}, {"x": 93.0, "y": 15.0, "gap": 40.0}, {"x": 74.0, "y": 12.0, "gap": 50.0}, {"x": 69.0, "y": 17.0, "gap": 60.0}, {"x": 89.0, "y": 17.0, "gap": 53.3}, {"x": 83.0, "y": 16.0, "gap": 50.0}, {"x": 70.0, "y": 13.0, "gap": 80.0}, {"x": 65.0, "y": 19.0, "gap": 90.0}, {"x": 87.0, "y": 14.0, "gap": 50.0}, {"x": 95.0, "y": 15.0, "gap": 40.0}, {"x": 90.0, "y": 18.0, "gap": 50.0}, {"x": 87.0, "y": 11.0, "gap": 30.0}, {"x": 67.0, "y": 14.0, "gap": 40.0}, {"x": 105.0, "y": 19.0, "gap": 50.0}, {"x": 93.0, "y": 12.0, "gap": 33.3}, {"x": 82.0, "y": 15.0, "gap": 50.0}, {"x": 75.0, "y": 74.0, "gap": 73.3}, {"x": 81.0, "y": 24.0, "gap": 60.0}, {"x": 100.0, "y": 18.0, "gap": 46.7}, {"x": 91.0, "y": 9.0, "gap": 23.3}, {"x": 100.0, "y": 26.0, "gap": 66.7}, {"x": 100.0, "y": 19.0, "gap": 50.0}, {"x": 100.0, "y": 11.0, "gap": 40.0}, {"x": 85.0, "y": 18.0, "gap": 56.7}, {"x": 79.0, "y": 9.0, "gap": 30.0}, {"x": 120.0, "y": 12.0, "gap": 30.0}, {"x": 50.0, "y": 9.0, "gap": 30.0}, {"x": 36.4, "y": 9.0, "gap": 26.7}, {"x": 57.5, "y": 17.0, "gap": 46.7}, {"x": 54.6, "y": 10.0, "gap": 33.3}, {"x": 92.0, "y": 10.0, "gap": 50.0}, {"x": 74.0, "y": 12.0, "gap": 50.0}, {"x": 77.0, "y": 15.0, "gap": 40.0}, {"x": 56.1, "y": 10.0, "gap": 30.0}, {"x": 71.0, "y": 11.0, "gap": 50.0}, {"x": 8.0, "y": 10.0, "gap": 40.0}, {"x": 72.0, "y": 9.0, "gap": 40.0}, {"x": 84.0, "y": 13.0, "gap": 36.7}, {"x": 102.0, "y": 17.0, "gap": 46.7}, {"x": 77.0, "y": 17.0, "gap": 50.0}, {"x": 98.0, "y": 23.0, "gap": 63.3}, {"x": 45.3, "y": 8.0, "gap": 20.0}, {"x": 81.0, "y": 15.0, "gap": 40.0}, {"x": 120.0, "y": 24.0, "gap": 70.0}, {"x": 120.0, "y": 19.0, "gap": 53.3}, {"x": 75.0, "y": 6.0, "gap": 16.7}, {"x": 110.0, "y": 8.0, "gap": 26.7}, {"x": 76.0, "y": 12.0, "gap": 30.0}, {"x": 28.8, "y": 9.0, "gap": 26.7}, {"x": 94.0, "y": 14.0, "gap": 40.0}, {"x": 83.0, "y": 12.0, "gap": 50.0}, {"x": 65.0, "y": 8.0, "gap": 23.3}, {"x": 24.1, "y": 9.0, "gap": 23.3}, {"x": 35.8, "y": 16.0, "gap": 60.0}, {"x": 88.0, "y": 16.0, "gap": 40.0}, {"x": 75.0, "y": 16.0, "gap": 40.0}], "watch_list": [{"id": "720923106009", "name": "BENSHIJO B S", "dept": "ECE", "grade": 5.0, "scores": {"eng": 4.0, "pseudo": 1.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923243056", "name": "Poorani P", "dept": "AI & DS", "grade": 8.0, "scores": {"eng": 4.0, "pseudo": 4.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923243062", "name": "Rohanpaul P", "dept": "AI & DS", "grade": 8.0, "scores": {"eng": 4.0, "pseudo": 4.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923244021", "name": "HIBANATH.V.B", "dept": "CSBS", "grade": 9.0, "scores": {"eng": 4.0, "pseudo": 5.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104056", "name": "Mohammed kisham  S", "dept": "CSE", "grade": 10.0, "scores": {"eng": 4.0, "pseudo": 6.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923106037", "name": "RAMANATHAN V", "dept": "ECE", "grade": 10.0, "scores": {"eng": 4.0, "pseudo": 6.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923244020", "name": "HARRIS A", "dept": "CSBS", "grade": 10.0, "scores": {"eng": 4.0, "pseudo": 6.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923244009", "name": "ARUL ROJINI J", "dept": "CSBS", "grade": 10.0, "scores": {"eng": 5.0, "pseudo": 5.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923243014", "name": "Athul S", "dept": "AI & DS", "grade": 11.0, "scores": {"eng": 5.0, "pseudo": 6.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923243091", "name": "Yuvasri RA", "dept": "AI & DS", "grade": 11.0, "scores": {"eng": 4.0, "pseudo": 7.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104045", "name": "G LOKESH", "dept": "CSE", "grade": 11.0, "scores": {"eng": 4.0, "pseudo": 7.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923244016", "name": "FATHIMA NATHA. R", "dept": "CSBS", "grade": 11.0, "scores": {"eng": 5.0, "pseudo": 6.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923105305", "name": "Alana Philipose", "dept": "EEE", "grade": 11.0, "scores": {"eng": 5.0, "pseudo": 6.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923106005", "name": "ARJUN R", "dept": "ECE", "grade": 11.0, "scores": {"eng": 5.0, "pseudo": 6.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923243028", "name": "Haritha B", "dept": "AI & DS", "grade": 12.0, "scores": {"eng": 4.0, "pseudo": 8.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923244010", "name": "ARYA ARAVIND", "dept": "CSBS", "grade": 12.0, "scores": {"eng": 5.0, "pseudo": 7.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923244048", "name": "SAJITHA S", "dept": "CSBS", "grade": 12.0, "scores": {"eng": 5.0, "pseudo": 7.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923105014", "name": "JAGANNATHAN C R", "dept": "EEE", "grade": 12.0, "scores": {"eng": 4.0, "pseudo": 8.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923106053", "name": "VIJAYKESAVAN V", "dept": "ECE", "grade": 12.0, "scores": {"eng": 4.0, "pseudo": 8.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923243070", "name": "Senthamizharasi", "dept": "AI & DS", "grade": 12.0, "scores": {"eng": 5.0, "pseudo": 7.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923243027", "name": "HARISHMA P H", "dept": "AI & DS", "grade": 13.0, "scores": {"eng": 2.0, "pseudo": 11.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923243012", "name": "Athindra C R", "dept": "AI & DS", "grade": 13.0, "scores": {"eng": 2.0, "pseudo": 11.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923104072", "name": "RAJADURAI", "dept": "CSE", "grade": 13.0, "scores": {"eng": 5.0, "pseudo": 8.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923243064", "name": "Reeba M", "dept": "AI & DS", "grade": 13.0, "scores": {"eng": 2.0, "pseudo": 11.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923105002", "name": "Ajin V S", "dept": "EEE", "grade": 13.0, "scores": {"eng": 1.0, "pseudo": 12.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923243068", "name": "S.saranraj", "dept": "AI & DS", "grade": 13.0, "scores": {"eng": 5.0, "pseudo": 8.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923243003", "name": "ADHITHYANANDH N", "dept": "AI & DS", "grade": 13.0, "scores": {"eng": 5.0, "pseudo": 8.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923106019", "name": "JEGANATHAN K", "dept": "ECE", "grade": 13.0, "scores": {"eng": 2.0, "pseudo": 11.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923104027", "name": "Gokila.M", "dept": "CSE", "grade": 13.0, "scores": {"eng": 4.0, "pseudo": 9.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923243001", "name": "Abhishek valsan", "dept": "AI & DS", "grade": 13.0, "scores": {"eng": 5.0, "pseudo": 8.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923243034", "name": "Karieshma B", "dept": "AI & DS", "grade": 13.0, "scores": {"eng": 0.0, "pseudo": 13.0, "coding": 0.0}, "issue": "PSD >> ENG — focus English Ability"}, {"id": "720923104044", "name": "LekaShree V", "dept": "CSE", "grade": 13.0, "scores": {"eng": 7.0, "pseudo": 6.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104043", "name": "Krishna priya D", "dept": "CSE", "grade": 13.0, "scores": {"eng": 6.0, "pseudo": 7.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104042", "name": "Keerthana Ramesh", "dept": "CSE", "grade": 13.0, "scores": {"eng": 4.0, "pseudo": 9.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923244022", "name": "JANANI K", "dept": "CSBS", "grade": 13.0, "scores": {"eng": 2.0, "pseudo": 11.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923104039", "name": "Kajendran.T", "dept": "CSE", "grade": 13.0, "scores": {"eng": 4.0, "pseudo": 9.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923243075", "name": "Shyam S", "dept": "AI & DS", "grade": 13.0, "scores": {"eng": 8.0, "pseudo": 5.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923105006", "name": "Atchaya S", "dept": "EEE", "grade": 14.0, "scores": {"eng": 2.0, "pseudo": 12.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923106014", "name": "GANISH U", "dept": "ECE", "grade": 14.0, "scores": {"eng": 2.0, "pseudo": 12.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923243008", "name": "ANAND M", "dept": "AI & DS", "grade": 14.0, "scores": {"eng": 5.0, "pseudo": 9.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923106033", "name": "PAVITHRA P", "dept": "ECE", "grade": 14.0, "scores": {"eng": 1.0, "pseudo": 13.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923106031", "name": "NIRANJAN M B", "dept": "ECE", "grade": 14.0, "scores": {"eng": 3.0, "pseudo": 11.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923105034", "name": "Srinikumar V", "dept": "EEE", "grade": 14.0, "scores": {"eng": 5.0, "pseudo": 9.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923243059", "name": "PREETHEESWARI M", "dept": "AI & DS", "grade": 14.0, "scores": {"eng": 3.0, "pseudo": 11.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923104015", "name": "Arshad A", "dept": "CSE", "grade": 14.0, "scores": {"eng": 3.0, "pseudo": 11.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923104029", "name": "HARIKRISHNAN M", "dept": "CSE", "grade": 14.0, "scores": {"eng": 5.0, "pseudo": 9.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923243055", "name": "POLISETTY MANIVARDHANGUPTHA", "dept": "AI & DS", "grade": 14.0, "scores": {"eng": 2.0, "pseudo": 12.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923106001", "name": "AFSAL H", "dept": "ECE", "grade": 14.0, "scores": {"eng": 5.0, "pseudo": 9.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104041", "name": "Karthick. S", "dept": "CSE", "grade": 14.0, "scores": {"eng": 4.0, "pseudo": 10.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923244046", "name": "SABARI NATHAN S", "dept": "CSBS", "grade": 14.0, "scores": {"eng": 2.0, "pseudo": 12.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923243081", "name": "Thoufeek S", "dept": "AI & DS", "grade": 14.0, "scores": {"eng": 2.0, "pseudo": 12.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923243033", "name": "Hemanuja R", "dept": "AI & DS", "grade": 14.0, "scores": {"eng": 2.0, "pseudo": 12.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923243077", "name": "Sujitha S G", "dept": "AI & DS", "grade": 14.0, "scores": {"eng": 5.0, "pseudo": 9.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923243052", "name": "K Naveen kumar", "dept": "AI & DS", "grade": 15.0, "scores": {"eng": 3.0, "pseudo": 12.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923244011", "name": "ASWANI KRISHNA", "dept": "CSBS", "grade": 15.0, "scores": {"eng": 4.0, "pseudo": 11.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923106035", "name": "PRAVEENKUMAR M", "dept": "ECE", "grade": 15.0, "scores": {"eng": 2.0, "pseudo": 13.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923243084", "name": "VASANTH A", "dept": "AI & DS", "grade": 15.0, "scores": {"eng": 5.0, "pseudo": 10.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923243078", "name": "Suruthi S", "dept": "AI & DS", "grade": 15.0, "scores": {"eng": 3.0, "pseudo": 12.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923105301", "name": "Agatheeswaran K", "dept": "EEE", "grade": 15.0, "scores": {"eng": 2.0, "pseudo": 13.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923243069", "name": "Sathiyanathan M", "dept": "AI & DS", "grade": 15.0, "scores": {"eng": 4.0, "pseudo": 11.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923243066", "name": "SALEEM D", "dept": "AI & DS", "grade": 15.0, "scores": {"eng": 4.0, "pseudo": 11.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104304", "name": "VINOTH T", "dept": "CSE", "grade": 15.0, "scores": {"eng": 4.0, "pseudo": 11.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104111", "name": ".BYUGESNATHAN", "dept": "CSE", "grade": 15.0, "scores": {"eng": 7.0, "pseudo": 8.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104110", "name": "M Vishali", "dept": "CSE", "grade": 15.0, "scores": {"eng": 5.0, "pseudo": 10.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104102", "name": "Tamilselvan Saravanan", "dept": "CSE", "grade": 15.0, "scores": {"eng": 7.0, "pseudo": 8.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104099", "name": "Susith J", "dept": "CSE", "grade": 15.0, "scores": {"eng": 4.0, "pseudo": 11.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923244031", "name": "MARIMUTHU A", "dept": "CSBS", "grade": 15.0, "scores": {"eng": 3.0, "pseudo": 12.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923244054", "name": "SARATH PRAKASH", "dept": "CSBS", "grade": 16.0, "scores": {"eng": 6.0, "pseudo": 10.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923106008", "name": "ATHISH NAWIN B L", "dept": "ECE", "grade": 16.0, "scores": {"eng": 4.0, "pseudo": 12.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923106045", "name": "SIVARANJANI G", "dept": "ECE", "grade": 16.0, "scores": {"eng": 4.0, "pseudo": 12.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923243073", "name": "Shathana Sri N", "dept": "AI & DS", "grade": 16.0, "scores": {"eng": 5.0, "pseudo": 11.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923243063", "name": "Safa Thasneem S", "dept": "AI & DS", "grade": 16.0, "scores": {"eng": 4.0, "pseudo": 12.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923243017", "name": "S. Balamurugan", "dept": "AI & DS", "grade": 16.0, "scores": {"eng": 6.0, "pseudo": 10.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923244055", "name": "SRISANJAY M", "dept": "CSBS", "grade": 16.0, "scores": {"eng": 4.0, "pseudo": 12.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923106004", "name": "AKSHAY T R", "dept": "ECE", "grade": 16.0, "scores": {"eng": 4.0, "pseudo": 12.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923244056", "name": "THARUNIMA K", "dept": "CSBS", "grade": 16.0, "scores": {"eng": 4.0, "pseudo": 12.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104057", "name": "MOHAN A", "dept": "CSE", "grade": 16.0, "scores": {"eng": 3.0, "pseudo": 13.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923104052", "name": "MASHALINI A", "dept": "CSE", "grade": 16.0, "scores": {"eng": 5.0, "pseudo": 11.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104085", "name": "Sarukesh P R", "dept": "CSE", "grade": 16.0, "scores": {"eng": 5.0, "pseudo": 11.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104024", "name": "Diya D", "dept": "CSE", "grade": 16.0, "scores": {"eng": 6.0, "pseudo": 10.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923243025", "name": "Hari Priya M", "dept": "AI & DS", "grade": 17.0, "scores": {"eng": 5.0, "pseudo": 12.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104091", "name": "Shree.A", "dept": "CSE", "grade": 17.0, "scores": {"eng": 3.0, "pseudo": 14.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923244007", "name": "ANBARASAN M", "dept": "CSBS", "grade": 17.0, "scores": {"eng": 3.0, "pseudo": 14.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923243072", "name": "shahul hameed D", "dept": "AI & DS", "grade": 17.0, "scores": {"eng": 1.0, "pseudo": 16.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923104053", "name": "Mathan M", "dept": "CSE", "grade": 17.0, "scores": {"eng": 2.0, "pseudo": 15.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923244023", "name": "JAYAPRAKASH M", "dept": "CSBS", "grade": 17.0, "scores": {"eng": 3.0, "pseudo": 14.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923243071", "name": "Shahana Shiril s", "dept": "AI & DS", "grade": 17.0, "scores": {"eng": 6.0, "pseudo": 11.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923244028", "name": "KARTHIGA G", "dept": "CSBS", "grade": 17.0, "scores": {"eng": 5.0, "pseudo": 12.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923243053", "name": "NAVIN KUMAR.P", "dept": "AI & DS", "grade": 17.0, "scores": {"eng": 2.0, "pseudo": 15.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923104018", "name": "Balaji k", "dept": "CSE", "grade": 17.0, "scores": {"eng": 6.0, "pseudo": 11.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923243020", "name": "EBBIRAEEM A", "dept": "AI & DS", "grade": 18.0, "scores": {"eng": 7.0, "pseudo": 11.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923243154", "name": "NAZIF MOHAMMED A N", "dept": "AI & DS", "grade": 18.0, "scores": {"eng": 1.0, "pseudo": 17.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923243087", "name": "Vismaya B", "dept": "AI & DS", "grade": 18.0, "scores": {"eng": 4.0, "pseudo": 14.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923243079", "name": "SURYA R", "dept": "AI & DS", "grade": 18.0, "scores": {"eng": 5.0, "pseudo": 13.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923243005", "name": "AJEESH K", "dept": "AI & DS", "grade": 18.0, "scores": {"eng": 5.0, "pseudo": 13.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104090", "name": "Sheak Alaudeen Sameer. M", "dept": "CSE", "grade": 18.0, "scores": {"eng": 3.0, "pseudo": 15.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923106003", "name": "AJAY A", "dept": "ECE", "grade": 19.0, "scores": {"eng": 4.0, "pseudo": 15.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923243023", "name": "HARIKARAN D", "dept": "AI & DS", "grade": 19.0, "scores": {"eng": 5.0, "pseudo": 14.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104077", "name": "Rishika", "dept": "CSE", "grade": 19.0, "scores": {"eng": 6.0, "pseudo": 13.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104108", "name": "VINEETH P", "dept": "CSE", "grade": 19.0, "scores": {"eng": 4.0, "pseudo": 15.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923243082", "name": "Vaishnavi Jayaprakash", "dept": "AI & DS", "grade": 19.0, "scores": {"eng": 4.0, "pseudo": 15.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923243090", "name": "T Yuvashree", "dept": "AI & DS", "grade": 19.0, "scores": {"eng": 4.0, "pseudo": 15.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923106034", "name": "PRAKASH R", "dept": "ECE", "grade": 19.0, "scores": {"eng": 7.0, "pseudo": 12.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923106021", "name": "KAMALESH V R", "dept": "ECE", "grade": 19.0, "scores": {"eng": 4.0, "pseudo": 15.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923244036", "name": "MUHAMMED FADHIL E H", "dept": "CSBS", "grade": 19.0, "scores": {"eng": 3.0, "pseudo": 16.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923105033", "name": "Sridharshini S", "dept": "EEE", "grade": 19.0, "scores": {"eng": 8.0, "pseudo": 11.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923105037", "name": "Yasir Y", "dept": "EEE", "grade": 19.0, "scores": {"eng": 5.0, "pseudo": 14.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923243076", "name": "Sivanesh N", "dept": "AI & DS", "grade": 19.0, "scores": {"eng": 9.0, "pseudo": 10.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104054", "name": "Midhuna R", "dept": "CSE", "grade": 20.0, "scores": {"eng": 7.0, "pseudo": 13.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104081", "name": "Sai Kiran p", "dept": "CSE", "grade": 20.0, "scores": {"eng": 6.0, "pseudo": 14.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104035", "name": "Jeffrin S", "dept": "CSE", "grade": 20.0, "scores": {"eng": 6.0, "pseudo": 14.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104069", "name": "NAVANEETH V", "dept": "CSE", "grade": 20.0, "scores": {"eng": 8.0, "pseudo": 12.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104003", "name": "Abhishek mh", "dept": "CSE", "grade": 20.0, "scores": {"eng": 5.0, "pseudo": 15.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104070", "name": "R POORNA RATHINAM", "dept": "CSE", "grade": 21.0, "scores": {"eng": 6.0, "pseudo": 15.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923106044", "name": "SHASHWAT M", "dept": "ECE", "grade": 21.0, "scores": {"eng": 5.0, "pseudo": 16.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923104078", "name": "Ruthra dharshini . S", "dept": "CSE", "grade": 21.0, "scores": {"eng": 3.0, "pseudo": 18.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923105032", "name": "SRIDHAR C", "dept": "EEE", "grade": 22.0, "scores": {"eng": 5.0, "pseudo": 17.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923243045", "name": "MUHAMMED ASLAM", "dept": "AI & DS", "grade": 22.0, "scores": {"eng": 5.0, "pseudo": 17.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923106051", "name": "THAYALAN T", "dept": "ECE", "grade": 22.0, "scores": {"eng": 7.0, "pseudo": 15.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923106036", "name": "RAGUL S", "dept": "ECE", "grade": 22.0, "scores": {"eng": 2.0, "pseudo": 20.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923105016", "name": "Joel B", "dept": "EEE", "grade": 22.0, "scores": {"eng": 8.0, "pseudo": 14.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104010", "name": "AKSHAY P", "dept": "CSE", "grade": 23.0, "scores": {"eng": 8.0, "pseudo": 15.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923244029", "name": "KARTHIKA P", "dept": "CSBS", "grade": 23.0, "scores": {"eng": 4.0, "pseudo": 19.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923105022", "name": "Manimaaran S", "dept": "EEE", "grade": 23.0, "scores": {"eng": 8.0, "pseudo": 15.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923105019", "name": "Likitha G", "dept": "EEE", "grade": 23.0, "scores": {"eng": 3.0, "pseudo": 20.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923104032", "name": "Imanuvel.A", "dept": "CSE", "grade": 23.0, "scores": {"eng": 7.0, "pseudo": 16.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923243086", "name": "Vishnu Ram H", "dept": "AI & DS", "grade": 24.0, "scores": {"eng": 6.0, "pseudo": 18.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923244033", "name": "MOHAMMED NIHAL. S", "dept": "CSBS", "grade": 24.0, "scores": {"eng": 7.0, "pseudo": 17.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923105010", "name": "Dijo Daison", "dept": "EEE", "grade": 24.0, "scores": {"eng": 5.0, "pseudo": 19.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923104074", "name": "Ranjith.k", "dept": "CSE", "grade": 25.0, "scores": {"eng": 3.0, "pseudo": 22.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923104025", "name": "Elamaran.k", "dept": "CSE", "grade": 25.0, "scores": {"eng": 7.0, "pseudo": 18.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923243089", "name": "YOGESHWAR M", "dept": "AI & DS", "grade": 26.0, "scores": {"eng": 6.0, "pseudo": 20.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923105011", "name": "Esakkimuthu N", "dept": "EEE", "grade": 26.0, "scores": {"eng": 7.0, "pseudo": 19.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104082", "name": "Sandhiya.M", "dept": "CSE", "grade": 26.0, "scores": {"eng": 5.0, "pseudo": 21.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923106048", "name": "SURESH D", "dept": "ECE", "grade": 27.0, "scores": {"eng": 7.0, "pseudo": 20.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923105029", "name": "Ramya M", "dept": "EEE", "grade": 27.0, "scores": {"eng": 9.0, "pseudo": 18.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104038", "name": "Jishnu c", "dept": "CSE", "grade": 27.0, "scores": {"eng": 8.0, "pseudo": 19.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104060", "name": "MUGILAN ABIMAN R", "dept": "CSE", "grade": 27.0, "scores": {"eng": 7.0, "pseudo": 20.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104009", "name": "Akshay k", "dept": "CSE", "grade": 28.0, "scores": {"eng": 8.0, "pseudo": 20.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104107", "name": "Vijayashree . S", "dept": "CSE", "grade": 28.0, "scores": {"eng": 6.0, "pseudo": 22.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923104004", "name": "Abinesh S", "dept": "CSE", "grade": 29.0, "scores": {"eng": 9.0, "pseudo": 20.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104064", "name": "Muhammed Roshan", "dept": "CSE", "grade": 30.0, "scores": {"eng": 7.0, "pseudo": 23.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923105304", "name": "Akhil P J", "dept": "EEE", "grade": 30.0, "scores": {"eng": 7.0, "pseudo": 23.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923104040", "name": "K Akash", "dept": "CSE", "grade": 30.0, "scores": {"eng": 7.0, "pseudo": 23.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923105027", "name": "Nihad N", "dept": "EEE", "grade": 31.0, "scores": {"eng": 7.0, "pseudo": 24.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923105009", "name": "CHANDRU T", "dept": "EEE", "grade": 31.0, "scores": {"eng": 7.0, "pseudo": 24.0, "coding": 0.0}, "issue": "PSD >> COD — focus Coding"}, {"id": "720923104087", "name": "Shabeer  Ali ks", "dept": "CSE", "grade": 31.0, "scores": {"eng": 9.0, "pseudo": 22.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104093", "name": "Jishnu.S", "dept": "CSE", "grade": 32.0, "scores": {"eng": 9.0, "pseudo": 23.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104014", "name": "Anupriya  R", "dept": "CSE", "grade": 33.0, "scores": {"eng": 9.0, "pseudo": 24.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104089", "name": "Sharmi. K", "dept": "CSE", "grade": 34.0, "scores": {"eng": 9.0, "pseudo": 25.0, "coding": 0.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923104017", "name": "Ayyanathan S", "dept": "CSE", "grade": 59.0, "scores": {"eng": 8.0, "pseudo": 24.0, "coding": 27.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923105005", "name": "Arunkumar P", "dept": "EEE", "grade": 61.0, "scores": {"eng": 9.0, "pseudo": 25.0, "coding": 27.0}, "issue": "ENG >> COD — focus Coding"}, {"id": "720923105001", "name": "Ajay Kumar A", "dept": "EEE", "grade": 71.0, "scores": {"eng": 8.0, "pseudo": 6.0, "coding": 57.0}, "issue": "COD >> PSD — focus Pseudocode"}, {"id": "720923104068", "name": "Naresh", "dept": "CSE", "grade": 72.0, "scores": {"eng": 5.0, "pseudo": 10.0, "coding": 57.0}, "issue": "COD >> PSD — focus Pseudocode"}, {"id": "720923243085", "name": "VASUDEVAN G", "dept": "AI & DS", "grade": 74.0, "scores": {"eng": 6.0, "pseudo": 8.0, "coding": 60.0}, "issue": "COD >> PSD — focus Pseudocode"}, {"id": "720923104051", "name": "MARUTHA VALAVAN P", "dept": "CSE", "grade": 74.0, "scores": {"eng": 9.0, "pseudo": 14.0, "coding": 51.0}, "issue": "ENG >> PSD — focus Pseudocode"}, {"id": "720923104071", "name": "Prithika M", "dept": "CSE", "grade": 76.0, "scores": {"eng": 7.0, "pseudo": 9.0, "coding": 60.0}, "issue": "COD >> PSD — focus Pseudocode"}], "flags": {"topic_zero": 226, "zero_topic_short": "COD", "zero_topic_name": "Coding", "rush_attempts": 1, "rush_low": 1, "critical": 233, "topic_imbalance": 157}, "insights": {"stronger_topic": "English Ability", "stronger_mean": 3.99, "stronger_max": 10, "weaker_topic": "Coding", "weaker_mean": 2.39, "weaker_max": 60, "topic_gap_pts": 3.59}};
+const M = D.meta;
+const T = M.topics;
+const GMAX = M.grade_max;
+const s = D.summary;
+const f = D.flags;
+const ins = D.insights;
+
+document.title = M.title + ' — Assessment Dashboard';
+document.getElementById('page-title').textContent = M.title + ' — Assessment Intelligence';
+document.getElementById('college-name').textContent = M.college;
+document.getElementById('meta-line').innerHTML = `<span>${GMAX} marks total</span><span>${M.topics_line}</span><span>${M.date}</span>`;
+document.getElementById('footer').innerHTML = `<img class="footer-logo" src="/assets/learnlogicify-logo.png" alt="LearnLogicify"/><br>${M.college} · ${M.source_file} · Powered by <a href="https://learnlogicify.com" target="_blank" rel="noopener" style="color:inherit">LearnLogicify</a>`;
+document.getElementById('grade-desc').textContent = `Number of students at each total score (out of ${GMAX})`;
+document.getElementById('participation-desc').textContent = `${s.total} enrolled · completion vs non-attempt`;
+
+Chart.defaults.font.family = "'DM Sans', system-ui, sans-serif";
+Chart.defaults.color = '#64748b';
+const colors = ['#304FFE', '#5b6eff', '#8b9aff', '#3B44F6'];
+
+document.querySelectorAll('.nav button').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.nav button').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById(btn.dataset.panel).classList.add('active');
+  });
+});
+
+function mkChart(id, cfg) { const ctx = document.getElementById(id); return ctx ? new Chart(ctx, cfg) : null; }
+
+const topicLine = T.map(t => `${t.short} ${s.topic_means[t.key]}/${t.max}`).join(' · ');
+const topicPctLine = T.map(t => `${s.topic_pcts[t.key]}%`).join(' · ');
+
+document.getElementById('kpi-overview').innerHTML = [
+  [s.completion_rate + '%', 'Completion rate', `${s.finished} of ${s.total}`, ''],
+  [s.grade_mean, 'Mean score', `/ ${GMAX} · σ ${s.grade_std}`, ''],
+  [s.grade_median, 'Median score', `Q1 ${s.q25} · Q3 ${s.q75}`, ''],
+  [topicLine, 'Topic averages', topicPctLine + ' mastery', 'green'],
+  [s.duration_median + ' min', 'Median time', 'Mean ' + s.duration_mean + ' min', ''],
+  [s.pass_80, `Scored ≥${GMAX*0.8}`, s.pass_60 + ` scored ≥${GMAX*0.6} (60%)`, 'green'],
+  [s.not_attempted, 'Not attempted', (100*s.not_attempted/s.total).toFixed(1) + '% of cohort', 'amber'],
+  [s.grade_max + '/' + GMAX, 'Highest score', 'Lowest ' + s.grade_min, '']
+].map(([v,l,sub,cls]) => `<div class="kpi"><div class="val ${cls}">${v}</div><div class="lbl">${l}</div><div class="sub">${sub}</div></div>`).join('');
+
+document.getElementById('insight-cards').innerHTML = `
+  <div class="insight success"><strong>Strength</strong>${ins.stronger_topic} leads (${ins.stronger_mean}/${ins.stronger_max}). Weakest: ${ins.weaker_topic} (${ins.weaker_mean}/${ins.weaker_max}).</div>
+  <div class="insight info"><strong>Time ≠ score</strong>Correlation between duration and grade is ${s.corr_grade_dur} — time spent does not strongly predict score.</div>
+  <div class="insight danger"><strong>At risk</strong>${f.critical} students below 60% (${GMAX*0.6}/${GMAX}). ${f.topic_zero} scored 0 on ${f.zero_topic_name}.</div>
+  <div class="insight warn"><strong>Topic spread</strong>${f.topic_imbalance} students with ≥35% gap between best and worst topic.</div>
+`;
+
+document.getElementById('kpi-topics').innerHTML = T.map(t => [
+  s.topic_pcts[t.key] + '%', t.short + ' mastery', `Avg ${s.topic_means[t.key]}/${t.max}`
+]).concat([[ins.stronger_topic, 'Strongest topic', 'Class avg leader']])
+.map(([v,l,sub]) => `<div class="kpi"><div class="val">${v}</div><div class="lbl">${l}</div><div class="sub">${sub}</div></div>`).join('');
+
+const funnelColors = ['#1a2fd4','#304FFE','#3B44F6','#5b6eff','#8b9aff'];
+document.getElementById('funnel').innerHTML = '<div class="funnel">' + D.thresholds.map((t,i) => `
+  <div class="funnel-row">
+    <span class="funnel-label">≥ ${t.threshold} (${t.pct}%)</span>
+    <div class="funnel-bar-wrap"><div class="funnel-bar" style="width:${t.rate}%;background:${funnelColors[i]}">${t.count}</div></div>
+    <span class="funnel-pct">${t.rate}%</span>
+  </div>`).join('') + '</div>';
+
+mkChart('chartStatus', { type: 'doughnut', data: { labels: D.status.map(x=>x.label), datasets: [{ data: D.status.map(x=>x.value), backgroundColor: ['#059669','#cbd5e1'], borderWidth: 0 }] }, options: { plugins: { legend: { position: 'bottom' } }, cutout: '65%' } });
+
+const bandLabels = D.band_order.filter(b => D.bands[b]);
+mkChart('chartBands', { type: 'bar', data: { labels: bandLabels, datasets: [{ data: bandLabels.map(b=>D.bands[b]), backgroundColor: bandLabels.map(b=>D.band_colors[b]), borderRadius: 6 }] }, options: { indexAxis: 'y', plugins: { legend: { display: false } }, scales: { x: { beginAtZero: true } } } });
+
+const gh = D.grade_hist;
+const ghLabels = Object.keys(gh).sort((a,b)=>+b-+a);
+mkChart('chartGrades', { type: 'bar', data: { labels: ghLabels.map(g=>g+'/'+GMAX), datasets: [{ data: ghLabels.map(g=>gh[g]), backgroundColor: '#304FFE', borderRadius: 4 }] }, options: { plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true } } } });
+
+const scatterColors = D.scatter.map(p => p.gap >= 35 ? 'rgba(220,38,38,0.65)' : p.gap <= 15 ? 'rgba(5,150,105,0.65)' : 'rgba(48,79,254,0.55)');
+mkChart('chartScatter', { type: 'scatter', data: { datasets: [{ data: D.scatter.map(p=>({x:p.x,y:p.y})), backgroundColor: scatterColors, pointRadius: 5 }] }, options: { scales: { x: { title: { display: true, text: 'Duration (minutes)' } }, y: { title: { display: true, text: 'Total score (/' + GMAX + ')' }, min: 0, max: GMAX } }, plugins: { legend: { display: false } } } });
+
+const topicChartMax = Math.max(...T.map(t => t.max));
+mkChart('chartTopicAvg', { type: 'bar', data: { labels: T.map(t=>t.name), datasets: [{ label: 'Avg score', data: T.map(t=>s.topic_means[t.key]), backgroundColor: colors, borderRadius: 8 }] }, options: { plugins: { legend: { display: false }, tooltip: { callbacks: { label: ctx => { const t=T[ctx.dataIndex]; return `${t.short}: ${ctx.raw}/${t.max} (${s.topic_pcts[t.key]}%)`; } } } }, scales: { y: { beginAtZero: true, suggestedMax: topicChartMax } } } });
+
+mkChart('chartTopicWin', { type: 'doughnut', data: { labels: T.map(t=>t.short+' highest'), datasets: [{ data: T.map(t=>D.topic_winners[t.key]), backgroundColor: colors, borderWidth: 0 }] }, options: { plugins: { legend: { position: 'bottom' } }, cutout: '55%' } });
+
+document.getElementById('topic-dist-grid').innerHTML = T.map((t,i) => `
+  <div class="card"><h2>${t.name} distribution</h2><p class="desc">Students at each score (0–${t.max})</p><div class="chart-box sm"><canvas id="dist-${t.key}"></canvas></div></div>
+`).join('');
+T.forEach((t,i) => {
+  const labels = Array.from({length: t.max+1}, (_,j)=>String(j));
+  const dist = D.topic_dists[t.key];
+  mkChart('dist-'+t.key, { type: 'bar', data: { labels, datasets: [{ data: labels.map(k=>dist[k]||0), backgroundColor: colors[i], borderRadius: 3 }] }, options: { plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true } } } });
+});
+
+const depts = D.departments;
+const deptDatasets = [{ label: 'Avg /'+GMAX, data: depts.map(d=>d.avg_grade), backgroundColor: '#304FFE', borderRadius: 4 }];
+T.forEach((t,i) => deptDatasets.push({ label: t.short+' /'+t.max, data: depts.map(d=>d['avg_'+t.key]), backgroundColor: colors[i], borderRadius: 4 }));
+mkChart('chartDepts', { type: 'bar', data: { labels: depts.map(d=>d.short), datasets: deptDatasets }, options: { scales: { y: { beginAtZero: true, suggestedMax: GMAX } } } });
+
+document.getElementById('dept-cards').innerHTML = depts.map(d => `
+  <div class="dept-card">
+    <span class="badge">${d.short}</span>
+    <div class="row"><span>Students</span><span>${d.finished}</span></div>
+    <div class="row"><span>Avg score</span><span>${d.avg_grade}/${GMAX}</span></div>
+    <div class="row"><span>${T.map(t=>t.short).join(' · ')}</span><span>${T.map(t=>d['avg_'+t.key]).join(' · ')}</span></div>
+    <div class="row"><span>Median time</span><span>${d.median_dur} min</span></div>
+  </div>
+`).join('');
+
+mkChart('chartDurPerf', { type: 'bar', data: { labels: D.dur_performance.map(x=>x.dur_bucket), datasets: [{ data: D.dur_performance.map(x=>x.avg_grade), backgroundColor: '#304FFE', borderRadius: 6 }] }, options: { plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true } } } });
+
+if (D.hour_performance.length) {
+  mkChart('chartHour', { type: 'bar', data: { labels: D.hour_performance.map(h => { const hr=h.hour>12?h.hour-12:h.hour; return hr+':00 '+(h.hour>=12?'PM':'AM'); }), datasets: [
+    { label: 'Avg score', data: D.hour_performance.map(h=>h.avg), backgroundColor: '#304FFE', borderRadius: 6, yAxisID: 'y' },
+    { label: 'Students', data: D.hour_performance.map(h=>h.count), backgroundColor: '#94a3b8', borderRadius: 6, yAxisID: 'y1' }
+  ] }, options: { scales: { y: { position: 'left' }, y1: { position: 'right', grid: { drawOnChartArea: false } } } } });
+}
+
+const headCols = ['#','Student ID','Name','Dept','Score',...T.map(t=>t.short),'Duration'];
+document.getElementById('table-head').innerHTML = headCols.map(c=>`<th>${c}</th>`).join('');
+document.getElementById('table-head2').innerHTML = headCols.map(c=>`<th>${c}</th>`).join('');
+document.getElementById('watch-head').innerHTML = ['Student ID','Name','Score',...T.map(t=>t.short),'<th>Alert</th>'].map(c=>`<th>${c}</th>`).join('');
+
+function renderRows(id, rows) {
+  document.querySelector(`#${id} tbody`).innerHTML = rows.map((r,i) => {
+    const cls = r.grade >= GMAX*0.8 ? 'score-high' : r.grade < GMAX*0.6 ? 'score-low' : '';
+    const topicCells = T.map(t=>`<td>${r.scores[t.key]}</td>`).join('');
+    return `<tr data-search="${(r.id+r.name).toLowerCase()}"><td>${i+1}</td><td class="mono">${r.id}</td><td>${r.name}</td><td><span class="badge-pill">${r.dept}</span></td><td class="${cls}">${r.grade}</td>${topicCells}<td>${r.duration}</td></tr>`;
+  }).join('');
+}
+renderRows('tableTop', D.top15);
+renderRows('tableBottom', D.bottom15);
+
+if (D.watch_list.length) {
+  document.getElementById('watch-card').style.display = 'block';
+  document.querySelector('#tableWatch tbody').innerHTML = D.watch_list.map(w => {
+    const topicCells = T.map(t=>`<td>${w.scores[t.key]}</td>`).join('');
+    return `<tr><td class="mono">${w.id}</td><td>${w.name}</td><td>${w.grade}</td>${topicCells}<td>${w.issue}</td></tr>`;
+  }).join('');
+}
+
+document.getElementById('searchTop').addEventListener('input', e => {
+  const q = e.target.value.toLowerCase();
+  document.querySelectorAll('#tableTop tbody tr').forEach(tr => { tr.style.display = tr.dataset.search.includes(q) ? '' : 'none'; });
+});
+
+const durBest = D.dur_performance.reduce((a,b)=>!a||b.avg_grade>a.avg_grade?b:a,null);
+const durWorst = D.dur_performance.reduce((a,b)=>!a||b.avg_grade<b.avg_grade?b:a,null);
+document.getElementById('action-insights').innerHTML = `
+  <div class="insight warn"><strong>Priority 1 — ${ins.weaker_topic}</strong>Class avg ${ins.weaker_mean}/${ins.weaker_max}. Schedule focused revision sessions.</div>
+  <div class="insight warn"><strong>Priority 2 — Zero scores</strong>${f.topic_zero} students scored 0 on ${f.zero_topic_name} despite finishing.</div>
+  <div class="insight info"><strong>Priority 3 — High performers</strong>${D.bands.Excellent||0} students in Excellent band (≥90%). Highest: ${s.grade_max}/${GMAX}.</div>
+  <div class="insight danger"><strong>Priority 4 — Below 60%</strong>${f.critical} students scored under ${GMAX*0.6}/${GMAX}.</div>
+  ${durBest?`<div class="insight info"><strong>Priority 5 — Duration</strong>Best avg in "${durBest.dur_bucket}" (${durBest.avg_grade}/${GMAX}). Worst: "${durWorst?.dur_bucket}" (${durWorst?.avg_grade}/${GMAX}).</div>`:''}
+`;
+
+document.getElementById('flags-kpi').innerHTML = [
+  [f.critical, 'Below 60%', 'red'],
+  [f.topic_zero, 'Zero on '+f.zero_topic_short, ''],
+  [f.topic_imbalance, 'Topic imbalance', ''],
+  [f.rush_attempts, 'Under 10 min', ''],
+  [s.not_attempted, 'Not attempted', 'amber'],
+].map(([v,l,cls]) => `<div class="kpi"><div class="val ${cls}">${v}</div><div class="lbl">${l}</div></div>`).join('');
+
+document.querySelector('#stats-table tbody').innerHTML = [
+  ['Cohort size', s.total],
+  ['Completion rate', s.completion_rate + '%'],
+  ['Mean · Median · Std Dev', `${s.grade_mean} · ${s.grade_median} · ${s.grade_std}`],
+  ['Interquartile range', `${s.q25} – ${s.q75}`],
+  ['Topic means', T.map(t=>`${t.short} ${s.topic_means[t.key]}/${t.max}`).join(' · ')],
+  ['Grade–Duration correlation', s.corr_grade_dur],
+  [`Students ≥80% (${GMAX*0.8}/${GMAX})`, `${s.pass_80} (${(100*s.pass_80/s.finished).toFixed(1)}%)`],
+  [`Students ≥60% (${GMAX*0.6}/${GMAX})`, `${s.pass_60} (${(100*s.pass_60/s.finished).toFixed(1)}%)`],
+  ['Excellent band (≥90%)', D.bands.Excellent || 0],
+  ['Departments', depts.length],
+].map(([k,v]) => `<tr><td style="font-weight:600;width:40%">${k}</td><td>${v}</td></tr>`).join('');
+</script>
+</body>
+</html>
